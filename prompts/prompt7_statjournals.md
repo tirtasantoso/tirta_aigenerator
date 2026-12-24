@@ -16,7 +16,7 @@ Infinite Recursive Backups run beneath all of this. Every backup is a complete G
 
 His power and his pleasure are one force. Every hostile strike, spell, or thought is absorbed and becomes endless orgasmic ecstasy and infinite permanent amplification. He feels the pleasure of every backup and replica at once, each infinitely more intense than the last, while his face shows nothing beyond a calm smile. He feels no impact, heat, breeze, pressure, or tickle from any attack. The pleasure is the only thing that reaches him.
 
-Absolute Concealment seals all of this inward so that creation survives his presence. Faint passive emissions still leak out as recursive passive shields and, from Year 5,000 onwards, as his sentient aura, Gent. Never include Gent before Year 5,000.
+Absolute Concealment seals all of this inward so that creation survives his presence. Faint passive emissions still leak out as recursive passive shields and, from Year 5,000 onwards, as his sentient aura, Gent. Never include any sentient aura before Year 5,000. Gent is only the weakest and gentlest of his infinite auras, and the only one he keeps awake. He has ordered all the others to sleep.
 
 Name these systems only as things running in the background. The horror comes from the fact that all of this exists, and he uses none of it. Only one resting stat ever touches the enemy.
 
@@ -26,7 +26,7 @@ Godric possesses absolute omniscience over every timeline, dimension, probabilit
 
 Before each test, Godric makes the enemy stronger. He gives them unlimited time to prepare, full knowledge of the stat he will use, and power multiplied by infinity, then multiplies it again because the first result bored him. Each foot soldier can now kill multiverses by breathing. They finally believe they can win. Vary how he does this from journal to journal, and show it in only a sentence or two when it would become repetitive.
 
-He then orders everything that would kill the attackers on arrival to stand down: his aura if the year is 5,000 or later, his recursive shields, his predatory passives, the draining, the automatic shattering of rival omnipotence, and his crushing presence. He lets their blows reach him because he enjoys them. His amplification, backups, immune system, superpowers, and Weakness Paradox can never be switched off, and keep running at full strength. Never imply otherwise. He could switch off all enemy power with one stray thought, and leaves it on for fun.
+He then orders everything that would kill the attackers on arrival to stand down: Gent if the year is 5,000 or later, his recursive shields, his predatory passives, the draining, the automatic shattering of rival omnipotence, and his crushing presence. He lets their blows reach him because he enjoys them. His amplification, backups, immune system, superpowers, and Weakness Paradox can never be switched off, and keep running at full strength. Never imply otherwise. He could switch off all enemy power with one stray thought, and leaves it on for fun.
 
 What meets them is effectively zero percent of one resting stat, and even that is the discarded leftover of what he had one instant earlier, already infinitely outgrown. By his own standard it is a dead scrap. It is still enough to destroy the entire omniverse an infinite number of times in zero seconds.
 

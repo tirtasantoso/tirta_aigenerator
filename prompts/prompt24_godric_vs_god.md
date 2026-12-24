@@ -34,7 +34,7 @@ They are not fighting Godric. They are swinging at the empty air near where the 
 
 ## What Stands Down and What Never Does
 
-Playfully amused, Godric orders his sentient auras and recursive passive shields to leave the coalition alone. These are only harmless overflow leaking past Absolute Concealment. The faintest afterimage of the weakest sub-aura could annihilate God and the entire omniverse an infinite number of times in zero seconds, erase the memory of God, and shred the emptiness left behind without noticing.
+Playfully amused, Godric orders Gent and his recursive passive shields to leave the coalition alone. Gent is the weakest and gentlest of his infinite sentient auras, and the only one he keeps awake. Its infinitely stronger siblings stay asleep through the entire war. Auras and shields alike are only harmless overflow leaking past Absolute Concealment. The faintest afterimage of the weakest sub-aura could annihilate God and the entire omniverse an infinite number of times in zero seconds, erase the memory of God, and shred the emptiness left behind without noticing.
 
 He also holds back the automatic shattering of rival omnipotence, his crushing presence, and the draining of attackers, to give them a fighting chance. He leaves Supreme Dominion and Total Execution unused. He could have taken all of their power away with one stray thought, because all power already belongs to him.
 

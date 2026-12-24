@@ -32,7 +32,7 @@ Godric proudly shows Kaedan some of what he has. Invent the details yourself, an
 
 He shows his body: the highly sculpted muscles, veins, biceps, arms, and well-defined eight-pack abs that he honed when he was mortal, and that he no longer needs to maintain. His appearance has not changed since Stasis and never will. What has grown is the power packed inside it, which is infinitely greater than it was when he began the sentence.
 
-He shows some sentient passive auras that were born at that exact moment. Hint at how terrible they are without explaining their full power, because Kaedan's wildest guesses must later fall short of even the weakest aura. Do not describe auras nested inside other auras, since those belong to the far future.
+He shows some sentient passive auras that were born at that exact moment. He has infinite auras, and keeps only Gent, the weakest and gentlest, awake. He lets the newborn ones be seen for an instant before ordering them to sleep with the rest. Hint at how terrible they are without explaining their full power, because Kaedan's wildest guesses must later fall short of even the weakest aura. Do not describe auras nested inside other auras, since those belong to the far future.
 
 He shows some immune system improvements he gained at that exact moment.
 

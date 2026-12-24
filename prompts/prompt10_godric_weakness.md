@@ -28,7 +28,7 @@ Kaedan is descended from Thorin through Blake, but neither Blake's line nor Kaed
 
 ## The Attempt in Year 0
 
-Godric was sealed in stasis for ten thousand years. He awoke in Year 0 and became King of Thronegate, already omnipotent, omniscient, and able to reach any other point in time effortlessly. His grief was still fresh. From the instant he became omniscient, he knew who had created the Stasis Event, and he knew he could not change what came before it. He tried to save Olympus anyway.
+Godric was sealed in stasis for ten thousand years. He awoke in Year 0 and became King of Thronegate, already omnipotent, omniscient, and able to reach any other point in time effortlessly. His grief was still fresh. From the instant he became omniscient, he knew who had created the Stasis Event, and he knew he could not change what came before it. He tried to save Olympus anyway. He was completely alone, and nobody witnessed it, not even Blake. Until this conversation, nobody but Godric has ever known that it happened.
 
 He was crushed completely and effortlessly. What stopped him was not even his future self in person. It was less than the shadow of that Godric's afterthought. Imply that all of Godric's past selves combined would have failed just as badly against it, but never show a scene of different Godrics fighting each other. Let the defeat be felt through how Godric describes it.
 
