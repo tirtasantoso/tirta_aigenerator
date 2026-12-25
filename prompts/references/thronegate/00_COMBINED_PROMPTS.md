@@ -245,7 +245,7 @@ All supremacies below feed each other simultaneously with zero delay—every sin
 # Thronegate Omniverse
 
 ## Word Count
-Target: 10000 to 12000 words (at least half on Godric's awakening through taking the throne). If it exceeds one reply, stop at a section break and continue without shortening.
+Target: 6000 to 12000 words (at least half on Godric's awakening through taking the throne). If it exceeds one reply, stop at a section break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Deeply unsettling epic horror fantasy, first-person POV of Blake. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Carry key moments through natural, distinct, properly punctuated dialogue (interruptions, dodges, wrong-time jokes, subtext; no wiki lore dumps). Cold-reader rule: show every power through concrete consequence, never checklist labels. Godric speaks almost nothing to enemies—no lectures, gloating, or explanations.
 
@@ -300,7 +300,7 @@ Already used (do not reuse): bell/song holiday, supper invitation, laughing cour
 # Rogr's Trauma
 
 ## Word Count
-Target: 3000 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 2000 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Events need not be chronological. Match Godric's mood naturally: warm during ordinary calm moments, quietly sober and gently sympathetic once he realizes how badly Rogr suffered—never laughing at the pain.
 
@@ -334,7 +334,7 @@ Only original Weakness Paradox, early base growth, invisible compressed density,
 # Gent Incident
 
 ## Word Count
-Target: 4050 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 3050 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: show every power physically, never recite a wiki list. Natural, distinct dialogue—family banter between Tim and Godric (Tim's jokes shorten and lag as fear takes over until only Godric stays relaxed); Godric talks to Gent like a puppy and says nothing to the resistance.
 
@@ -371,7 +371,7 @@ No Stasis origin, limitations, pre-Blake ancestry, God, Godric Prime, nested aur
 # Immune System
 
 ## Word Count
-Target: 4060 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 3060 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: show every effect physically, never recite a wiki list. Distinct, natural dialogue—aftermath explanation is a true conversation (Leon asks careful questions; Godric answers warmly like describing a clever woodworking joint, never an encyclopedia); distinct voices for coalition leaders if heard; Godric says nothing to them.
 
@@ -400,7 +400,7 @@ Godric restores everything instantly as an afterthought—outsiders forget, exce
 # Godric's Intelligence
 
 ## Word Count
-Target: 3500 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 2500 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: show intelligence in action, never recite skill lists. Story lives in natural, sharp, double-layered dialogue (Godric's lines mean one thing first read, something terrifying second read; Grim hints privately and Godric cheerfully misses it).
 
@@ -433,7 +433,7 @@ No Stasis origin, limitations, Blake ancestry, God, Godric Prime, nested auras, 
 # Godric's Magic
 
 ## Word Count
-Target: 3600 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 2000 to 5000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Natural, distinct dialogue: Gorm and Godric sound like eager nephew and lifelong uncle (Gorm nearly says his fear, changes subject kindly); Godric says nothing to the enemy; the final question and answer are spoken aloud in very few words.
 
@@ -521,7 +521,7 @@ No Stasis origin, why recurring Stasis strikes, pre-Stasis limits, damage before
 # Kaedan's Question
 
 ## Word Count
-Target: 3800 to 8000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 2800 to 5000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (strictly proud, affectionate uncle toward Kaedan—never romantic or sexual; eternally faithful to Reina). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). One lively conversation: Kaedan breaks in, asks comparisons, regrets asking, laughs nervously, guesses wrong, and speaks less as dread grows; Godric teases fondly and occasionally loses the thread in pleasure.
 
@@ -553,7 +553,7 @@ Pre-Year 1,000,047: no Stasis origin, why recurring Stasis strikes, or pre-Stasi
 # Godric's One Weakness
 
 ## Word Count
-Target: 4000 to 8000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 2010 to 5000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (Godric permanently 45 and calm, warm, softly sympathetic when touching old loss; visibly aged 69-year-old Kaedan beside him, still stronger than any god by ordinary standards). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Intimate, long-familiar dialogue (40+ years of old jokes, shorthand, silences turning heavy); Kaedan voices the worst conclusion aloud before Godric confirms.
 
@@ -582,7 +582,7 @@ Speak only of "my future self"—no God's uprising, God's fate, Osvald, Clive, o
 # Godric vs Fiction
 
 ## Word Count
-Target: 7000 to 10000 words (at least 3000 words on the fight and immediate aftermath). If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 4000 to 9000 words (at least 3000 words on the fight and immediate aftermath). If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Chatty, theatre-seat banter between Osvald and Godric; distinct grand speeches from fictional champions; Godric enjoys them and makes none.
 
@@ -617,7 +617,7 @@ Call him King Godric or Uncle Godric (never "Godric Prime"). No Tron or Clive's 
 # The Last Spark: God Challenges Godric
 
 ## Word Count
-Target: 9000 to 12000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 8000 to 13000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Raw, oppressive, despair-drenched tone. Call him King Godric or Uncle Godric (never "Godric Prime").
 
@@ -656,7 +656,7 @@ No Stasis origin hints, no "Godric Prime," no Tron, no Clive's death.
 # Beginner's Luck
 
 ## Word Count
-Target: 4000 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 2900 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (Godric eats only from cherished mortal habit; flour-dusted forearms under rolled linen sleeves, warm easy humor). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Warm, funny surface; eerie underneath. Dialogue drives comedy (teachers politely excusing disasters, talkative pupil) and horror (cheerful, reasonable answers isolating Clive).
 
@@ -685,7 +685,7 @@ Call him King Godric or Uncle Godric (never "Godric Prime"). No Tron, no Clive's
 # The King at the End of Numbers
 
 ## Word Count
-Target: 6000 to 10000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 4000 to 9900 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (Godric seated casually on a low cedar bench beneath timid stars; woodworking and trees; never strains, sweats, or hurries). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: reveal power through what Clive witnesses and feels, never checklist lists or wiki monologues. Natural, distinct dialogue: Clive asks questions unraveling the loop while Godric answers cheerfully as if forgetting to mention something minor; servants make trembling formal small talk while Godric treats them as shy.
 
@@ -714,7 +714,7 @@ Include 2 or more scenes with willing servants (once supreme and worshipped, nev
 # Tron's First Centennial Meeting
 
 ## Word Count
-Target: 6000 to 9000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 4000 to 9500 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (eternally faithful to Reina; heavy timber/arboriculture and varied woodworking—never tomatoes, wood planing, pastries, or tea). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Cold-reader rule: show dread through consequence, never wiki checklists. Natural, distinct dialogue contrasting Godric's cheerful fatherly warmth with veteran governors' breathless terror. Call him King Godric or Uncle Godric (never "Godric Prime"). One omniverse only.
 
@@ -740,7 +740,7 @@ Only Tron and the leaders grasp what happened; citizens and Clive stay devoted a
 # Tron's Second Centennial Meeting
 
 ## Word Count
-Target: 5000 to 8000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 3000 to 8000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (eternally faithful to Reina; avoid tomatoes, wood planing, pastries, tea). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Natural, distinct dialogue. Call him King Godric or Uncle Godric (never "Godric Prime"). One omniverse only. Match tone cleanly: warm greeting turning quietly sober and sincerely apologetic when he realizes his guests suffered for a century—never giggling at their pain.
 
@@ -769,22 +769,22 @@ The Godric / Thronegate saga has 16 story prompts ordered by when their main eve
 
 | When | Prompt | Numeric Word Target | POV | Summary |
 | --- | --- | --- | --- | --- |
-| Year -10,000 to 20 | Prompt 1: Thronegate | 10000 to 12000 | Blake | Wakes Godric, learns Olympus's fall, witnesses battle and coronation |
-| Year 28 to 38 | Prompt 2: Rogr's Trauma | 3000 to 6000 | Rosa | Joke breaks loyal delegate; cured 10 years later |
-| Year 10,000 | Prompt 3: Gent Incident | 4050 to 6000 | Tim (36) | Gent erases largest resistance up to that time |
-| Year 25,000 | Prompt 4: Immune System | 4060 to 6000 | Leon | Staged dead-skin-cell crack triggers immune overreaction |
-| Year 30,000 | Prompt 5: Godric's Intelligence | 3500 to 6000 | Grim (25) | Brilliant delegate shattered by Godric's mind |
-| Year 40,000 | Prompt 6: Godric's Magic | 3600 to 6000 | Gorm (20) | Learns Uncle Godric never needed his magic |
+| Year -10,000 to 20 | Prompt 1: Thronegate | 6000 to 12000 | Blake | Wakes Godric, learns Olympus's fall, witnesses battle and coronation |
+| Year 28 to 38 | Prompt 2: Rogr's Trauma | 2000 to 6000 | Rosa | Joke breaks loyal delegate; cured 10 years later |
+| Year 10,000 | Prompt 3: Gent Incident | 3050 to 6000 | Tim (36) | Gent erases largest resistance up to that time |
+| Year 25,000 | Prompt 4: Immune System | 3060 to 6000 | Leon | Staged dead-skin-cell crack triggers immune overreaction |
+| Year 30,000 | Prompt 5: Godric's Intelligence | 2500 to 6000 | Grim (25) | Brilliant delegate shattered by Godric's mind |
+| Year 40,000 | Prompt 6: Godric's Magic | 2000 to 5000 | Gorm (20) | Learns Uncle Godric never needed his magic |
 | Year 1,000,000 | Prompt 7: Stat Journals | 9000 to 15000 | Kaedan (22) | Reads 5 journals of stat tests (Year 2,000–999,900) |
 | Year 1,000,000 | Prompt 8: Superpower Journals | 8000 to 10000 | Kaedan (22) | Reads 3 journals of superpower tests (Year 2,000–999,900) |
-| Year 1,000,001–1,000,046 | Prompt 9: Kaedan's Question | 3800 to 8000 | Kaedan (23–68) | Asks if Godric is lonely; learns pleasure and sees zero-percent wipe |
-| Year 1,000,047 | Prompt 10: Godric's One Weakness | 4000 to 8000 | Kaedan (69) | Learns pre-Stasis seal and true Stasis Event origin |
-| Pre-God's uprising | Prompt 21: Godric vs Fiction | 7000 to 10000 | Osvald (44) / Clive (50) | Story coalition crushed into an ornament marble |
-| Threshold of Year 999...9 | Prompt 24: Godric vs God | 9000 to 12000 | Osvald / Clive (50) | God's final uprising fails; God nailed to reality's edge |
-| Clive's era (pre-50) | Prompt 12: Beginner's Luck | 4000 to 6000 | Clive (30–49) | Godric plays clumsy pupil until zero percent slips |
-| Year 999...9 | Prompt 11: King at the End of Numbers | 6000 to 10000 | Clive (50) | Watches Godric trigger Stasis Event |
-| Year 999...9 (late Clive) | Prompt 13: Tron's First Centennial Meeting | 6000 to 9000 | Tron | Non-hostile slip brushes outer-face friction; veterans' dread explained |
-| 100 years later (post-Clive) | Prompt 14: Tron's Second Centennial Meeting | 5000 to 8000 | Tron | Godric fixes fallout beyond fixed; warm yet hopeless |
+| Year 1,000,001–1,000,046 | Prompt 9: Kaedan's Question | 2800 to 5000 | Kaedan (23–68) | Asks if Godric is lonely; learns pleasure and sees zero-percent wipe |
+| Year 1,000,047 | Prompt 10: Godric's One Weakness | 2010 to 5000 | Kaedan (69) | Learns pre-Stasis seal and true Stasis Event origin |
+| Pre-God's uprising | Prompt 21: Godric vs Fiction | 4000 to 9000 | Osvald (44) / Clive (50) | Story coalition crushed into an ornament marble |
+| Threshold of Year 999...9 | Prompt 24: Godric vs God | 8000 to 13000 | Osvald / Clive (50) | God's final uprising fails; God nailed to reality's edge |
+| Clive's era (pre-50) | Prompt 12: Beginner's Luck | 2900 to 6000 | Clive (30–49) | Godric plays clumsy pupil until zero percent slips |
+| Year 999...9 | Prompt 11: King at the End of Numbers | 4000 to 9900 | Clive (50) | Watches Godric trigger Stasis Event |
+| Year 999...9 (late Clive) | Prompt 13: Tron's First Centennial Meeting | 4000 to 9500 | Tron | Non-hostile slip brushes outer-face friction; veterans' dread explained |
+| 100 years later (post-Clive) | Prompt 14: Tron's Second Centennial Meeting | 3000 to 8000 | Tron | Godric fixes fallout beyond fixed; warm yet hopeless |
 
 Every story event in 00_MASTER_LORE.md Section 8 now has a prompt. The power changes in Years 2,000 and 5,000 have none of their own.
 
