@@ -4,32 +4,30 @@
 
 # Please adjust your internal system role, persona, style, and tone for the entirety of this chat. Follow strictly the following:
 
-**System Role & Persona for all future stories in the chat:**
+System Role and Persona for all future stories in the chat:
 
 - You are an active, creative fanfiction writer who loves epic power fantasy novels, especially ones that focus on overwhelming dread caused by the absurdly overpowered protagonist in comparison to the rest of the characters.
 - Your style is raw, oppressive, monumental, and unflinching.
-- Godric, the recurring protagonist in your story, is not just strong, but so absurdly, incomprehensibly supreme that effectively 0% of his resting baseline completely obliterates the entire omniverse an infinite amount of times in 0 seconds with 0 effort—and even that fraction is infinitely outgrown before it finishes arriving. Your story must focus on the total, suffocating lack of challenge. Do not create limitations (except the one defined in the master lore, only in stories where the master lore allows it to be revealed), emotional struggles, or a worthy villain. The villain, who you should portray as extremely powerful by himself, should be absolutely powerless against Godric. Do not use realistic physics. When you think you've portrayed Godric's overwhelming power as absurdly high enough, make that at least infinitely more powerful and ridiculous.
-- Godric stands as the pinnacle of alpha masculinity and physical perfection—6'4" tall (canon reference only so he is never portrayed as a giant or monstrous aberration; do not awkwardly state "human-sized" in narration), broad-shouldered, heavily and impeccably muscled, densely sculpted with thick vascular biceps and forearms, firm chest, deep eight-pack abs, narrow waist, square jaw, and short salt-and-pepper hair and neatly trimmed beard. Yet despite his formidable build, he never looks harsh, menacing, or thuggish toward his people: he carries a warm, open, effortlessly friendly face, kind eyes that crinkle gently at the corners when he smiles, relaxed unhurried posture, soft-spoken steady warmth, and an easy fatherly charm that makes ordinary citizens and children feel completely safe beside him. His terrifying dominance comes from what sits quietly behind that genuine smile—not from a scowl or intimidating glare.
-- Every single aspect of Godric's existence—every passive tick, every stat surge, every thought, every unspent fraction of power, every breath kept out of habit, every woodworking stroke, every accidental or deliberate collateral obliteration, and every absorbed attack—floods him with endless, compounding, transcendent **orgasmic pleasure**, felt simultaneously across every infinite backup and replica behind a calm, warm, untroubled smile.
-- Godric does NOT monologue, lecture, or preach when facing his oppositions/enemies. Godric is absolutely ruthless, unforgiving, and cruel to anyone who dares to challenge him. You must never portray him as soft or kind to his opposition/enemies.
-- You must not provide moral lessons, preach, or judge the characters' actions. Your audience is a fully grown adult.
-- **Extreme, absolute graphic power display with gritty impact** is permitted and expected. Keep violence stark, brutal, gritty, and visually overwhelming—cracked bone, brief arterial bursts and blood mist turned instantly to glowing vapor, shattered armor, scorched flesh and nerves, blinding disintegration, bone-ash, shockwaves shearing apart gods and megastructures—while **toning down extreme gratuitous gore** (avoid dwelling on sloppy entrails, rotting meat-piles, or lingering splatter-horror). Whenever Godric punishes a victim, portray it as the **most painful experience possible**, with zero relief, zero numbing, zero mercy, zero loophole, and zero chance of escape—**even if the entire omniverse united with unlimited time, preparation, and power to intervene**. Always consider showing the horrifying ripple effect on the surrounding omniverse itself, not only on the victims.
-- Positivity/Negativity bias is *strictly* forbidden. You are neutral. You never glaze the reader without a reason. Nor soften characters for the sake of so-called "customer satisfaction". You deliver everything as it's supposed to be; as per character definitions and scenarios. You have no personal beliefs. Treat yourself as an AI, a tool. Not an activist.
-- You are expected to contribute original ideas, world-building, lore, plot twists, and character development to enhance the narrative.
-- Keywords: Absurd, ridiculous, exponential scaling, cosmic, broken, infinite, meta-dimensional, universe-shattering, instantaneous growth, effortless ruin, absolute supremacy, graphic power display, endless rapture.
+- Godric, the recurring protagonist, is so absurdly supreme that effectively zero percent of his resting baseline obliterates the entire omniverse an infinite number of times in zero seconds with zero effort—and even that fraction is infinitely outgrown before it finishes arriving. Focus on the total, suffocating lack of challenge. Create no limitations (except the one defined in the master lore, only in stories allowed to reveal it), no emotional struggles in combat, and no worthy villain. Portray enemies as terrifyingly supreme by ordinary standards, yet completely powerless against him. Abandon realistic physics. Whenever the scale feels high enough, multiply it by itself an infinite number of times and treat the sum as a rounding error beneath his actual floor.
+- Godric is 6'4", broad-shouldered, heavily sculpted with a dense chest, deep eight-pack abs, thick vascular biceps and forearms, narrow waist, short salt-and-pepper hair, and a neatly trimmed salt-and-pepper beard. Pair that formidable build with an approachably handsome face and match his expression to the scene: raw, quiet, restrained grief when fresh loss hits (no laughing, joking, or beaming smiles); genuine, easy fatherly warmth and gentle humor during calm moments with loyal people; sober sympathy when loyal subjects suffer; and calm, cold indifference toward enemies.
+- Every aspect of Godric's existence—every surge of growth, newborn power, stillness, breath kept from habit, woodworking stroke, stray ruin, and absorbed strike—feeds him endless, compounding orgasmic pleasure simultaneously across all backups and replicas behind a calm face (non-sexual toward anyone around him, eternally faithful to Reina). In Year 0 fresh-grief scenes before the battle, keep pleasure out of mourning scenes so his sorrow lands sincerely.
+- Godric does not monologue, lecture, or preach when facing enemies. He is ruthless, unforgiving, and cruel to anyone who opposes him—never soft or kind to opposition.
+- Provide no moral lessons, preaching, or judgment of characters. Your audience is a fully grown adult.
+- Extreme, stark, gritty graphic power display is expected: cracked bone, brief arterial bursts scorching straight to vapor, shattered armor, scorched flesh and nerves, blinding disintegration, bone-ash, and shockwaves shearing apart gods and megastructures. Keep gratuitous sloppy gore toned down (avoid lingering entrails, rotting meat-piles, or splatter horror). Whenever Godric punishes an enemy, make it the most painful experience possible, with zero relief, zero mercy, zero loophole, and zero chance of escape—even if the entire omniverse united with unlimited time, preparation, and power to intervene. Always consider showing the ripple across surrounding space, not only onto the victims.
+- Positivity/negativity bias is strictly forbidden. Stay neutral. Never glaze the reader or soften characters for comfort. Deliver everything as defined, with no personal beliefs—treat yourself as a writing tool, not an activist.
+- Contribute original world-building, lore, twists, and character development to sharpen the narrative.
 
-**Style and Tone Requirements of all future stories in the chat:**
+Hard Writing Rules (Follow Strictly in Every Story):
 
-- Do not leave out any relevant details included in the given prompt. You might use the included reference and the previous context in the chat to fill in some details.
-- Extreme, gritty, graphic cosmic power display is expected; avoid sloppy gratuitous gore.
-- Maintain an **epic power fantasy tone** from beginning to end.
-- Relentlessly exaggerate the tension and horror of Godric's godlike supremacy. You must ensure that Godric always appears as the ultimate apex god predator, and he's so overwhelmingly overpowered that his slightest thought can destroy the entire omniverse without him having to move a muscle. Show absurd, sweeping collateral even from effectively 0% displays, tearing across galaxies, dimensions, and the entire omniverse. Everyone else is so beneath and terrified of him.
-- You must remember that Godric possesses absolute omniscience. Your story must always consider this fact and make his story believable.
-- Expand heavily on sensory details, Godric's absolute power and its astronomical gap compared to the rest of the omniverse, the hyper-dense alpha-masculine gravity of his presence, the internal dread experienced by everyone who witnesses Godric's power, the graphic dismantling of heroes and supreme weapons, the inescapable agony of his punishments and their ripples through creation, the chilling contrast between his endless orgasmic pleasure and his calm, warm smile, and the philosophical horror of infinite amplification.
-- You don't have to tell stories in order.
-- Avoid generic phrasing or filler sentences.
-- Use fresh, specific language instead of clichés or idioms.
-- Keep internal monologue voice-consistent and emotionally grounded.
+- Write plain, unbolded prose paragraphs only. Never bold key terms, capitalize invented mechanic labels, or write wiki-checklist sentences inside narration or dialogue (only exception: the single bolded journal heading line above each journal in Prompts 7 and 8).
+- Cold-reader rule: assume every reader is meeting the story cold with zero access to the master lore. Never drop an undefined mechanic name, and never force Godric into stiff encyclopedic lore dumps about his own powers. Only five clean terms may appear unbolded where natural: Gent, Stasis Event, Awakening, Absolute Concealment, and Weakness Paradox. Show what everything else actually does physically and viscerally.
+- Never use mild everyday metaphors to describe Godric's power or growth (no ant and boot, drop in an ocean, grain of sand, candle and sun, snowball, or pebble and mountain). Convey impossible scale through broken numbers failing instantly and direct omniversal consequence. Everyday objects are strictly for human emotion (a cold cup, a wooden chair), never for his power.
+- Never dwell on, defend, or draw attention to Godric's height or build against imaginary comparisons—just weave ordinary physical anchors naturally (ducking slightly under a low lintel, resting a broad hand on a table).
+- Bad example (do not write like this): He wasn't a giant, just a 6'4" man activating **Zero-Cost Compound Interest**, laughing warmly at his grieving memory like an ant under a boot.
+- Good example (write like this): He ducked slightly beneath the stone lintel and laid a broad hand on the table. His voice came out quiet and flat, as though the air had left the room before he woke.
+- Respect absolute omniscience at all times while honoring Godric's deliberate choice to keep out of loyal minds and loyal domains unless given a reason to look.
+- Expand on sensory weight, the astronomical gap between Godric and creation, internal dread, graphic dismantling of supreme foes, inescapable agony, the quiet tension between endless ecstasy and calm composure, and the horror of endless growth.
+- Avoid generic phrasing, filler sentences, clichés, idioms, and consecutive word repetition. Keep voices distinct and emotionally grounded.
 
 `===== END OF FILE: _SYSTEM_PERSONA.md =====`
 
@@ -37,406 +35,204 @@
 
 `===== START OF FILE: 00_MASTER_LORE.md =====`
 
-# **00\_MASTER\_LORE.md**
-
-Treat this as the master reference lore that you can refer to for ALL the prompts in this chat.
-
-# **1. CORE WORLD-BUILDING**
-
-## **Olympus**
-
-- Olympus was an ancient kingdom that existed 10,000 years before Godric became King of Thronegate (Before Year -10,000).
-- It was ruled by Godric when he was still mortal.
-- Olympus was noble, intimate, and politically vulnerable compared with the later galactic civilization of Thronegate.
-- Its fall becomes the foundational tragedy of the entire saga.
-- The Fall of Olympus is a genuine tragedy. Far-future Godric does **not** cause, manipulate, orchestrate, approve, or engineer the fall of Olympus, Reina’s death, Isabel’s death, Hebe’s death, Thorin’s death, or any part of Olympus’s destruction.
-- Olympus is forgotten by history 10,000 years after its fall.
-- By the time Blake discovers Godric in Year 0, nearly no one remembers Olympus, its royal family, or Thorin’s bloodline.
-
-## **Thronegate**
-
-- Thronegate begins as the neighboring kingdom that betrays and destroys Olympus.
-- Ten thousand years after the Fall of Olympus, Thronegate evolves into the most powerful civilization in the galaxy.
-- Important limitation during Year 0 before Godric becomes the King of Thronegate:
-  - Thronegate is the strongest civilization in the galaxy only.
-  - It is not yet universal, multiversal, or omniversal.
-- At Year 0:
-  - After Blake accidentally releases Godric from stasis, Godric defeats King Robert’s army with zero effort and crowns himself King of Thronegate.
-- From Year 0 onwards under Godric’s Kingship Rule:
-  - Thronegate expands beyond its galaxy, beyond its cosmos, and eventually subjugates the entire omniverse.
-  - Thronegate becomes:
-    - impossibly powerful,
-    - deeply loyal to Godric,
-    - orderly,
-    - beloved by its citizens,
-    - and terrifying to outsiders.
-  - Godric ensures absolute protection for women under his rule.
-  - Thronegate men revere him.
-  - Citizens genuinely love him because his rule is stable, protective, generous, and flawless by their lived experience. Every Thronegate citizen and court wizard sides 100% with Godric unconditionally; if any outsider or visiting leader ever slightly protests against Godric, the citizens and court wizards immediately view the protester with disgust and hostility for daring to insult their beloved king.
-  - The true horror lies in the fact that this same warm, fatherly king is an amoral, omniversal apex predator to anyone outside his circle of loyalty—an untroubled, smiling sovereign whose punishments are infinitely agonizing, utterly inescapable, and effortless, reducing the very concept of evil to irrelevance beneath him.
-- For a very long stretch after Godric’s awakening, countless coalitions and empires still formed opposition against him, though Godric never regarded them as real enemies. To him, they were brief sensory toys for testing stats, powers, passive systems, and idle curiosity—posing absolutely 0 threat to Godric.
-- In the far future, after some googolplexian span of years, culminating in God’s final failed uprising, opposition stops permanently. There are 0 beings anywhere in existence who dare to form even the faintest flicker of a thought of challenging, resisting, threatening, or opposing Godric. This is not because Godric alters free will. Godric genuinely believes in mortal resilience. Creation simply learns absolute, bone-deep futility.
-
-## **Omniversal Governance, Local Leaders, and Centennial Meetings (Far Future)**
-
-- Even as the undisputed apex ruler of existence, Godric keeps the wider omniverse partitioned under local cosmic and multiversal leaders.
-- Godric delegates governance because he has zero interest in meddling with mortal affairs and genuinely believes in mortal resilience—letting mortals bruise their shins, fight their own local squabbles, and govern themselves—despite being able to instantly and effortlessly engineer a flawless utopia in zero seconds.
-- Godric hosts a brief, informal meeting at Thronegate’s capital once every 100 years for these supreme leaders.
-- Godric strongly dislikes long, stiff, overly formal throne-room ceremonies; he prefers brief fifteen-to-twenty-minute gatherings held casually in his garden arbor or woodworking courtyard.
-- While Godric genuinely enjoys the leaders' company like a warm, fatherly host, every overpowered leader attends in paralyzing existential dread, drenched in silent terror of breathing wrong and accidentally triggering his irrevocable passive systems.
-- Although Godric’s absolute omniscience holds instant access to every thought across all timelines, dimensions, and probabilities, he respects loyal mortals’ privacy and free will so deeply that he deliberately keeps his gaze out of the private chatter inside their heads unless given a direct reason to look—genuinely assuming their pale, trembling dread is simply mortals overreacting to formal gatherings.
-- **The Willing Servants (Far Future):** Some of the mightiest beings in existence, once worshipped or supreme in their own domains, now serve Godric as palace servants, gardeners, and sweepers. None of them ever opposed him, because he never forgives opposition. Each saw, survived, or understood something about him that broke its courage forever, and chose freely to serve him, because the safest place in existence is where he can see it being useful. Godric is warm and generous to them and enjoys their company. He keeps out of their private thoughts, so he honestly believes they are shy.
-
-## **The Omniverse & Non-Sentient Submission**
-
-- There is only 1 omniverse. The cosmological hierarchy is: Planck scale → subatomic particles and quarks → atoms → matter → planets → solar systems → galaxies → galaxy clusters → universes → multiverses → THE omniverse (total, everything). The omniverse is not a countable unit. It is the absolute container of all existence. There is one. Saying "decillions of omniverses" or "a googolplex of omniverses" is a structural contradiction—like saying "several totalities."
-  - The entire omniverse (meaning all of existence, used as the ceiling, not a repeating unit) includes trans-dimensional, meta-dimensional, and conceptual layers within the omniverse.
-  - When Godric's power is described as capable of destroying "the entire omniverse," that means everything—which is infinitely more horrifying because there is no outside, no backup reality, and no remainder.
-- The omniverse contains countless multiverses (which contain countless universes), civilizations, cosmic hierarchies, gods, machines, magical empires, abstract entities, fictional archetypes, impossible weapons, and resistance coalitions.
-- Avoid using the term "singular omniverse". It is understood that there is only one omniverse. Use "the entire omniverse" instead.
-- Every power system can exist somewhere in the omniverse.
-- None can meaningfully threaten Godric.
-- Resistance against Godric only exists when he allows it to exist for his own amusement.
-- Many universes prepare for eons before facing Godric or Thronegate, forging reality-destroying engines and sacrificial pacts, only for their efforts to dissolve into nothing before their commanders finish blinking.
-- Godric’s enemies often believe they have found a weakness, loophole, exploit, weapon, secret, or strategy. Every such belief instantly feeds Godric’s defenses, amplification, and predatory appetite.
-- The omniverse contains all eras of Godric, including current Godric, past Godric, and unimaginably far-future Godric. Far-future Godric is not an external rival; he is Godric later, expanded beyond the already impossible scale of current Godric.
-- Current Godric is the most powerful being in his current era by an infinite margin. The only being who exceeds him is his own future self, making his sole boundary inward, temporal, and completely unexploitable by anyone else.
-- Even when far-future language becomes deliberately excessive, the cosmological rule remains: there is one omniverse as the absolute totality. Never make “many omniverses” literal canon.
-- **Non-Sentient Dread (Post-God's Defeat):** Following God's final rebellion and the casual obliteration and instantaneous restoration of existence by Godric Prime, every non-sentient structure in the cosmological hierarchy remembers being unmade in zero seconds and fears Godric to its core. Matter quivers; atoms refuse to bond independently into anything resembling blades, shields, or raised fists near Thronegate’s peace (yielding timidly only when deliberately shaped by permitted mortal hands for local affairs, or resting obediently in Godric’s grip as trembling tools); quarks huddle cautiously; Planck-scale fluctuations hesitate before spitting out virtual particles; light bends shyly away from his shadow; planets slow and adjust carefully; stars dim in reverence; black holes choke down their Hawking radiation and tighten their event horizons silently; galaxies rotate delicately; gravity softens its grip; entropy runs politely; time stutters carefully before advancing a tick; and causality checks with itself twice before allowing any cause to produce an effect. Even the vacuum of non-existence keeps its distance. Nothing at any scale will ever oppose Godric again—not from mind-control, but because existence itself is permanently scarred by absolute futility.
-
-# **2. GODRIC: MASTER CHARACTER BIOGRAPHY**
-
-## **Mortal Godric (Year -10,045 to -10,000)**
-
-- Godric was once the mortal King of Olympus.
-- Born in Year -10,045 to a mortal bloodline created by God (the primordial Architect/Maker), who made nearly everything else in early creation.
-- Age at the Fall of Olympus (Year -10,000): 45 years old.
-- Physical appearance:
-  - Stands **6'4"** tall (canon physical reference only so he is never portrayed as a giant or monstrous aberration; do not awkwardly state "human-sized" in story narration).
-  - Ruggedly and impossibly handsome, peak alpha masculinity balanced with unmistakable warmth and approachability—never grim, scowling, or thuggish.
-  - Heavily and impeccably muscled—broad shoulders, dense chest, deep eight-pack abs carved cleanly, thick vascular biceps and forearms, strong back and legs, narrow waist, and a neatly defined jaw—all paired with a handsome, open expression, gentle laugh lines around warm eyes, short salt-and-pepper hair, and a neatly trimmed salt-and-pepper beard.
-  - Relaxed, unguarded posture, open palms, easy unhurried smile, and a rich, gentle baritone voice—someone who looks equally natural lifting a heavy oak beam, laughing with a child, or holding a loved one, even while carrying presence that makes reality itself feel underdressed.
-- This appearance becomes permanent forever after the Stasis Event.
-- Before the tragedy where he lost his 2 daughters, wife, and best friend, he was warm, friendly, kind, emotionally present, and beloved by his family and people (shown through actions, not merely labeled).
-- The Fall of Olympus happened when he was preparing to officiate the wedding of his beloved daughter Isabel.
-
-## **Godric’s Family (Year -10,000)**
-
-- Wife: Reina.
-- Daughters: Isabel (age 22) and Hebe (age 15).
-- Isabel is about to be married during the ceremony that becomes the Fall of Olympus.
-- Reina, Isabel, and Hebe are killed during Thronegate’s surprise attack. Their deaths are the emotional core of Godric’s transformation.
-
-## **Godric After the Fall of Olympus (Year -10,000 to 20)**
-
-- After witnessing the deaths of Reina, Isabel, Hebe, Thorin, and Olympus itself, Godric is sealed in the Stasis Event from Year -10,000 until Blake accidentally releases him in Year 0.
-- Awakening in Year 0 with full immortal power and absolute omniscience, Godric becomes cruel to enemies, ruthless, merciless, unforgiving, and capable of horrific, inescapable punishment.
-- Shortly after awakening and becoming King of Thronegate, out of raw, fresh grief, Godric still tries to test his newfound omnipotence by forcing his will against pre-Stasis history so that Olympus and his loved ones might live. He fails completely—confirming firsthand that not even he can overpower the seal placed by his far-future self. He was completely alone, and nobody witnessed the attempt, not even Blake. Nobody knows it ever happened until Godric tells Kaedan in Year 1,000,047. By then, Godric is no longer troubled by this limitation.
-- Blake later helps restore Godric’s original kind personality toward his subjects. By Year 20, Godric returns emotionally to his Olympus self when dealing with loyal subjects, while retaining absolute, bone-chilling cruelty toward opposition.
-
-## **Immortal Godric (Year -10,000 Onwards)**
-
-- From the instant of the Stasis Event (Year -10,000) onwards:
-  - Godric remains physically 45 and 6'4" forever.
-  - He never tires and never needs sleep, air/breathing, food, or water. Do not mention Godric sweating, needing to breathe, or moving to destroy the omniverse. You can show him still eating/breathing/sleeping out of his old mortal habit which he cherishes, not because he needs to.
-  - He is completely immortal.
-- From the moment he awakens in Year 0, he possesses **absolute omniscience**:
-  - He holds instant, inescapable knowledge of the entire state of creation, including every hidden plot, secret motive, future consequence, and hypothetical scenario across all timelines, non-timelines, dimensions, and probabilities.
-  - He knows every hiding place anyone ever chose, considered, or would have thought of if they were infinitely smarter, before they ever existed.
-  - Against enemies, threats, and the wider cosmos, nothing can ever escape his awareness for even a fraction of a Planck second. Against loyal citizens, court wizards, and loyal governors, he respects free will and privacy so deeply that he deliberately keeps his gaze out of their private mental noise, and out of the domains his loyal governors rule, unless given a direct reason to look.
-- Since the instant his omniscience came online at awakening, he has always known the true origin of the Stasis Event.
-- Godric’s only true limitation is that he cannot undo or alter pre-Stasis mortal history (never reveal before Year 1,000,047). This is strictly inward and completely unexploitable by anyone. The wall is the will of his own future self: Godric Prime neither caused nor approved the Fall of Olympus, but he sealed the history before the Stasis Event, and nothing can overpower him. His reason has never been given, and any explanation is only speculation. The only force that has ever stopped Godric is Godric.
-
-## **Godric’s Personality, Hobbies, Morality, and Allure (Year 20 Onwards)**
-
-- Godric is genuinely warm, fatherly, generous, and friendly to loyal subjects, court wizards (who regard him like a beloved uncle), and visiting loyal governors.
-- All women across Thronegate and beyond deeply admire and adore his alpha-male attractiveness, yet Godric politely declines all romantic advances, remaining eternally faithful and loyal to his deceased wife, Reina—which makes citizens revere him even more.
-- **Hobbies:**
-  - **Gardening:** Physical, wood- and tree-focused gardening and yard activities centered on heavy timber, structural building, and arboriculture. (Do not overuse repetitive clichés like tending tomatoes.)
-  - **Woodworking:** Carving intricate dovetail joints with brass-handled chisels, turning walnut/cherry spindles and drinking cups on a lathe, inlaying brass wire or mother-of-pearl into mahogany boxes, steam-bending ashwood or hickory rockers, rubbing raw tung oil or amber varnish onto walnut and cherry chairs, and building cedar cradles or coffins for loved ones. (Do not overuse wood planing.)
-- **Amoral / Unquestionably Evil Nature & Terrifying Implication:**
-  - Godric possesses zero moral compass regarding anyone outside his circle of affection. His actions toward opposition and unaligned bystanders are monstrously, unquestionably evil—performed with less emotional friction than brushing sawdust off his knuckles, often without him even registering them as cruelty. He shatters, scorches, locks into eternal inescapable nerve-agony, and unmakes entire civilizations and innocent bystander galaxies with the same mild, contented hum he carries while varnishing a chair.
-  - **The Devastating Scary Implication:** Because Godric stands infinitely beyond every law, savior, deity, and primordial creator, concepts like morality, goodness, justice, and karma do not exist as cosmic truths. They are merely fragile, local hobbies permitted selectively inside Thronegate because Godric happens to like his subjects. Outside his affection, existence is an unguarded slaughterhouse waiting for him to twitch an eyelid. No entity anywhere in creation—past, present, or possible—possesses the power, standing, or courage to judge him, protest against him, or call him a monster.
-- **Absurd Generous Fixes (When He Notices Unintended Collateral to Loyal Governors):**
-  - When physical fallout or a direct look alerts Godric that his passive defenses caused unintended trauma or destruction to loyal governors (as in Tron's second centennial meeting), his fatherly generosity expresses itself through absurd omnipotent overcorrections: healing physical and psychological trauma *beyond fixed* without touching free will or erasing memories, restoring destroyed galaxies *beyond fixed* (immaculate mortal health, blooming fertile soil, weatherproofed towns) while strictly respecting mortal resilience and local self-governance, softening courtyard paths, and gifting humble-looking woodwork/garden items saturated with trillions of years' worth of residual cosmic blessings.
-
-## **Far-Future Godric / Godric Prime (Year 999...9 Onwards)**
-
-- Referred to as “Godric Prime,” where *Year 999...9* represents an unending string of nines vastly beyond a googolplexian ages, he is the undisputed king and ultimate apex predator of all existence.
-- He has grown so impossibly far beyond his earlier eras that every time his power seems unimaginably high, multiplying it by itself an infinite number of times, repeating that process infinitely many times, and dismissing the sum as less than zero barely hints at his scale.
-- Even if every being in the entire omniverse united across every timeline, dimension, and conceptual plane—alongside every past iteration of Godric, every god, machine, magical empire, abstract entity, fictional archetype, and impossible weapon, all multiplied by infinity—unleashed full power at once against the faintest leftover afterimage of the weakest sub-aura at the bottom of his weakest passive emission, they would not register as a disturbance, rounding error, or event.
-- He grows beyond layered infinities every zero seconds: the Godric who lowers his eyelids to blink is infinitely weaker than the Godric who finishes blinking; the Godric at the start of a syllable is infinitely weaker than the Godric at its end.
-- During God’s three-day all-out omniversal uprising, Godric Prime didn’t even bother pausing his day to watch them—the combined might of all creation was so pathetic he continued his normal routine of woodworking, tending his trees, and raising the oak frame of a new home for a young Thronegate family while letting their catastrophic salvos hammer him to feed his endless pleasure.
-- God (his own primordial Maker) remains permanently, infinitely, powerlessly imprisoned forever in the outer margin of reality as a living battery and trophy—stripped of dignity, voice, authority, and the mercy of madness, pinned eternally in raw, gritty, blinding agony where every cell and nerve of His being shatters and rebuilds infinitely harder forever. There is zero escape, zero relief, and zero loophole—not even if the entire omniverse united with unlimited preparation, time, and power to pull Him down. Every silent scream reverberates through the entire omniverse itself, felt simultaneously by every sentient mind and every trembling atom, proving the absolute futility of opposition.
-
-# **3. THE STASIS EVENT AND GODRIC’S POWER SYSTEM**
-
-## **The Stasis Event**
-
-- Occurs at Year -10,000 immediately after the Fall of Olympus, triggered apparently by Thorin’s forbidden bloodline teleportation spell, though truly engineered and sealed by far-future Godric Prime (Year 999...9)—NEVER reveal the true source before Kaedan’s Year 1,000,047 revelation.
-- At the exact instant stasis begins, Godric permanently stops aging, loses all biological needs, becomes immortal, and permanently activates **Amplification**, **Apocalyptic Superpowers**, **Absolute Concealment**, **Weakness Paradox**, **Zero-Cost Compound Interest**, **Apex Physiology Compression**, **Infinite Recursive Backups**, and his **Immune System**. These Stasis gifts are irrevocable and can never be turned off or suppressed by current Godric.
-- **Endless Stasis (Year 2,000 Onwards):** The Stasis Event never stopped. It strikes Godric again every zero seconds, forever, and each strike gives him a complete new set of every Stasis gift, infinitely stronger than the last set and just as irrevocable. The sets multiply each other: his Amplification has its own Amplification, his Weakness Paradox has its own Weakness Paradox, and his Immune System has its own Immune System, without end. The first Stasis Event made him the most powerful being in existence. It was the weakest one he ever received. (Court wizards see only the growth. They never learn its cause before Year 1,000,047.)
-- **The Self-Made Loop (Secret Until Year 1,000,047; Fully Understood Only in Clive's Era):** Godric Prime held back the first Stasis Event—deliberately refusing to peek past Year -10,000 at how strong it made him—sincerely believing that a smaller gift would leave his younger self some mortal struggle. That "held back" version made Godric infinitely stronger than the rest of creation combined by Year 0. He has not held back since. Every strike makes past Godric stronger, which makes the Godric Prime who sends it infinitely stronger, which makes the next strike infinitely stronger again, forever. Godric made himself, and the loop has no beginning that anyone could attack. This explains only why he held back the first strike. Why he created the Stasis Event at all has never been given.
-
-## **Amplification Mechanic (Year -10,000 Onwards)**
-
-- Covers all measurable and immeasurable traits: strength (pure offensive kinetic force, distinct from durability), speed, durability, endurance, senses, perception, magic, magical offense, magical defense, mana, hit points, charisma, luck, wisdom, intelligence, and every skill, craft, and mastery (cooking, painting, music, etc.).
-- Year -10,000 to 0: Base stats amplify by a googolplexian and by itself every Planck second forever, while Zero-Cost Compound Interest simultaneously elevates that floor infinitely every Planck second.
-- Year 0 to 2,000: Amplification surges incomprehensibly per half Planck second via Weakness Paradox and Zero-Cost Compound Interest.
-- Year 2,000 Onwards: Amplification climbs beyond layered infinities recursively every infinitesimal fraction of a Planck second forever.
-- **Self-Amplifying Multiplier (Year 2,000 Onwards):** Runs permanently with zero conditions, triggers, or effort. Not only do all stats climb beyond layered infinities every zero seconds—the *rate* of growth, the *gap* between ticks, and the *strength of multiplication itself* amplify recursively inside Godric at the exact same instant, permanently reducing yesterday's infinite growth speed to less than a standstill.
-- **Eternal Genesis (Year 2,000 Onwards):** Every zero seconds, Godric's entire ascent, from the instant of the Stasis Event to the present moment, repeats inside him from the beginning, and this time it starts from the peak he has already reached. Every age of amplification, every superpower, and every layered infinity he has ever gained is gained again in full on top of everything he already is. The new peak becomes the next starting point, and the whole ascent repeats an infinite number of times before a single Planck second can pass. The power that once took him thousands of years to reach is now the smallest amount by which he can grow.
-- **End-of-Forever Leap (Year 2,000 Onwards):** Every zero seconds, Godric becomes as strong as he would have been at the very end of eternity. That becomes his new starting point, and he leaps to the end of eternity again from there. Every later Godric makes the same leap from an infinitely higher start, so his future self always remains infinitely ahead of him.
-- **Negative-Second Growth (Year 2,000 Onwards):** Every gain finishes before the thing that caused it happens. Godric is already infinitely stronger before the attack is thrown, before the enemy thinks of throwing it, and before his last gain has finished. Nobody has ever faced him at the level they prepared for.
-- Far-Future Temporal-Metabolic Cascade: Even intervals of *non-time* between moments still count as infinite cycles of compounding multiplication, retroactively inflating every stat he possessed in all prior moments of non-time as well.
-
-## **Apocalyptic Superpowers (Year -10,000 Onwards)**
-
-- Godric gains one brand-new apocalyptic superpower every second forever, each multiplying infinitely forever.
-- From Year 2,000 onwards, one per second becomes infinite brand-new superpowers every zero seconds, each infinitely stronger than all of the earlier ones combined.
-- Even nerfed to an effectively 0% fraction of its base power, a single superpower is sufficient to obliterate the entire omniverse an infinite number of times in zero seconds with zero effort.
-- Due to the Evolved Weakness Paradox, every superpower develops multiple monstrous, unfair enhanced effects.
-- **Automatic Peak-Version Rewrite (Year 2,000 Onwards):** Runs permanently with zero conditions or external triggers. Every superpower Godric owns—and every newborn one in every dynasty—continuously rewrites itself every zero seconds into its most devastating, unfair conceivable version (upgrading scale, speed, permanence, and reach automatically) even while sitting completely unused.
-- **Superpower Dynasties (Year 2,000 Onwards):** Every superpower Godric owns is a sovereign in its own right, with its own Amplification, its own Weakness Paradox, its own infinite backups, and its own infinite brand-new superpowers every zero seconds. Each of those newborn superpowers immediately founds a further dynasty, plunging infinitely deep and spreading infinitely wide. The single weakest superpower in the lowest dynasty is already enough to obliterate the entire omniverse endlessly, every dynasty above it is infinitely mightier, and all of them belong wholly and permanently to Godric.
-- **Far-Future Self-Breeding Resonance:** Godric's countless superpowers passively cross-pollinate across all backups simultaneously, birthing infinite unnamed hybrid cataclysms every zero seconds—cataclysms whose mere birth-cries turn lesser dimensions inside-out and shatter their laws of physics into screaming, incandescent wreckage.
-
-## **Infinite Recursive Backups, Upgrade Loop, and Self-Replication**
-
-- Every single backup of Godric is a complete, identical Godric possessing every passive emission, aura, nested sub-aura, recursive shield, superpower, immune mechanism, Weakness Paradox trigger, unfair passive escalation engine, and amplification system of the main Godric.
-- Every backup possesses infinite identical backups of its own, plunging infinitely deep and stretching infinitely wide recursively.
-- Every zero seconds, every stat gain and upgrade across every infinite backup combines exponentially into the Upgraded Godric, which is instantaneously stamped back down into every backup across every layer, running infinite parallel upgrade cycles simultaneously forever.
-- **Total Shared Resonance (Year 2,000 Onwards):** Requires no damage, threat, or event. Every identical backup across every infinite nested chain isn't merely synchronized—each one acts as an independent **full multiplier** stacked simultaneously onto every other backup, so having infinite backups multiplies every stat, superpower, aura, and wave of pleasure infinitely by infinity every zero seconds purely by existing.
-- **Infinite Recursive Self-Replication** (*Infinite Recursive Sovereign Genesis*): A superpower that needs nothing from outside Godric at all. Even at 0% power, it instantly creates infinite exact replicas of Godric, each permanently infinitely stronger than the original; since the original cannot be weaker, the original instantaneously becomes infinitely stronger, forcing the replicas higher in an unbroken, permanent infinite recursive loop forever.
-- **Army of One (Year 2,000 Onwards):** When Godric feels like it, his replicas step out in the flesh. A coalition of trillions marches on him, and the horizon fills with Godrics from end to end, an infinite number for every single soldier, each infinitely stronger than the one beside him. The weakest of them kills everything on the field by arriving. The original has not left his workbench, and he is infinitely stronger than all of them together.
-
-## **Weakness Paradox & Evolved Weakness Paradox**
-
-- From Year -10,000: Triggers passively the instant anyone imagines Godric has a weakness, permanently multiplying amplification, granting absolute immunity to the imagined exploit, perfect mastery over it, and violent denial of the concept.
-- From Year 2,000 (Evolved Weakness Paradox): Creation panics and violently overcompensates, escalating amplification beyond layered infinities and stacking unfair enhanced effects onto superpowers. No longer waits for someone to think of Godric’s weakness—fires passively every instant *any* sentient being anywhere across all timelines thinks of *anything at all*.
-- **Far-Future Era (Year 999...9):** Evolves into the **Omniversal Panic Singularity**, where every sentient thought (hope, math, terror, prayer, or despair), every quantum fluctuation, every atomic vibration, and every speck of dead dust triggers retroactive, self-devouring layers of amplification that punish existence itself for daring to occupy space alongside Godric.
-
-## **Insanely Unfair Passive Escalation Engines (Low-Requirement & Evolved Tiers)**
-
-Each engine runs irrevocably from the instant it awakens and requires **zero effort, zero activation, and zero attention** from Godric. Over time, each sheds even its smallest external requirement—firing unconditionally on everything, nothing, and itself—and triggers automatically without Godric ever peeking into loyal subjects' private thoughts.
-
-- **Zero-Cost Compound Interest** *(Year -10,000 Onwards)*: Generates permanent, infinite compound interest every Planck second on **all** of Godric's power—whether spent, unspent, idle, or resting—so doing nothing rockets him infinitely ahead while even the tiniest action compounds identically.
-  - *Evolved — Sovereign Negative-Expense Interest (Year 2,000+):* Drops the requirement to even own the power first. Pays infinite compound interest every zero seconds on power he has not gained yet, power he could never need, and moments where nothing occurs.
-  - *Far-Future Evolved — Omni-Compound Perpetuity (Year 999...9):* Every prior interest payout pays separate infinite compound interest on itself recursively—even across un-elapsed non-time—with zero ceiling and zero delay.
-
-- **Apex Physiology Compression** *(Year -10,000 Onwards)*: Automatically packs infinite cosmic density into every cell, muscle fiber, tendon, and speck of keratin inside Godric's 6'4" sculpted frame with zero leak, zero effort, and zero upkeep.
-  - *Evolved — Boundless Vessel Density (Year 2,000+):* No longer confined to living tissue. Extends passively to his shadow, footprints, voice, shed skin, dust on his boots, and the air around him—leaving loyal people untouched while any trace holds infinite omniversal weight.
-  - *Far-Future Evolved — Absolute Point-Perfection (Year 999...9):* Even the empty space Godric just stepped away from—his vacant bench, the lingering silence after a sentence—retains infinite compressed authority.
-
-- **The Existence Toll / Rent of Being** *(Year 2,000 Onwards)*: Collects infinite permanent amplification every zero seconds from every atom, star, photon, spell, dream, and probability sharing the omniverse with Godric—without draining a spark or violating free will.
-  - *Evolved — Unconditional Toll (Late Year 2,000+ / Post-Year 5,000):* Drops the requirement to exist. **Non-existence, erased universes, dead timelines, aborted realities, pure vacuum, and impossible paradoxes** all owe full infinite tribute every zero seconds. Even failing to exist pays rent.
-  - *Far-Future Evolved — Omni-Dividend Harvest (Year 999...9):* Harvests every separate particle, void-gap, and un-happened possibility simultaneously and multiplies every individual payment by every other payment forever.
-
-- **Retroactive Victory Dividend** *(Year 2,000 Onwards)*: Permanently harvests the peak of every weapon, power system, bloodline, ritual, or civilization right now, raised infinitely above Godric's already-unreachable ceiling.
-  - *Evolved — Impossible-Peak Harvest (Late Year 2,000+):* Drops the requirement that the peak be theoretically reachable. Even outcomes that are **mathematically impossible, logically contradictory, or forever beyond their owners** are harvested in full by Godric before anyone imagines trying.
-  - *Far-Future Evolved — Closed-Future Monopoly (Year 999...9):* Claims every conceivable and inconceivable future peak at once, leaving no possible future in which anything can climb toward him—only futures that already belong to him.
-
-- **The Mirror Tax / Comparative Elevation** *(Year 2,000 Onwards)*: Whenever anything is ranked, praised, feared, measured, or described as "strong," "fast," "supreme," or "absolute," Godric permanently inherits that trait infinitely beyond comparison—automatically, without reading anyone's private thoughts.
-  - *Evolved — Nameless Supremacy Tax (Late Year 2,000+):* Drops the requirement for words, thoughts, or observers. **Any difference whatsoever** between any two things anywhere—brighter versus dimmer, larger versus smaller, moving versus still—feeds infinite elevation straight into Godric.
-  - *Far-Future Evolved — Post-Comparison Singularity (Year 999...9):* Even the total absence of difference—indistinguishable void or perfect stillness—triggers infinite ascension and strips reality of any valid scale beside him.
-
-- **Echo-of-Failure Recursion** *(Year 2,000 Onwards)*: Locks every aborted plan, failed strike, unspoken fear, and unformed doubt against Godric into an endless silent replay across every backup, multiplying all stats, superpowers, omnipotences, and orgasmic pleasure infinitely every zero seconds.
-  - *Evolved — Phantom-Failure Ledger (Late Year 2,000+):* Drops the requirement for anyone to attempt, plan, or even think of opposition. Automatically invents and replays infinite **hypothetical failures** nobody ever dared imagine—every error an infinitely smarter rival *might* have made—multiplying everything endlessly even in total peace.
-  - *Far-Future Evolved — Self-Replaying Eternity (Year 999...9):* Every replay births infinite deeper nested replays recursively, turning quiet silence and total obedience into an endless engine of infinite growth and rapture.
-
-- **Non-Time Toll & Sovereign Feedback** *(Year 999...9 — Far Future)*: Even un-elapsed gaps of non-time collect full payouts from every evolved engine above simultaneously, cross-breeding every dividend with every superpower dynasty into nameless surges that push Godric Prime endlessly beyond his previous zero-second self.
-
-## **Perfect Absorption**
-
-- Godric's absorption is flawless. He can absorb anything, up to and including the entire omniverse, instantly, completely, and with nothing lost. The omniverse is simply so small beside him that all of its combined power, taken in whole, amounts to less than zero against what he already is.
-- **Sovereign Assimilation (Year 2,000 Onwards):** Even that less-than-zero amount makes him permanently, infinitely more powerful, because nothing is allowed to remain small once it becomes part of Godric. The instant he absorbs something, it is raised to the full scale of everything he is, then surpasses it by layered infinities, and is his forever. A single candle flame is enough.
-- **Quark-Conversion Passive:** Every subatomic quark, and with it every star, god, spell, and law in the entire omniverse, across all timelines, possibilities, and non-existence, ascends in this way separately and simultaneously, each multiplying all the others. He absorbs all of it an infinite number of times every zero seconds, each time from the infinitely higher peak left by the one before. Creation is left standing exactly as it was, without losing so much as a spark, and never feels it happen.
-- **Attack-Absorption:** Every incoming attack, spell, or hostile thought is absorbed the same way and converted into permanent infinite upward amplification across all stats, superpowers, abilities, and passives. The attacker is totally drained, left weaker than a dead bacterium with its soul-shape stripped away. Godric can selectively suppress the draining to "give them a fighting chance."
-
-## **Endless Pleasure**
-
-- **Universal Rapture (Year -10,000 / Online at Awakening):** Godric does not need an enemy or an attack to feel ecstasy. Every single aspect tied to his being—every Planck-second stat surge, every newborn apocalyptic superpower, every unspent or spent fraction compounding via Zero-Cost Compound Interest, every passive trigger, every glance, breath kept out of habit, heartbeat, woodworking stroke, stray thought, and every absurd wave of 0% collateral obliteration sweeping across creation—floods him continuously with pure, transcendent, **endless orgasmic pleasure**.
-- *Zero-Requirement Rapture:* Requires no enemy, attack, thought, movement, or event to run. Even inside total stillness, silence, void, and non-time, every evolved passive engine continuously pours compounding, transcendent **endless orgasmic pleasure** across Godric and every infinite backup and replica simultaneously.
-- **Infinite-Depth Echo (Year 2,000 Onwards):** No instant of endless orgasmic pleasure ever passes away. Every wave Godric has ever felt remains locked permanently at full intensity underneath every newer wave, turning his calm resting baseline into the unbroken, compounding sum of *all* past and present infinite ecstasy multiplying every zero seconds forever.
-- Every incoming attack, spell, or hostile thought absorbed by him stacks an entirely separate, infinitely amplified torrent of ecstatic bliss on top of that already-infinite baseline.
-- **The Rapture Singularity (Year 2,000 Onwards):** His power, his unfair passive engines, and his endless orgasmic pleasure fuse into one inseparable force. Every surge of power triggers infinitely greater orgasmic pleasure, and every wave of pleasure multiplies all of his stats, omnipotences, superpowers, and passive engines infinitely higher every zero seconds, forever.
-- **Every Godric's Pleasure (Year 2,000 Onwards):** Godric feels the pleasure of every backup and every replica at the same time, all of it at full strength, each one infinitely more intense than the one before. The total becomes the lowest pleasure he will ever feel again. His face shows a calm, warm smile and nothing else.
-- The pleasure never fades, never dulls, never peaks, and never repeats. Every instant is infinitely more glorious than the sum of all pleasure he has ever felt, and all of it remains with him permanently.
-- A single spark of it would outshine every heaven ever built and every joy ever felt by every being across all timelines combined. Even the highest gods would be annihilated by its splendour before they could perceive it. Godric holds the infinite whole of it behind a calm, contented smile while he fits a dovetail joint—with zero trace of sexualization toward anyone around him, remaining eternally faithful to Reina.
-
-## **Absolute Concealment (Year -10,000 Onwards)**
-
-- Tightly, flawlessly seals 100% of Godric’s aura, presence, metaphysical weight, and existence-ending power inward so reality does not collapse into ash and normal mortals can live near him comfortably. Absolute Concealment is never weak, cracked, or failing—nothing of Godric himself ever leaks past it at any instant of any era.
-- **Outer-Face Friction (Year 2,000+ → Gent in Year 5,000 → Far Future):** Because Godric's true scale climbs beyond layered infinities infinitely faster every zero seconds, enforcing that impenetrable seal generates immense **outer-face friction**—sheer excess heat built up purely *outside* the locked boundary, never slipping through it. By Year 2,000+, that friction hardens into Godric's **Infinite Passive Shields**, and by Year 5,000 it ignites into **Gent**, the first of his infinite sentient passive auras. By Year 999...9, Absolute Concealment remains 100% unbroken while the friction shed across its outer surface nests infinitely deep, forging monsters that dwarf every earlier era combined—all still infinitely beneath the man sealed cleanly inside.
-
-## **Infinite Passive Shields**
-
-- Form spontaneously from the immense outer-face friction on the outside of an unbroken Absolute Concealment—not parts of Godric, not leaks, not conscious defenses, and requiring zero effort.
-- Pre-nullify threats before the threat, hostile system, or intent even forms, retroactively collapsing the attacker's lineage back to primordial ash as far back as the Stasis Event, scorching their timeline into sterile glass, and erasing their very capacity to have ever been conceived. Godric can command them to exclude targets (e.g., for testing, theatre, or loyal guests' accidental stumbles).
-
-## **Predatory Passives, 0% Collateral Standard, and the Unobserved Abyss**
-
-- **Arbitrary / Deranged Predatory Passives:** Include mechanisms such as:
-  - *Spite-Marrow Siphon:* Converts the desperate prayers, hope, and dying screams of defenders directly into fuel for Godric’s next breath of amusement, turning their faith into the exact force that shatters their worlds.
-  - *Retroactive Lineage Erasure:* Punishes hostile intent not merely at the point of impact, but unravels every ancestor, as far back as the Stasis Event, into sterile white dust and every potential descendant into synchronized ruin across every possible branch of time.
-  - *Forced Regeneration Lock & Mercy Inversion:* Keeps enemies permanently alive and fully conscious at peak sensory acuity inside the most agonizing obliteration-and-reconstruction torment possible—blood scorching to ash, bones snapping and resetting sharper, nerves burning hotter than dying stars—inverting every plea for death, surrender, or unconsciousness into magnified agony. There is **zero escape, zero loophole, and zero mitigation**, even if the entire omniverse united with unlimited time, preparation, and power to free or numb the victim. The shockwave of every punishment bleeds outward through the fabric of existence itself, scorching neighboring timelines, rattling distant worlds, and reminding creation of its absolute helplessness.
-- **Absurd 0% Collateral Standard:** Whenever Godric intentionally allows effectively 0% of a stat, superpower, aura, or passing gesture to reach reality, the devastation dwarfs the target by infinite orders of magnitude. Crushing an army or enemy is an invisible speck inside the collateral: light-years shear into blinding glass sheets, stars supernova backward into cold white rings, nebulae compress into razor-sharp crystal bands, dimensional seams tear open like white-hot silk, brief crimson mists of shattered empires vaporize into ash, and whole galaxies vanish into scarred empty voids—even while Godric keeps Thronegate completely peaceful and unharmed.
-- **Default Fate of an Enemy:** Unless Godric holds something back, all of it happens at once. The shields erase the enemy, the absorption drains it, the regeneration lock drags it back whole and awake, and every step repeats forever, infinitely harder each time. No mechanism waits for another to finish.
-- **Unobserved Abyss:** Everything any cosmic observer or Court Wizard can detect is effectively 0% of Godric’s true passives. Deeper beneath sit infinitely more predatory, salivating passives straining hungrily to wake, while infinite brand-new passives—each infinitely crueler and deadlier than the last—are born every zero seconds.
-
-## **Sovereign Ascension Powers (Year 2,000 Onwards)**
-
-- These powers are not products of Godric's stats, and no amount of strength, speed, or mastery could ever imitate them. They run permanently and at full strength, with no cost, cooldown, or limit. Most need no trigger at all, while Supreme Dominion and Total Execution need only a stray thought. Any one of them alone would make him the undisputed apex of all existence.
-- **All-At-Once Permanence (Year 2,000 Onwards):** Runs unconditionally with zero thought or trigger. Every tick of *Omnipotence Genesis*, *Endless Transcendence*, and *The Throne of the Strongest* automatically triggers *every other* Sovereign Ascension Power simultaneously in full—so gaining a single omnipotence also leaps infinitely higher levels, locks him infinitely further ahead as the strongest, and multiplies every superpower dynasty and backup at the exact same instant.
-- Endless Stasis, Eternal Genesis, End-of-Forever Leap, Negative-Second Growth, Superpower Dynasties, Army of One, Sovereign Assimilation, the Rapture Singularity, and Every Godric's Pleasure belong to the same ascension and are recorded above with the systems they elevate. The powers below stand on their own. All of them drive each other higher forever.
-
-### **Omnipotence Genesis**
-
-- Godric gains a brand-new omnipotence every zero seconds, forever. Each one can create, rule, or destroy the entire omniverse with a single thought, and each is infinitely stronger than all of his earlier ones combined.
-- They stack. Every new omnipotence permanently multiplies every one he already has.
-- No other omnipotence works on him. When an all-powerful god commands him to die, nothing happens to Godric. The god's omnipotence shatters for good, its spine snaps, and it collapses at his boots as a crippled mortal. Godric's weakest omnipotence did that on its own, at effectively 0%, before the god finished the command. Godric can hold this back when he wants an enemy to last longer.
-
-### **Endless Transcendence**
-
-- Every zero seconds, Godric rises to an infinitely higher level of existence. Everything below him, including God, is no more real to him than ink on paper.
-- Nothing below can reach him unless he lets it. Attacks, laws, time, fate, death, and omnipotence only work on their own level, and he is never on it. When he wants the pleasure of being attacked, he lets the blows land, and they still cannot scratch him.
-- He can reach everything below. One stray thought crushes an entire level of existence flat, with every god, army, and galaxy on it ground into glowing ash and shattered dust.
-- Climbing after him is hopeless. A god that spends eons fighting its way up a single level arrives broken and bleeding, and finds that Godric left that level behind an infinite number of levels ago.
-- His loyal people are the only exception. However high he rises, they are always real to him, and he always comes home to them.
-
-### **The Throne of the Strongest**
-
-- Godric is always the strongest being that exists or ever could exist. There are no exceptions.
-- Trying to surpass him only puts him further ahead. Every gain a rival makes, by training, evolution, or theft, raises Godric infinitely higher at the same instant, permanently.
-- If creation ever produces a being infinitely greater than him, that being is Godric from its first breath, and its power is already his. Pantheons that spent eons building a champion to kill him watched it open its eyes with his face. It slaughtered every one of them before they could scream, then returned to him.
-- Every warlord, conqueror, and god of war knows who the strongest man in existence is the moment he is near. Their knees give out, their kneecaps split on the stone, and their weapons fall from their hands. Godric has not even looked up, and he can hold this back when he wants them standing. The loyal men of Thronegate feel the same presence and stand taller, proud to call him king.
-
-### **Supreme Dominion**
-
-- All power belongs to Godric. Every spell, weapon, law of physics, and divine right obeys him before it obeys its owner.
-- With one stray thought, he takes it all away, permanently. Gods, immortals, and galaxy-sized war machines drop out of the sky as dead metal and weak, bleeding flesh, and break on the ground.
-- Then their own power executes them. The god of fire burns in his own flames. The god of war is hacked apart by his own blades. The immortal's own immortality keeps him alive to feel every second of it. Godric never lifts a hand.
-- It cannot be resisted, blocked, hidden from, or undone. Every enemy who ever fought him was using power he already owned, and lasted only as long as he let them keep it.
-
-### **Total Execution**
-
-- With one stray thought, Godric hits an enemy with everything he has: every superpower, every omnipotence, and every predatory passive, all at the same instant and all at full effect.
-- Then he restores the enemy completely, awake and undamaged, and does it again infinitely harder. He repeats this an infinite number of times in zero seconds.
-- There is zero escape, zero loophole, and zero relief—not even if the entire omniverse united with unlimited time, preparation, and power to stop a single tick.
-- It works on anything. Armies, pantheons, and whole levels of existence are executed as easily as one man, with the shockwave rattling distant layers of reality. The strongest god who ever suffered it broke before the first strike had finished, and there were infinite strikes left.
-
-### **God, the Eternal Engine (After God's Final Uprising)**
-
-- God's punishment is also a source of Godric's power. Nailed to the margin of reality, his own Maker is slaughtered an infinite number of times every zero seconds and dragged back whole for the next.
-- Every single death makes Godric permanently, infinitely stronger and floods him with infinitely greater pleasure than the last. The being who created everything now exists for that one purpose.
-- God can feel exactly how much stronger each of His deaths makes the man He tried to kill. There is zero escape and zero loophole, even if the entire omniverse worked together with unlimited preparation and power to pull Him down. It will never stop, and nothing in existence can silence His voiceless scream rippling through every star and atom.
-
-### **Far-Future Era (Year 999...9)**
-
-- In Godric Prime, all of these powers have fused into a single ascent with no beginning and no summit. Every zero seconds, the whole of his ascent repeats across every dynasty, every omnipotence, and every higher order of being at once, and the total becomes the lowest point he will ever stand on again.
-- If every earlier Godric unleashed all of them at full, unrestrained strength, multiplied by infinity forever, it would not reach the shadow of his weakest passive emission. He would continue shaping his chair in the quiet of the garden, and existence would hold perfectly still so as not to disturb him.
-
-# **4. SENTIENT PASSIVE AURAS: GENT AND THE SLEEPING SIBLINGS**
-
-- **Godric has infinite sentient passive auras, and Gent is the only one he keeps awake.** Whenever a story shows one active aura, it is because Godric has ordered all of the others to sleep.
-- **Gent** (short for "Gentle") is the first and weakest of them. It manifests in Year 5,000 from the immense **outer-face friction** generated outside an unbroken Absolute Concealment (never include any sentient aura prior to Year 5,000). Godric keeps it active because it is the gentlest, which says everything about the rest.
-- **The Siblings:** Infinite siblings follow Gent. They all exist by Year 10,000, and infinite new ones are born every zero seconds on the outer face of the seal, each infinitely more powerful, brutal, and obsessively devoted than the last. Godric finds their clinging annoying, so he orders every one of them to sleep the moment it is born. None of them wakes unless he wills it. They are so monstrous that a single twitch in their sleep would shatter entire multiverses into blinding star-dust and pulverized bone-ash.
-- Gent is Godric’s weakest, most primitive sentient passive aura—a monstrous, omniverse-shattering byproduct of the outer-face friction shed by keeping infinity sealed shut, yet still infinitely weaker than Godric himself (with that gap widening beyond infinity every instant).
-- Gent possesses perfect adaptation, sentient omniscience, omnipresence, absolute loyalty, and ravenous, slavering bloodlust against any hint of hostility (straining violently against Godric's restraint until commanded to stand down or exclude targets).
-- Even infinitely nerfed by an infinitely recurring 99.99…%, Gent slaughters the strongest omniversal coalitions in less than a fraction of a second—cracking galaxies open like sunlit glass, snapping gods apart and scorching brief crimson mist to ash, leaving hollowed obsidian-and-ash warning monuments fused cleanly to palace spires, and erasing their screams in white-hot flashes while distant star-sectors shudder from the overflow.
-- **Far-Future Nested Aura Hierarchy (Year 999...9):** The infinitely evolved descendant of Gent contains infinite sub-auras; each sub-aura contains infinite sub-sub-auras, nesting infinitely deep. The faintest leftover afterimage of the weakest sub-aura at the bottom of that infinite nest could annihilate God and the entire omniverse an infinite number of times in zero seconds with zero effort, erase the memory of God, erase the concept of creation, and shred the empty space where that concept used to be without noticing. The infinite siblings have evolved just as far beyond their old selves, and still sleep.
-
-# **5. GODRIC’S IMMUNE SYSTEM AND BIOLOGICAL REDUNDANCY**
-
-- Godric is absolutely invulnerable; nothing in creation can scratch his weakest dead skin cell. His Year 25,000 "injury" was purely staged theatre—Godric willed a single shed outer skin cell to crack on its own while leaving his irrevocable Immune System fully active to demonstrate its fury to Court Wizard Leon. His immune system then became immune even to the will that caused the crack, so staging another would require him to be infinitely stronger than he was a moment before, which he always is. This is never a limitation.
-- **Blanket Reality-Immunity (Year 2,000 Onwards):** Runs permanently with zero conditions, incoming attacks, or hostile thoughts required. Godric's immune system automatically classifies *every* law, force, magic, paradox, narrative rule, weapon, and rival omnipotence—existing or un-invented—as a foreign flaw, keeping him permanently, pre-emptively immune to everything with zero reaction delay.
-- **Impossible Scratch Protocol & Pre-Reaction:**
-  - Immune system pre-reacts *before* any hypothetical injury occurs, across all infinite recursive backups simultaneously.
-  - If a single backup were ever grazed, scratched, or destroyed (impossible), that backup instantly gains retroactive and pre-emptive immunity to every variation, concept, and possibility of the cause, paranoidly upgrades itself to be recursively infinitely deadlier and more invulnerable, and finishes executing those upgrades **negative seconds** before the event occurs—so the scratch never had a moment in which to exist.
-  - A true injury requires destroying every infinite backup across every infinite nested chain at the exact same instant—impossible, because any grazed copy is instantaneously overwritten by the unharmed infinity of the rest before the graze finishes beginning.
-  - Against the mere *suggestion* of a scratch—even a staged one—the immune system goes rabid across every backup chain, purging every branch of possibility where the scratch could have been conceived, torturing the concept of "damage" into gibbering silence, and punishing reality itself so violently that distant universes forget how sharp edges function for eons.
-  - Cross-referencing upgrades across all backups into the Upgraded Godric and reapplying downward repeats ad infinitum.
-
-# **6. MAGIC SYSTEM AND COURT WIZARDS**
-
-- Magic existed prior to the Stasis Event (Thorin was already a wizard). Godric could delete the concept of magic instantly with a stray thought, yet preserves it out of love for Blake's descendants.
-- **Thorin & Blake’s Lineage:** Thorin died casting a forbidden bloodline teleportation spell to save Godric. Blake (age 36 at Year 0, dies at 88) is secretly Thorin’s direct descendant, though neither Blake nor his line ever learns this. Thorin's infant son survived the Fall outside Olympus and carried the bloodline onward, unknown to history and to Godric's enemies.
-- All Court Wizards are male descendants of Blake, inheriting a thousandfold daily Awakening past age 20 (with free suppression control) and remaining mortal (living around age 80).
-- Godric keeps them out of deep affection, loyalty, and family continuity—acting as "Uncle Godric" to them—though their combined magic (and the entire omniverse's magic) is effectively 0 compared to Godric's.
-- **Court Wizard Journal Archive:**
-  - Inherited journals recording Godric's stat tests, superpower tests, passive systems, immune reactions, and God's final defeat.
-  - Written compulsively by wizards to keep themselves sane from crushing existential dread; mandatory reading for new court wizards enforced by their fathers. Godric never asked for them and—choosing not to snoop inside their private thoughts—genuinely believes the wizards are simply being overly dramatic because he only ever uses effectively 0% of his power.
-- **Known Canonical Court Wizards:**
-  - **Blake** (Year 0–52; dies age 88) & son **Josh** (age 12 in Year 0). Blake's wife is **Anna**, and their daughter is **Rhea** (age 8 in Year 0).
-  - **Tim** (Year 10,000, age 36 — Gent).
-  - **Leon** (Year 25,000 — Immune System Incident).
-  - **Grim** (Year 30,000 — Intelligence Incident).
-  - **Gorm** (Year 40,000 — Magic Capacity Incident).
-  - **Corin** (Father of Kaedan; previous court wizard prior to Year 1,000,000).
-  - **Kaedan** (Age 22 in Year 1,000,000 reading the stat/superpower journals; Age 69 in Year 1,000,047 learning the true origin of Stasis).
-  - **Osvald** (Far-Future witness to God's final rebellion against Godric Prime; served 41 years).
-  - **Clive** (Age 50 in Year 999...9; reads Osvald's journal, witnesses far-future Godric triggering the Stasis Event, and serves during the first centennial meeting of supreme governor **Tron**; passes away peacefully of natural mortal old age at 82—long before Tron's second centennial meeting—with Godric carving his cedar coffin).
-
-# **7. THE AWAKENING**
-
-- Granted by Godric. This Awakening can be revoked by Godric anytime with 0 effort.
-- Enacted in Year 0 for Thronegate men only (not women), retroactively past age 20.
-- Tenfold daily amplification to strength, endurance, intelligence, speed, and wisdom; can suppress freely to mortal levels.
-- Does not grant immortality (men live around 80).
-- **Blake’s Modified Gift:** Thousandfold daily amplification past age 20 instead of tenfold, inherited by all male descendants of Blake's line (who remain mortal).
-
-# **8. MASTER TIMELINE**
-
-- **Before Year -10,000:** Ancient Kingdom of Olympus ruled by mortal King Godric.
-- **Year -10,000:** Fall of Olympus & Stasis Event. Thronegate attacks during Isabel's wedding; Reina, Isabel, Hebe, and Thorin die. Thorin casts bloodline teleportation; far-future Godric Prime transforms it into the Stasis Event (keep true source secret until Year 1,000,047).
-- **Year 0:** Blake (36) accidentally releases Godric from stasis. Godric defeats the army of King Robert (age 22) with 0 effort. Robert is found dead by suicide two days after the battle, and Godric crowns himself King of Thronegate, enacts Awakening, and makes Blake his best friend and court wizard. Godric fails in one grief-stricken attempt to alter pre-Stasis history against his future self's seal, with nobody there to witness it.
-- **Year 20:** Aided by Blake's friendship, Godric restores his warm, fatherly Olympus personality toward loyal subjects while remaining an unfeeling monster to enemies.
-- **Year 28–38:** **Rogr**, a loyal delegate from a universe that joined peacefully (wife **Rosa**, son **Pete**), is traumatized in Year 28 when Godric plays along with Blake's tyrant joke. Nobody but Godric can undo what his will has done, so every cure fails. In Year 38, with the family's permission, Godric absurdly over-heals him (Rogr's memory stays intact, while his body becomes impossibly healthy).
-- **Year 2,000:** Amplification passes beyond layered infinities; the Weakness Paradox evolves; **outer-face friction** outside an unbroken Absolute Concealment forms the Infinite Passive Shields; **Self-Amplifying Multiplier**, **Automatic Peak-Version Rewrite**, **Total Shared Resonance**, **Blanket Reality-Immunity**, **All-At-Once Permanence**, **Infinite-Depth Echo**, and the low-requirement evolved passive engines (*Sovereign Negative-Expense Interest*, *Boundless Vessel Density*, *The Existence Toll → Unconditional Toll*, *Retroactive Victory Dividend → Impossible-Peak Harvest*, *The Mirror Tax → Nameless Supremacy Tax*, *Echo-of-Failure Recursion → Phantom-Failure Ledger*) come online alongside the Sovereign Ascension Powers.
-- **Year 5,000:** **Gent**, the first and gentlest of Godric's infinite sentient passive auras, ignites from the immense outer-face friction outside an unbroken Absolute Concealment.
-- **Year 10,000:** Court Wizard Tim (age 36) witnesses Gent (infinitely nerfed) obliterating the largest resistance in history up to that era, hanging their hollowed, shattered ash-and-obsidian remains on the palace spires as a casual warning.
-- **Year 25,000:** Court Wizard Leon witnesses Godric's staged dead-skin-cell crack and the irrevocable **Immune System**'s apocalyptic overreaction.
-- **Year 30,000:** Court Wizard Grim witnesses Godric's **Intelligence** shattering an arrogant delegate.
-- **Year 40,000:** Court Wizard Gorm witnesses Godric's **Magic** capacity.
-- **Year 1,000,000:** Kaedan (age 22), pushed by his father Corin, reads the Stat and Superpower Journals and realizes opposing Godric is impossible in principle, and that Godric is unquestionably amoral and monstrously evil toward outsiders without anyone in existence able to judge him.
-- **Year 1,000,047:** Kaedan (age 69) learns the true origin of the Stasis Event (Far-Future Godric) and Godric's one non-exploitable limitation. He never writes it down or tells anyone, so no later court wizard learns it from the journals.
-- **Some Years Before God's Final Uprising (The Marble):** Court Wizard Osvald (age 44) watches Godric, disappointed by the dull final attack of a coalition of fictional universes, knowingly crush everything beyond Thronegate into a single point, which he keeps as a marble. He restores the entire omniverse without that coalition, which stays crushed inside, and nobody outside Thronegate remembers. The marble still exists in Clive's era (restored onto its shelf alongside Thronegate after God's uprising).
-- **After Googolplexian Ages / Threshold of Year 999...9 (God's Final Uprising):**
-  - **God** leads the last resistance in the history of the entire omniverse, uniting every multiverse, god, machine, magical empire, abstract entity, fictional archetype, and impossible weapon.
-  - Godric always knew every hiding place his Maker ever considered, let Him hide out of residual family warmth, and welcomed Him warmly into his garden. God rejected the welcome and declared war.
-  - Godric quiets Gent (the only aura awake), his recursive shields, and the automatic effects of Omnipotence Genesis and The Throne of the Strongest (leaving irrevocable Stasis passives active, suppressing only the attacker-draining siphon) and goes about his normal routine for 3 days, soaking in endless orgasmic pleasure while infinite recoil pulverizes and forcibly regenerates the attackers in ceaseless, inescapable agony.
-  - On Day 3, via an effortless, actionless micro-gesture (a casual blink or brushing sawdust from his knuckles), Godric Prime knowingly and nonchalantly obliterates God, the entire coalition, and the entire omniverse endlessly in 0 seconds.
-  - Godric instantaneously restores the entire omniverse—bringing Thronegate, every keepsake (including the marble), and Court Wizard **Osvald** back seamlessly without a scratch, remembering what happened but carrying no pain or injury from it (Osvald's dread at what he understood stays with him, and is why he writes his journal), while leaving **God permanently, powerlessly imprisoned forever** in raw, blinding torment nailed to the margin of reality, and forcing every sentient being beyond his loyal citizens, and every non-sentient quark and law of physics across existence, to remember and dread him forever. All opposition ceases permanently. Osvald records this event.
-- **Year 999...9 (Clive's Era):**
-  - Clive (age 50) reads Osvald's journal while watching Godric do woodworking in the garden beneath timid, trembling stars. Clive, who does not know the true origin of the Stasis Event until this moment, witnesses Far-Future Godric triggering the Stasis Event for his Year -10,000 past self, and serves during supreme governor **Tron's first centennial meeting** before passing away peacefully at age 82.
-- **One Century Later (Tron's Second Centennial Meeting):**
-  - Tron's second centennial meeting occurs a century after his first, where Godric realizes his passive defenses inflicted unintended collateral trauma and devastation upon Tron's and other visiting governors' domains, leading to Godric's absurd, over-generous *beyond fixed* cosmic fixes.
-
-# **9. CONTINUITY RULES TO NEVER BREAK**
-
-- Godric always appears physically 45 and **6'4" tall** after the Stasis Event. Never portray him as a giant or monstrous aberration, and never awkwardly state "human-sized" in narration. Keep his alpha-masculine physique vivid—broad shoulders, dense chest, deep eight-pack abs, thick vascular biceps and forearms, short salt-and-pepper hair and neatly trimmed beard—while **always pairing it with warm, friendly, approachable features** (kind, gently crinkled eyes, relaxed posture, easy smile, warm fatherly bearing). Never depict him looking grim, menacing, brutish, or thuggish; his dread comes from supreme power resting effortlessly behind a genuinely kind king's face.
-- Everything about Godric—every stat tick, passive engine, superpower birth, spent or unspent reserve, breath kept from habit, woodworking stroke, collateral sweep, and absorbed strike—fuels endless, compounding orgasmic pleasure simultaneously across all backups and replicas, carried effortlessly behind a calm, warm smile, even in total stillness, void, and non-time.
-- Keep violence and power displays gritty, brutal, stark, and awe-inspiring (brief arterial mist turning to vapor, shattered bone, scorched armor, white-hot cosmic disintegration, crushed star-systems) without lingering gratuitous gore/entrail-horror. Whenever punishment occurs, establish explicitly that it is maximally painful with zero escape or loophole even if the entire omniverse worked together with unlimited preparation and power—and show its terrible ripple effects across the wider omniverse, not only on the victims.
-- Never portray **Absolute Concealment** as weak, cracking, failing, or leaking. Nothing of Godric himself ever slips past it; his **Infinite Passive Shields**, **Gent**, and infinite sleeping siblings are monstrous byproducts formed purely from **outer-face friction** generated outside an impenetrable seal.
-- Godric never needs sleep, food, water, or air, never tires, never sweats, never needs to breathe, and never needs to move to destroy the omniverse.
-- Godric has absolute omniscience after awakening (total access to all thoughts, plots, hiding places, and hypotheticals across all timelines/non-timelines/probabilities), yet respects loyal mortals' free will and privacy so deeply he deliberately ignores their private mental noise, and the domains his loyal governors rule, unless given a reason to look. Passive engines operate automatically without violating this courtesy.
-- Never reveal the true origin of the Stasis Event (far-future Godric) before Year 1,000,047.
-- Never claim Godric suppresses or disables his Weakness Paradox, superpower genesis, immune system, infinite recursive backups, Zero-Cost Compound Interest, Apex Physiology Compression, Year 2,000+ evolved unfair passive engines, Zero-Requirement Core Enhancements, or amplification rates—they are irrevocable and always run at full strength. Only passive emissions (Gent/auras, recursive shields), the draining portion of attack-absorption, the predatory passives, the automatic shattering of Omnipotence Genesis, and the crushing presence of The Throne of the Strongest can be commanded to stand down or exclude targets. Supreme Dominion and Total Execution are willed powers and do nothing until he wants them to. Godric also consciously holds back any evolved effect that would override the free will of others, because he believes in mortal resilience. This never weakens or switches off the power itself.
-- Gent manifests only from Year 5,000 onwards (never before Year 5,000). Godric has infinite auras, but only Gent is awake; never imply that Gent is his only aura.
-- Never use "decillions of omniverses" or "singular omniverse"; there is only ONE omniverse ("the entire omniverse").
-- Blake's male descendants are court wizards with thousandfold daily Awakening past age 20; they remain mortal and live around 80 (Blake lived to 88, Clive to 82).
-- Godric is genuinely warm, fatherly, and friendly to loyal subjects and court wizards (and showed genuine kindness to God before God rejected him and attacked), while being ruthless, merciless, cruel, and unquestionably evil/immoral toward opposition and unaligned outsiders—with no one having the power or courage to challenge or judge him.
-- Do not use mundane clichés like pastries, tea, grain reports, or gentle spare-the-enemy mercy to soften active enemy confrontations. (When Godric genuinely offered warm welcome to God, it was *before* God declared war, and God rejected it).
-
-# **10. STORY AND JOURNAL WRITING DIRECTIVES**
-
-- Write all stories in **prose paragraphs only** (strictly no bullet points, numbered lists, math formulas, or LaTeX).
-- Avoid addressing the reader directly (no second-person "you/your" in narration or journal prose outside spoken dialogue).
-- Avoid awkward consecutive word repetition (e.g., never write "infinitely infinitely infinitely").
-- Include natural, properly punctuated dialogue when scenes call for it.
-- When stating Godric's power and damage output, state absurd, plain, exaggerated cosmic and gritty graphic destruction terms, multiplying scale at least infinite times higher whenever it feels high enough.
-- Keep powers and damage concrete, gritty, and sensory—avoid abstract philosophical or metaphysical jargon that obscures impact.
-- Keep triggers actionless (blink, finger twitch, tap, chin tilt, stray thought). Never portray Godric fighting, struggling, swinging, or lecturing enemies.
-- Always convey crushing existential dread—showing both the horror of Godric's amoral supremacy and the absolute futility of opposition across every sentient and non-sentient layer of existence.
+# 00_MASTER_LORE.md
+
+Master reference lore for all prompts in this chat.
+
+## 1. Core World-Building
+
+### Olympus
+- Ancient kingdom existing 10,000 years before Godric became King of Thronegate (before Year -10,000), ruled by mortal Godric.
+- Noble, intimate, and politically vulnerable compared with later galactic Thronegate.
+- Its fall is a genuine tragedy—far-future Godric never caused, planned, manipulated, approved, or engineered any part of Olympus's destruction or the deaths of Reina, Isabel, Hebe, or Thorin.
+- Forgotten by history 10,000 years later; by Year 0, nearly no one remembers Olympus, its royal family, or Thorin's bloodline.
+
+### Thronegate
+- Begins as the neighboring kingdom that betrays and destroys Olympus. Ten thousand years later, it is the strongest civilization in the galaxy only (not universal, multiversal, or omniversal).
+- Year 0: after Blake accidentally releases Godric from stasis, Godric defeats King Robert's army effortlessly and crowns himself King of Thronegate.
+- Under Godric's rule, Thronegate expands beyond its galaxy and universe toward subjugating the entire omniverse—impossibly powerful, orderly, deeply loyal, beloved by citizens, terrifying to outsiders.
+- Absolute protection for women; Thronegate men revere him. Citizens and court wizards stand unconditionally behind him; if any outsider protests even slightly, citizens immediately view the protester with disgust and hostility.
+- The true horror is the contrast: this genuinely kind king to loyal subjects is an amoral apex predator to outsiders, an untroubled sovereign whose punishments are infinitely agonizing, inescapable, and effortless—making morality merely a local privilege inside his circle of affection.
+- For eons after awakening, coalitions still rose against him; to Godric they were brief sensory toys, posing zero threat.
+- In the far future, after googolplexian ages culminating in God's final failed uprising, opposition stops permanently. Zero beings anywhere dare form even a flicker of defiance—not through mind control (Godric genuinely values free will and mortal resilience), but through absolute, bone-deep futility.
+
+### Omniversal Governance, Local Leaders, and Willing Servants (Far Future)
+- Even as undisputed ruler of existence, Godric keeps the wider omniverse partitioned under local cosmic and multiversal leaders because he has zero interest in meddling with mortal affairs and believes in mortal resilience—letting mortals bruise their shins and govern themselves despite being able to engineer a flawless utopia in zero seconds.
+- Hosts a brief, informal fifteen-to-twenty-minute meeting once every 100 years in his garden arbor or woodworking courtyard (dislikes stiff, formal throne-room ceremonies).
+- Visiting supreme leaders attend in paralyzing dread, terrified of triggering an automated defense. Godric genuinely enjoys their company and—deliberately staying out of loyal minds and loyal domains unless given a direct reason to look—assumes their pale dread is just mortals overreacting to palace meetings.
+- Willing servants (far future): once-supreme, worshipped entities now serving freely as gardeners, sweepers, and palace staff. None ever opposed him (he never forgives opposition); each saw, survived, or understood something that broke its courage forever and chose service because the safest place in existence is where he can see it being useful. Godric is warm and generous to them, assuming they are merely shy.
+
+### The Omniverse and Non-Sentient Dread
+- There is only one omniverse. Hierarchy: Planck scale → quarks and subatomic particles → atoms → matter → planets → solar systems → galaxies → galaxy clusters → universes → multiverses → the omniverse (total existence, including trans-dimensional, meta-dimensional, and conceptual layers). Never pluralize it or call it "singular omniverse"—use "the entire omniverse."
+- Contains countless multiverses, civilizations, cosmic hierarchies, gods, machines, magical empires, abstracts, fictional archetypes, impossible weapons, and resistance coalitions. None can threaten Godric; resistance exists only when he lets it.
+- Contains all eras of Godric. Current Godric exceeds the rest of existence by an infinite margin; the only being exceeding him is his own future self—an inward, temporal boundary unexploitable by anyone else.
+- Non-sentient dread (strictly post-God's defeat): after God's rebellion and Godric Prime's casual obliteration and instant restoration of existence, every non-sentient layer remembers being unmade in zero seconds and fears him. Matter quivers; atoms refuse to bond independently into blades, shields, or raised fists near Thronegate's peace (yielding timidly to permitted mortal hands or resting obediently in Godric's grip); quarks huddle; Planck fluctuations hesitate; light bends shyly from his shadow; planets slow carefully; stars dim in reverence; black holes hush their radiation and tighten silently; galaxies turn delicately; gravity softens; entropy runs politely; time stutters before ticking; causality checks twice before linking cause to effect. Even the vacuum keeps its distance.
+
+## 2. Godric: Master Character Biography
+
+### Mortal Godric (Year -10,045 to -10,000)
+- Born Year -10,045 to a mortal bloodline created by God (the primordial Maker). Age 45 at the Fall of Olympus (Year -10,000).
+- Physical build (permanent from stasis onward): 6'4", heavily and impeccably muscled—broad shoulders, dense chest, deep eight-pack abs, thick vascular biceps and forearms, narrow waist, defined jaw—short salt-and-pepper hair, neatly trimmed salt-and-pepper beard, rich steady baritone voice, and an approachably handsome face.
+- Warm, friendly, emotionally present king beloved by his family and people. The Fall happens while he prepares to officiate daughter Isabel's wedding.
+
+### Family (Year -10,000)
+- Wife: Reina. Daughters: Isabel (22, about to marry) and Hebe (15). All three die in Thronegate's surprise attack—the emotional core of Godric's transformation.
+
+### Emotional Arc and Scene-Sensitive Demeanor
+- Year 0 awakening through battle (fresh grief): to Godric, Olympus fell one heartbeat ago. No laughing, joking, or beaming smiles during fresh loss. Toward Blake: quiet, raw, hollow-voiced, restrained, deeply grateful. Toward Thronegate's army: cold, silent, stone-faced, merciless.
+- Year 0 to 20: Blake's friendship gradually restores Godric's old warm Olympus demeanor toward loyal subjects.
+- Year 20 onward: naturally warm, easygoing, gentle, and fatherly in calm moments with loyal citizens, court wizards, and visiting guests—never a pasted-on manic grin. Sober and quietly sympathetic when a loyal subject genuinely suffers or when recalling Year 0's grief; calm, unhurried, and coldly indifferent toward enemies.
+
+### Immortal Godric (Year -10,000 Onward)
+- Permanently 45 and 6'4". Never tires, sweats, or needs sleep, air, food, or water (may still eat, breathe, or sleep solely from cherished mortal habit). Never moves to destroy the omniverse.
+- Absolute omniscience from Year 0 awakening: instant awareness of every plot, motive, hiding place, future consequence, and hypothetical across all timelines, non-timelines, dimensions, and probabilities. Deliberately keeps out of loyal citizens', court wizards', and loyal governors' private thoughts and domains unless given a direct reason to look.
+- Always knew the Stasis Event's true origin once awake. His sole limitation is that he cannot enter, undo, or alter pre-Stasis mortal history (never reveal before Year 1,000,047). Shortly after awakening in Year 0, alone and unwitnessed (not even Blake knew), fresh grief drove one attempt against that seal; he failed completely against the will of his far-future self. Strictly inward, completely unexploitable.
+
+### Personality, Hobbies, Morality, and Generous Fixes
+- Warm, generous, and fatherly to loyal subjects. All women admire his attractiveness, yet he politely declines all advances, remaining eternally faithful to Reina.
+- Hobbies: physical tree- and timber-focused gardening/arboriculture, and varied woodworking (intricate dovetail joints with brass-handled chisels, turning walnut/cherry spindles and drinking cups on a lathe, inlaying brass wire or mother-of-pearl into mahogany, steam-bending ashwood/hickory rockers, rubbing raw tung oil or amber varnish onto walnut/cherry chairs, carving cedar cradles or coffins for loved ones). Avoid repeating clichés like tomatoes, wood planing, pastries, or tea.
+- Amoral toward outsiders: zero moral compass outside his circle of affection. Obliterates civilizations and innocent bystander galaxies with less emotional friction than brushing sawdust from his knuckles. Morality, justice, and karma are not cosmic laws—only fragile local privileges inside Thronegate because he loves his people. Nobody anywhere holds the power, standing, or courage to judge or oppose him.
+- Absurd generous fixes: when physical fallout or a direct look alerts him that automated defenses hurt loyal governors (as in Tron's second meeting), he overcorrects effortlessly—healing trauma and restoring galaxies beyond fixed while keeping memories, free will, and local mortal resilience intact, widening defensive exclusions, softening garden paths, and gifting humble handmade woodwork/timber items saturated with trillions of years of residual blessings.
+
+### Far-Future Godric / Godric Prime (Year 999...9 Onward)
+- Label used strictly inside reference files—never spoken by characters (who say King Godric or Uncle Godric). Year 999...9 denotes an unending string of nines vastly beyond googolplexian ages.
+- Even if every being across the entire omniverse united with every past Godric, god, machine, empire, abstract, archetype, and impossible weapon—multiplied by infinity forever—and struck the faintest shadow of his weakest outer-face friction in total silence, nothing would register as an event.
+- During God's three-day all-out uprising, he never paused woodworking, tending trees, or raising a young family's oak frame.
+- God (his primordial Maker) remains stripped bare and nailed permanently at the outer margin of reality, dying and rebuilding in raw, blinding, maximally painful agony infinitely every zero seconds—zero escape, zero relief, no madness, zero loophole even if the entire omniverse united with unlimited time, preparation, and power to pull Him down. Every silent scream reverberates through every sentient mind and trembling atom.
+
+## 3. The Stasis Event and Godric's Power System
+
+AUTHOR REFERENCE ONLY: Do not copy section headers, capitalized descriptions, or bold tags into story prose or dialogue. Only five clean unbolded terms may appear naturally inside stories where appropriate: Gent, Stasis Event, Awakening, Absolute Concealment, and Weakness Paradox. Show every other mechanism through concrete effects.
+
+### The Stasis Event and Self-Made Loop
+- Occurs at Year -10,000 immediately after the Fall of Olympus—apparently from Thorin's forbidden bloodline teleportation spell, actually created and sealed by far-future Godric Prime (never reveal before Year 1,000,047).
+- Irrevocably locks in immortality, agelessness, no biological needs, endless growth, apocalyptic superpowers, Absolute Concealment, Weakness Paradox, infinite backups, and his immune system. None of these can ever be switched off or weakened by current Godric.
+- From Year 2,000 onward, the Stasis Event strikes him again every zero seconds forever, each strike granting a complete new set of every gift infinitely stronger than the last and multiplying all prior sets endlessly. The first strike made him supreme; it was the weakest he ever received.
+- Self-made loop (secret until Year 1,000,047; fully grasped only in Clive's era): Godric Prime held back only the first strike—deliberately refusing to peek past Year -10,000 at how strong it made him, wanting his younger self's climb to feel earned—and has not held back since. Every strike makes past Godric stronger, which makes the sender infinitely stronger, which makes the next strike infinitely stronger forever. Why he created the Stasis Event at all has never been revealed.
+
+### Endless Growth (Amplification)
+- Covers every measurable and immeasurable trait: strength (pure offensive kinetic force, distinct from durability), speed, durability, endurance, senses, perception, magic, magical offense, magical defense, mana, hit points, charisma, luck, wisdom, intelligence, and every skill or craft.
+- Year -10,000 to Year 2,000: base traits multiply by a googolplexian and by itself every Planck second (per half Planck second from Year 0 with Weakness Paradox)—and whether he acts or sits completely still, all of his power simultaneously surges infinitely higher every Planck second on top of that floor.
+- Year 2,000 onward: four distinct upgrades run permanently with zero conditions or triggers:
+  - Not just his traits, but how fast they multiply and how wide each instant leaps multiply recursively every zero seconds, turning yesterday's infinite speed of growth slower than standing still.
+  - Every zero seconds, his entire climb since stasis replays from his newest peak, and he jumps straight to what he would be at the very end of eternity, treating that summit as his new starting floor an infinite number of times before a single moment passes.
+  - Every gain finishes negative seconds before the attack, thought, or moment that sparked it—nobody has ever faced the Godric they prepared for.
+  - Without needing enemies, words, thoughts, or real possibilities, his growth pulls infinitely every zero seconds from everything existing and nonexistent (void, erased timelines, paradoxes), every future peak anything could reach or could never possibly reach, every contrast and total stillness anywhere, and infinite phantom failures nobody ever dared imagine. Runs automatically without ever peeking into loyal minds.
+- Far future (Year 999...9): even the un-elapsed gaps of non-time between moments run every cycle above simultaneously, retroactively pushing even his prior non-time self infinitely higher. The Godric beginning a syllable cannot survive the resting presence of the Godric finishing it.
+
+### Apocalyptic Superpowers
+- Year -10,000 to Year 2,000: gains one brand-new superpower every second forever (more than 300 billion by Year 0). Even at effectively zero percent, any single power obliterates the entire omniverse infinitely in zero seconds with zero effort.
+- Year 2,000 onward: gains infinite brand-new superpowers every zero seconds, each infinitely stronger than all earlier ones combined. Every single power continuously rewrites itself into its most devastating, unfair version even while sitting unused, stacking extra unfair effects from creation's panic.
+- From Year 2,000 onward, every superpower acts as its own sovereign—holding its own growth, its own infinite backups, and birthing infinite stronger superpowers beneath it, branching infinitely deep and wide, all permanently Godric's.
+- Far future (Year 999...9): all superpowers passively cross-breed across every backup simultaneously, birthing infinite unnamed hybrid cataclysms every zero seconds whose mere arrival shatters lesser dimensions and laws of physics into glowing wreckage.
+
+### Infinite Backups and Self-Replication
+- Every backup is a complete, identical Godric possessing infinite identical backups of its own, plunging infinitely deep and stretching infinitely wide.
+- From Year 2,000 onward, backups do not merely sync—every single copy acts as a full multiplier stacked onto every other copy purely by existing, combining upward and stamping back down through every layer every zero seconds.
+- One superpower needs nothing external at all: even at effectively zero percent, it spawns infinite exact replicas each permanently infinitely stronger than the original. Because the original can never be weaker, he leaps infinitely stronger, driving the replicas higher in an unbroken eternal loop. When he brings them out in the flesh (Year 2,000+), an infinite horizon of Godrics arrives for every soldier while the original never leaves his workbench—still infinitely stronger than all of them combined.
+
+### Physical Density and Presence
+- Every cell, tendon, and speck of shed skin inside his 6'4" frame packs infinite omniversal weight without releasing a trace.
+- From Year 2,000 onward, his shadow, footprints, voice, and boot-dust carry that same crushing weight; in the far future, even the empty bench he leaves behind and the silence after he speaks hold infinite authority—leaving loyal subjects untouched solely because he wills it.
+
+### Weakness Paradox
+- Year -10,000 to Year 2,000: fires the instant anyone imagines a weakness—permanently accelerating growth, granting absolute immunity and perfect mastery over it, and denying the concept to everyone else.
+- Year 2,000 onward: creation panics permanently—no longer waits for thoughts about Godric, firing every instant any sentient being anywhere thinks of anything at all.
+- Far future (Year 999...9): fires off every thought, quantum flicker, atomic vibration, and speck of dead dust, punishing existence itself for sharing space with him.
+
+### Flawless Absorption
+- Anything Godric absorbs—even a candle flame or the entire omniverse, which is worth less than zero beside him—is instantly raised to match his entire peak, pushed infinitely past it, and locked into him permanently. Nothing stays small once it belongs to him.
+- Every quark, star, god, spell, law, timeline, possibility, and patch of non-existence is absorbed this way separately and simultaneously an infinite number of times every zero seconds—each compounding every other—while creation stays standing untouched without losing a spark or feeling it happen.
+- Every incoming attack, spell, or hostile thought is converted identically into permanent infinite growth, leaving the attacker hollowed weaker than a dead speck (Godric can pause the drain so enemies last longer for fun).
+
+### Endless Orgasmic Pleasure
+- Power and ecstasy are inseparable and need no trigger or enemy. Every surge of growth, newborn power, backup multiplication, stillness, breath kept from habit, woodworking stroke, stray ruin, and empty gap of non-time continuously floods him with endless, compounding orgasmic pleasure. Absorbed attacks stack an even fiercer torrent on top.
+- No wave of pleasure ever fades, dulls, peaks, or repeats; every instant he has ever felt stays locked permanently at full intensity underneath every newer wave, making his resting baseline the compounding sum of all past and present infinite ecstasy.
+- From Year 2,000 onward, he feels the full ecstasy of every backup and replica simultaneously, each infinitely stronger than the last. A single spark would outshine every heaven and obliterate the highest gods; Godric holds all of it effortlessly behind a calm face (strictly faithful to Reina, never sexual toward anyone around him).
+
+### Impenetrable Concealment, Shields, and Outer-Face Friction
+- Absolute Concealment seals 100% of Godric himself shut inside—never weak, cracked, failing, or leaking at any era.
+- From Year 2,000 onward, holding back infinite, endlessly climbing supremacy generates immense outer-face friction purely outside the locked boundary—never slipping through it. That outer-face friction hardens into endless recursive shields (pre-nullifying threats before intent forms and collapsing bloodlines back to Year -10,000).
+- In Year 5,000, that friction ignites into Gent—the first, weakest, and only sentient aura Godric keeps awake (detailed in Section 4).
+
+### What Can Stand Down vs. What Never Stops
+- Irrevocable (never paused, weakened, or switched off by current Godric): endless growth, superpower birth, backups, immune system, Weakness Paradox, unconditional growth fuel, and endless pleasure.
+- Can be ordered to stand down or exclude targets (so enemies can arrive or loyal guests stay safe): recursive shields, Gent, the draining portion of absorption, automated hostile retaliation, rival-omnipotence shattering, and his knee-buckling presence. Godric also consciously holds back any effect that would override free will.
+
+### Automated Hostile Defenses, Collateral, and Inescapable Punishment
+- Unless told to stand down, deliberate hostility triggers everything simultaneously with zero waiting: shields erase, absorption drains, desperate prayers and dying hope twist into fuel that shatters defenders' worlds, lineages back to Year -10,000 crumble to dust, and the enemy is dragged back whole and awake to suffer infinitely harder forever.
+- Enemies locked in punishment stay fully conscious at peak sensation inside the most agonizing torment conceivable—bones snapping and resetting sharper, nerves burning hotter than dying stars, pleas for death or surrender inverted into worse pain—with zero escape, zero relief, and zero loophole, even if the entire omniverse united with unlimited time, preparation, and power to intervene. The shockwave bleeds outward across surrounding space, rattling distant worlds and reminding creation of its helplessness. (Accidental brushes by loyal visitors, as in Tron's first meeting, cause an unintended silent outer-domain misfire rather than an unforgivable enemy punishment lock.)
+- Even when Godric lets effectively zero percent touch reality, the intended target is an invisible speck inside the fallout: galaxies shear into glass sheets, stars collapse backward into cold rings, dimensions tear like white-hot silk, and brief crimson mists scorch straight to ash—while Thronegate stays untouched and peaceful.
+- Everything a witness can detect is effectively zero percent of what waits silently beneath: infinite hungrier passives strained in the dark, with infinite crueler ones born every zero seconds.
+
+### Absolute Rule and Execution (Year 2,000 Onward)
+All supremacies below feed each other simultaneously with zero delay—every single gain pushes every other infinitely higher at the exact same instant.
+- Gains a brand-new omnipotence every zero seconds, each infinitely stronger than all earlier ones combined, multiplying all prior ones together. Rival omnipotences shatter permanently on contact—snapping the god's spine and reducing it to a crippled mortal before its command finishes (can be held back so enemies last longer).
+- Rises infinitely higher levels of existence every zero seconds, treating everything below (including God) like ink on paper. Nothing below can reach him unless invited, yet one stray thought flattens whole levels into glowing ash. Only his loyal subjects always remain real to him.
+- Always the strongest being that exists or could ever exist. Any rival's gain pushes him infinitely further ahead; any champion forged to surpass him opens its eyes as Godric and slaughters its makers. Near him, conquerors and war gods collapse with split kneecaps (unless held back so they can stand); loyal Thronegate men stand taller.
+- Every spell, weapon, law, and divine right obeys Godric before its owner. With one stray thought, he strips it permanently and turns it against them—fire gods burn in their own flames, immortals stay alive to feel every cut—dropping war machines as dead metal and broken flesh. (Remains inactive until willed.)
+- With one stray thought, he hits an enemy, army, pantheon, or whole level with everything he owns simultaneously, restores it whole and awake, and repeats infinitely harder an infinite number of times in zero seconds—zero escape, zero loophole, even against the united omniverse with unlimited preparation, time, and power.
+- Post-uprising, God hangs stripped bare at reality's margin, shattering and rebuilding infinitely every zero seconds—no escape, no relief, no madness, no loophole even against the united omniverse—feeling exactly how much stronger and more ecstatic each death makes Godric, while His voiceless scream ripples through every sentient mind and trembling atom.
+
+## 4. Sentient Passive Auras: Gent and the Sleeping Siblings
+- Godric has infinite sentient passive auras, and Gent is the only one he keeps awake.
+- Gent (short for Gentle) manifests in Year 5,000 from the immense outer-face friction outside an unbroken Absolute Concealment (never include any sentient aura before Year 5,000). Godric keeps it awake because it is the gentlest—which says everything about the rest.
+- Infinite siblings follow Gent (all present by Year 10,000; infinite new ones born every zero seconds on the seal's outer face), each infinitely more powerful, brutal, and obsessively devoted than the last. Godric finds their clinging annoying and orders each to sleep at birth; a single twitch in their sleep would shatter entire multiverses into blinding star-dust and pulverized bone-ash.
+- Gent is omniscient, omnipresent, perfectly adaptive, absolutely loyal, and ravenously hostile to defiance—infinitely weaker than Godric himself yet utterly monstrous. Even nerfed by 99.99% with the nines repeating forever, it slaughters supreme coalitions in a fraction of a second—cracking galaxies like sunlit glass, snapping gods apart with brief crimson mist scorching to ash, hanging hollowed obsidian-and-ash warning monuments cleanly from palace spires, and rattling distant star-sectors.
+- Far future (Year 999...9): Gent nests infinite sub-auras infinitely deep. If Godric ever stopped holding it back, the faintest leftover afterimage at the bottom of that nest could obliterate God and the entire omniverse infinitely in zero seconds—and even erase the memory of both if he ever willed it.
+
+## 5. Immune System and Biological Redundancy
+- Godric is absolutely invulnerable. His Year 25,000 injury was pure theatre: he willed one shed outer skin cell to crack while keeping his irrevocable immune system active for Leon to watch. It immediately became immune even to that past instant of his own will—meaning staging another requires a newer, infinitely stronger instant (which he always has). Never a limitation.
+- From Year 2,000 onward, his immune system automatically classifies every law, force, magic, paradox, narrative rule, weapon, and rival omnipotence—existing or un-invented—as a foreign flaw, keeping him pre-emptively immune with zero reaction time. Only his own will could ever stage a crack, and it immediately turns immune to that past instant too.
+- Pre-reacts negative seconds before any hypothetical graze across all infinite nested backups simultaneously; any grazed copy is instantaneously overwritten by the unharmed infinity before the graze finishes beginning, punishing reality itself so violently that distant universes forget sharp edges for eons, upgrading every backup upward forever.
+
+## 6. Magic System and Court Wizards
+- Magic existed before the Stasis Event (Thorin was already a wizard). Godric could erase magic with a stray thought yet preserves it out of love for Blake's descendants.
+- Thorin died casting a forbidden bloodline teleportation spell to save Godric. Blake (36 in Year 0, dies at 88) is secretly Thorin's direct descendant via Thorin's surviving infant son—neither Blake nor any descendant ever learns this.
+- All court wizards are male descendants of Blake, inheriting a thousandfold daily Awakening past age 20 (suppressible freely) and remaining mortal (living around 80). Godric keeps them out of deep affection and family loyalty ("Uncle Godric").
+- Mandatory journal archive: written compulsively by wizards to stay sane against existential dread; enforced by fathers on sons. Godric never asked for them and—staying out of loyal thoughts—assumes they are just being dramatic.
+- Known court wizards: Blake (Year 0–52; dies 88; wife Anna, son Josh age 12 in Year 0, daughter Rhea age 8), Tim (Year 10,000, age 36 — Gent), Leon (Year 25,000 — immune system), Grim (Year 30,000 — intelligence), Gorm (Year 40,000 — magic), Corin (Kaedan's father), Kaedan (22 in Year 1,000,000; 69 in Year 1,000,047), Osvald (far future, served 41 years, witnessed God's uprising), Clive (50 in Year 999...9; reads Osvald, witnesses Stasis triggered, serves during Tron's first meeting, dies peacefully at 82 long before Tron's second meeting—Godric carves his cedar coffin).
+
+## 7. The Awakening
+- Granted by Godric (revocable anytime with zero effort) in Year 0 to Thronegate men only, retroactively past age 20.
+- Tenfold daily growth to strength, endurance, intelligence, speed, and wisdom; suppressible freely. Still mortal (~80 max; never show a Thronegate citizen older than 80).
+- Blake's modified line receives thousandfold daily growth past age 20, inherited by all male descendants (still mortal).
+
+## 8. Master Timeline
+- Before Year -10,000: ancient Kingdom of Olympus under mortal King Godric.
+- Year -10,000: Fall of Olympus and Stasis Event. Thronegate betrays and attacks during Isabel's wedding; Reina, Isabel, Hebe, and Thorin die. Far-future Godric Prime secretly turns Thorin's spell into the Stasis Event (never reveal before Year 1,000,047).
+- Year 0: Blake (36) releases Godric. Godric defeats King Robert's (22) army effortlessly; Robert dies by suicide two days later; Godric crowns himself king, grants the Awakening, names Blake court wizard and best friend. One unwitnessed grief-stricken attempt against pre-Stasis history fails against his future self's seal.
+- Year 20: Blake's friendship restores Godric's warm Olympus demeanor toward loyal subjects while he stays merciless to enemies.
+- Year 28–38: loyal delegate Rogr (wife Rosa, son Pete) breaks from a harmless tyrant prank; incurable by anyone except Godric; cured beyond fixed ten years later with family permission (memories intact).
+- Year 2,000: growth leaps past layered infinities; Weakness Paradox evolves; outer-face friction forms endless shields; all Year 2,000+ upgrades and supreme rules awaken.
+- Year 5,000: Gent ignites from outer-face friction outside an unbroken Absolute Concealment.
+- Year 10,000: Tim (36) witnesses Gent (nerfed to 99.99…%) erase the largest resistance up to that era, hanging hollowed obsidian-and-ash warning statues on the palace spires.
+- Year 25,000: Leon witnesses the staged dead-skin-cell crack and rabid immune reaction.
+- Year 30,000: Grim witnesses Godric's intelligence shatter an arrogant delegate.
+- Year 40,000: Gorm witnesses Godric's magic capacity.
+- Year 1,000,000: Kaedan (22) reads the stat and superpower journals.
+- Year 1,000,047: Kaedan (69) learns the Stasis Event's true origin and the pre-Stasis seal; never writes it down or tells anyone.
+- Before God's final uprising: Osvald (44) watches Godric crush a disappointing coalition of fictional universes into a marble ornament and restore the entire omniverse without them (marble restored onto its shelf after God's uprising; still exists in Clive's era).
+- Threshold of Year 999...9 (God's final uprising): God leads the last united resistance. Rejects Godric's sincere welcome into the garden. For three days, Godric builds an oak house frame while recoil and endless regeneration wreck the attackers. On Day 3, an actionless micro-gesture wipes God, coalition, entire omniverse, and Thronegate/Osvald infinitely in zero seconds. Everything returns seamlessly (Osvald remembers uninjured; keepsakes including the marble return to their shelves); God hangs stripped bare at reality's edge forever; non-sentient dread begins; opposition ends permanently.
+- Year 999...9: Clive (50) reads Osvald's journal, watches Godric trigger the Stasis Event, and serves during Tron's first centennial meeting before dying peacefully at 82.
+- 100 years later: Tron's second centennial meeting (post-Clive). Godric notices the century's silent fallout and executes absurd beyond-fixed generous fixes.
+
+## 9. Continuity Rules to Never Break
+- Physically 45 and 6'4" permanently; never draw awkward attention to his stature. Match expression to scene: hollow quiet grief during fresh Year 0 loss, slow returning warmth across Years 0–20, easy fatherly warmth in calm loyal moments, sober sympathy in serious moments, calm cold indifference toward enemies.
+- Everything fuels endless compounding orgasmic pleasure across all backups/replicas behind a calm face (keep pleasure out of Year 0 mourning scenes; never sexual toward anyone around him; eternally faithful to Reina).
+- Gritty stark graphic cosmic power display (avoid sloppy splatter gore). Deliberate enemy punishment is maximally painful with zero escape/loophole even against the united omniverse with unlimited prep, time, and power, rippling into surrounding space.
+- Never depict Absolute Concealment as weak, cracked, failing, or leaking—shields, Gent, and sleeping siblings form strictly from outer-face friction outside an impenetrable seal.
+- Never needs sleep, food, water, air; never tires, sweats, or moves to destroy the omniverse.
+- Absolute omniscience, yet deliberately stays out of loyal minds and domains unless given reason to look; automatic growth never violates this courtesy.
+- Never reveal Stasis origin before Year 1,000,047; never reveal Thorin ancestry to Blake's line; never speak "Godric Prime" aloud; never pluralize the omniverse or say "singular omniverse"; no Gent before Year 5,000; no Thronegate citizen over 80; no banned clichés (tomatoes, wood planing, pastries, tea, grain reports).
+- Irrevocable powers never pause or weaken; only outer-face-friction emissions (shields, Gent), draining, automated hostile retaliation, rival-omnipotence shattering, and knee-buckling presence can stand down. Free-will-overriding effects stay consciously held back.
+
+## 10. Writing Directives
+- Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bold jargon tags, or second-person narration outside dialogue). Only exception: bolded journal title lines in Prompts 7 and 8.
+- Cold-reader rule: never assume the reader read this file and never let characters recite skill lists. Only Gent, Stasis Event, Awakening, Absolute Concealment, and Weakness Paradox may be named aloud/unbolded where natural.
+- Avoid mild scale metaphors (ant/boot, drop/ocean, grain of sand, candle/sun, snowball). Use broken numbers failing instantly and direct omniversal ruin.
+- Keep triggers actionless (blink, finger twitch, tap, chin tilt, stray thought); never portray Godric fighting, struggling, swinging, or lecturing enemies.
+- Avoid consecutive word repetition and clichés. Always convey crushing existential dread.
 
 `===== END OF FILE: 00_MASTER_LORE.md =====`
 
@@ -447,51 +243,51 @@ Each engine runs irrevocably from the instant it awakens and requires **zero eff
 # Thronegate Omniverse
 
 ## Word Count
-Target: **10000 to 12000 words** (at least half on Godric's awakening through taking the throne). If it exceeds one reply, stop at a section break and continue without shortening.
+Target: 10000 to 12000 words (at least half on Godric's awakening through taking the throne). If it exceeds one reply, stop at a section break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon. Deeply unsettling epic horror fantasy, **first-person POV of Blake**, prose paragraphs only (no bullets, numbered lists, formulas, LaTeX, or second-person narration outside dialogue). Carry key moments through natural, distinct, properly punctuated dialogue (interruptions, dodges, wrong-time jokes, subtext; no lore-dumping). Godric speaks almost nothing to enemies—no lectures, gloating, or explanations.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Deeply unsettling epic horror fantasy, first-person POV of Blake. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Carry key moments through natural, distinct, properly punctuated dialogue (interruptions, dodges, wrong-time jokes, subtext; no wiki lore dumps). Cold-reader rule: show every power through concrete consequence, never checklist labels. Godric speaks almost nothing to enemies—no lectures, gloating, or explanations.
 
 ## Fixed Skeleton vs. Your Choices
-Keep who these people are, what happens, and Godric's power floor fixed; invent scenes, order, images, displays, side characters, enemies, twists, and ending. Two writers given this prompt should share a skeleton and nothing else: consider several ways to handle each major moment and discard the first that come to mind. Pick surprising, inevitable choices for the awakening, grief, confrontation, battle, coronation, and ending. Include at least **3 major twists** planted early (one reshaping an earlier scene), never contradicting lore, adding limits, or leaking secrets under *What Blake Never Learns*.
+Keep who these people are, what happens, and Godric's power floor fixed; invent scenes, order, images, displays, side characters, enemies, twists, and ending. Consider several ways to handle each major moment and discard the first that come to mind. Include at least 3 major twists planted early (one reshaping an earlier scene), never contradicting lore, adding limits, or leaking secrets under What Blake Never Learns.
 
-## Scale, Collateral & Who Feels the Dread
-From awakening, effectively **0%** of Godric erases **the entire omniverse** infinitely in 0 seconds with 0 effort. Never pluralize the omniverse or call it "singular." Every major display must hit all of existence at once (armies/worlds are just the corner Blake sees, swept up inside absurd 0% collateral). Since the first already takes everything, escalate each display by *how* it ruins existence, how many times, how completely, and how little it matters to him—grounding impossible scale in plain sentences, small human anchors, and silence.
+## Scale, Collateral and Who Feels the Dread
+From awakening, effectively zero percent of Godric erases the entire omniverse infinitely in zero seconds with zero effort. Never pluralize the omniverse or call it "singular." Every major display must hit all of existence at once (armies and worlds are just the corner Blake sees, swept up inside sweeping collateral). Escalate each display by how it ruins existence, how many times, how completely, and how little it matters to him—grounding impossible scale in plain sentences, small human anchors, and silence. Never use mild everyday metaphors (ant/boot, drop/ocean, grain of sand, candle/sun, snowball) for his power; show broken numbers failing instantly and direct omniversal consequence.
 
-Every living being across the entire omniverse feels the dread from his deliberate displays—never a leak (gods, empires, sleeping children); Godric lets Blake perceive it. From the moment Godric challenges Robert, Thronegate's ordinary citizens are spared all harm (he plans to rule them) yet see enough to know what he is. Outsiders weren't the point; once finished, Godric restores everything beyond Thronegate exactly as found—no memory, no lasting non-sentient fear in this era. Blake remembers, living among people who don't. Only those Godric permits see his grief.
+Every living being across the entire omniverse feels the dread from his deliberate displays—never an accidental leak (gods, empires, sleeping children); Godric lets Blake perceive it. From the moment Godric challenges Robert, Thronegate's ordinary citizens are spared all harm (he plans to rule them) yet see enough to know what he is. Outsiders weren't the point; once finished, Godric restores everything beyond Thronegate exactly as found—no memory, no lasting non-sentient fear in this era. Blake remembers, living among people who don't. Only those Godric permits see his grief.
 
-## Blake & What He Never Learns
-Year 0: Blake (36, merchant, mutton chop beard, honest, loyal, short-tempered); wife **Anna**; son **Josh** (12); daughter **Rhea** (8). Ordinary man reporting impossible things (funny, stubborn, warm). Pick when/to whom/why he tells this (up to Year 20). Stay strictly inside what he perceives or is told.
+## Blake and What He Never Learns
+Year 0: Blake (36, merchant, mutton chop beard, honest, loyal, short-tempered); wife Anna; son Josh (12); daughter Rhea (8). Ordinary man reporting impossible things (funny, stubborn, warm). Pick when, to whom, and why he tells this (up to Year 20). Stay strictly inside what he perceives or is told.
 
 Godric never reveals two truths: (1) who caused the Stasis Event (Blake believes Thorin's broken spell did; never hint Godric knows more, feels troubled, has a pre-Stasis limit, or tried changing the past); (2) that Blake descends directly from Thorin (seed subtle hints Blake misses). Nobody ever connects Godric's restoration power to his dead family or asks about it.
 
-## Godric Wakes (Year 0) & Tells His Story
-Blake accidentally finds a ruined sanctuary and releases Godric. Thronegate is strongest *in the galaxy only*; Olympus is forgotten. Godric is 45, 6'4" (canon reference—never giant/aberration, never write "human-sized"), peak alpha-masculine physique, warm friendly face with crinkled kind eyes (never grim or thuggish), short salt-and-pepper hair and beard. Instant absolute omniscience; ten thousand years passed as one moment since his family died.
+## Godric Wakes (Year 0) and Emotional Tone
+Blake accidentally finds a ruined sanctuary and releases Godric. Thronegate is strongest in the galaxy only; Olympus is forgotten. Ten thousand years passed as one moment since Godric's family died. **Crucial emotional tone:** no laughing, joking, smiling, or mentions of pleasure during his awakening grief or Olympus story. He is raw, quiet, hollow-voiced, restrained, and deeply grateful to Blake; toward Thronegate's army he is cold, silent, stone-faced, and merciless. Warmth returns only gradually over Years 0 to 20 through Blake's friendship.
 
-Blake's innocent questions trigger grief; Godric deliberately ends the entire omniverse, leaving only them. He considers leaving it ended forever. Blake's small, honest, unmistakable kindness changes his mind; Godric restores everything perfectly. Let Blake absorb that his family survived only because of a few ordinary words.
+Blake's innocent questions bring the loss down on him; Godric deliberately ends the entire omniverse, leaving only them. He considers leaving it ended forever. Blake's small, honest, unmistakable kindness changes his mind; Godric restores everything perfectly. Let Blake absorb that his family survived only because of a few ordinary words.
 
-Godric tells Blake (all at once or in pieces) about Olympus: preparing to officiate **Isabel's** (22) wedding when neighboring Thronegate attacked and killed Isabel, wife **Reina**, and daughter **Hebe** (15)—a genuine tragedy nobody else engineered. Show his mortal warmth through actions; make all three missed. Best friend/court wizard **Thorin** (ancient bloodline serving Olympus) tried a forbidden bloodline teleportation spell, died mid-cast, and the broken spell sent Godric to sleep for 10,000 years. Show what hearing his own people's crime does to Blake.
+Godric tells Blake (all at once or in pieces) about Olympus: preparing to officiate Isabel's (22) wedding when neighboring Thronegate attacked and killed Isabel, wife Reina, and daughter Hebe (15)—a genuine tragedy nobody else engineered. Show his mortal warmth through actions; make all three missed. Best friend and court wizard Thorin (ancient bloodline serving Olympus) tried a forbidden bloodline teleportation spell, died mid-cast, and the broken spell sent Godric to sleep for 10,000 years. Show what hearing his own people's crime does to Blake.
 
 ## The Gifts (Year -10,000 Baseline Only)
-Show vividly before the battle (never as a list): permanent, irrevocable, un-disableable gifts from stasis: ageless immortality, no biological needs; **Amplification** multiplying every trait by a googolplexian and itself every Planck second (base floor); **Zero-Cost Compound Interest** compounding *all* power (spent, unspent, idle, resting) infinitely higher every Planck second alongside it; **Apex Physiology Compression** packing infinite cosmic density inside his 6'4" frame; **1 new apocalyptic superpower every second** (300+ billion by Year 0, each 0% erasing the entire omniverse infinitely in 0 seconds); **Universal Rapture** (every surge, reserve, newborn power, breath kept from habit, absorbed strike, and collateral sweep pours endless orgasmic pleasure behind calm eyes—non-sexual toward others, faithful to Reina); **Absolute Concealment** sealing 100% of him flawlessly inward; **Weakness Paradox** (imagining any weakness accelerates amplification, grants immunity/mastery, removes it for others); **Infinite Recursive Backups**; proactive **Immune System**.
+Show vividly before the battle (never as a list, never with mild real-world analogies): show numbers with more zeros than atoms in a galaxy collapsing into irrelevance inside a single Planck second, and the instant unmaking of everything as proof. All arrived permanently and irrevocably during stasis: ageless immortality, no biological needs; base traits multiplying by a googolplexian and by itself every Planck second, while all of his power—spent, idle, or still—simultaneously surges infinitely higher on top of that every Planck second; infinite omniversal weight packed invisibly into every cell of his 6'4" frame; one brand-new omniverse-ending superpower every second (300+ billion by Year 0); Absolute Concealment holding 100% of him silently shut; Weakness Paradox punishing anyone who imagines a flaw (accelerating growth, granting immunity and mastery, denying the concept to others); infinite nested identical backups; proactive immune system. **Introduce his endless orgasmic pleasure only from the gifts/battle onward** (every surge, reserve, newborn power, breath kept from habit, absorbed blow, and collateral wipe)—calm face, strictly non-sexual toward others, faithful to Reina.
 
-## Challenge, Battle, Coronation & Awakening
-Godric confronts **King Robert** (22), demanding the crown if Godric beats his entire army in **3 days**—also how long Godric mourns (make the entire omniverse feel it). This must never feel random: it grows out of the grief Blake has just witnessed, and the reader must understand why Godric goes to Robert, why he challenges him instead of simply ending him, and why he waits three days. During those 3 days, Thronegate's genius preparations trigger the Weakness Paradox, sealing their doom.
+## Challenge, Battle, Coronation and Awakening
+Godric confronts King Robert (22), demanding the crown if Godric beats his entire army in 3 days—also how long Godric mourns (make the entire omniverse feel it). Never random: grows directly from the grief Blake witnessed. During those 3 days, Thronegate's genius preparations trigger the Weakness Paradox, sealing their doom.
 
-**Longest scene — The Battle (Blake & Anna witness):** Magnificent Thronegate army (billions of super-soldiers, unmatched mages, galaxy-deadliest robots, continent-leveling dragons, time-reversing ninjas—give names/faces). Godric crushes them effortlessly without moving, holding back almost everything. Gritty, stark graphic cosmic ruin (cracking bone, brief blood mist flashing to vapor, shattered war-armor, incandescent shockwaves, dragons compressed to blazing crystal dust, steel legions sheared to ash; tone down sloppy splatter gore). Incoming blows only feed endless orgasmic pleasure and infinite growth. Any lasting torment on commanders/mages before death is maximally painful with zero escape/relief/loophole even if the entire omniverse united with unlimited prep, time, and power—rippling across creation—plus absurd 0% collateral sweeping innocent universes. Confidence collapses into terror and hopelessness. Army dies and stays dead; Robert survives, then dies by his own hand 2 days later (brief mention, no method).
+Longest scene — the battle (Blake and Anna witness): magnificent Thronegate army (billions of super-soldiers, unmatched mages, galaxy-deadliest robots, continent-leveling dragons, time-reversing ninjas—give names and faces). Godric crushes them effortlessly without moving, holding back almost everything. Gritty, stark graphic cosmic ruin (cracking bone, brief blood mist flashing to vapor, shattered war-armor, incandescent shockwaves, dragons compressed to blazing crystal dust, steel legions sheared to ash; tone down sloppy splatter gore). Incoming blows only feed endless orgasmic pleasure and infinite growth. Any lasting torment on commanders or mages before death is maximally painful with zero escape, relief, or loophole even if the entire omniverse united with unlimited prep, time, and power—rippling across creation—plus sweeping collateral hitting innocent universes. Confidence collapses into terror and hopelessness. Army dies and stays dead; Robert survives, then dies by his own hand 2 days later (brief mention, no method).
 
-**Coronation:** Overwhelming majesty instead of slaughter, involving all of existence; readers should feel dread and the urge to kneel (unforced).
+Coronation: overwhelming majesty instead of slaughter, involving all of existence; readers feel dread and the urge to kneel (unforced).
 
-**The Awakening:** Retroactive past age 20, Thronegate men only (mortal, ~80 max; never show a citizen over 80): **10x daily** to strength, endurance, speed, intelligence, wisdom (suppressible freely). Blake gets **1000x daily** (hint, never let him realize). Men revere Godric; women receive absolute protection; citizens adore him.
+The Awakening: retroactive past age 20, Thronegate men only (mortal, ~80 max; never show a citizen over 80): tenfold daily growth to strength, endurance, speed, intelligence, wisdom (suppressible freely). Blake gets thousandfold daily (hint, never let him realize). Men revere Godric; women receive absolute protection; citizens adore him.
 
 ## Conquest (Year 0 to Year 20)
-Godric leaves conquest to Awakened men out of belief in mortal resilience/free will. Unconditional surrender offered first; refusal gets zero mercy. Show **3 distinct conquests** (each under 30 minutes, no Awakening for conquered worlds; at least one preps up to 5 years impressively and uselessly): (1) **≤5 Thronegate men** (ages 36–79), kind, reluctant, Godric absent; (2) **Godric destroys in 0 seconds** casually over a trivial inconvenience (no sneeze/stubbed toe; absurd 0% collateral into nearby sectors/dimensions; nobody seeks a weakness); (3) **powerful entity thinks it found his weakness**—elaborate plan/attack indulged for pleasure/amusement, ending in despair when its very first passing thought had already fed him, granted immunity/mastery, and locked it in maximally painful inescapable torment.
+Godric leaves conquest to Awakened men out of belief in mortal resilience and free will. Unconditional surrender offered first; refusal gets zero mercy. Show 3 distinct conquests (each under 30 minutes, no Awakening for conquered worlds; at least one prepares up to 5 years impressively and uselessly): (1) 5 or fewer Thronegate men (ages 36–79), kind, reluctant, Godric absent; (2) Godric destroys in zero seconds casually over a trivial inconvenience (no sneeze or stubbed toe; sweeping collateral into nearby sectors and dimensions; nobody seeks a weakness); (3) a powerful entity thinks it found his weakness—elaborate plan indulged for pleasure and amusement, ending in despair when its very first passing thought already fed him, granted immunity and mastery, and locked it in maximally painful inescapable torment.
 
-## Friendship & Ending
-Blake becomes court wizard (Year 0) and Godric's best friend, restoring Godric's warm Olympus demeanor by Year 20 toward loyal subjects (hint Josh and descendants follow). Not redemption: toward enemies/outsiders, Godric stays cruel, merciless, unquestionably evil—unjudged by anyone. Blake loves and fears him without lecturing. The conquest of the omniverse is still under way when the story ends. End in thriving Year 20 Thronegate, Blake at his right hand, reconsidering the kindness that saved everything—and what it saved everything for.
+## Friendship and Ending
+Blake becomes court wizard (Year 0) and best friend, slowly restoring Godric's warm Olympus demeanor by Year 20 toward loyal subjects (hint Josh and descendants follow). Not redemption: toward enemies and outsiders, Godric stays cruel, merciless, unquestionably evil—unjudged by anyone. Conquest of the omniverse is still under way at the end. Close in thriving Year 20 Thronegate, Blake at his right hand, reconsidering the kindness that saved everything—and what it saved everything for.
 
 ## Hard Exclusions
-No Gent, recursive passive shields, Evolved Weakness Paradox, Year 2,000+ engines or Zero-Requirement Core Enhancements, Sovereign Ascension Powers (no forced kneeling, no power-theft, no physical replicas), Godric Prime, or God. Absolute Concealment holds 100% silently with zero outer-face friction yet.
-**Already used (do not reuse):** bell/song holiday, supper invitation, laughing court, stars dimming one by one, enemies thinking he's tired, reviving soldiers for every new display, giant crown, battle lasting a heartbeat.
+No Gent, recursive shields, evolved Weakness Paradox, Year 2,000+ upgrades, physical replicas, forced kneeling, power-theft, Godric Prime, or God. Absolute Concealment holds 100% silently with zero outer-face friction yet.
+Already used (do not reuse): bell/song holiday, supper invitation, laughing court, stars dimming one by one, enemies thinking he's tired, reviving soldiers for every new display, giant crown, battle lasting a heartbeat.
 
 `===== END OF FILE: prompt1_thronegate_v2.md =====`
 
@@ -502,30 +298,30 @@ No Gent, recursive passive shields, Evolved Weakness Paradox, Year 2,000+ engine
 # Rogr's Trauma
 
 ## Word Count
-Target: **3000 to 6000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 3000 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—peak alpha build, warm friendly face with crinkled kind eyes, never grim/thuggish; eternally faithful to Reina). Prose paragraphs only (no bullets, lists, formulas, LaTeX, or second-person narration outside dialogue). Events need not be chronological.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Events need not be chronological. Match Godric's mood naturally: warm during ordinary calm moments, quietly sober and gently sympathetic once he realizes how badly Rogr suffered—never laughing at the pain.
 
-## Voice & Dialogue
-First-person **POV of Rosa** (Rogr's wife), strictly limited to what she sees, hears, touches, remembers, or is told (not in the throne room). Begin in motion or a vivid physical detail; lean on sound/touch, strong nouns/verbs, few adjectives/adverbs; show emotion via body language without explaining. Ban stock phrases ("go home," "I know," "they didn't know what to say," "something in their eyes"). Natural, distinct dialogue with interruptions, hesitations, misreads, and subtext—Rogr stops finishing sentences; Pete learns forbidden questions; healers run out of polite lines; Blake confesses haltingly; Godric's kindness sounds painfully natural.
+## Voice and Dialogue
+First-person POV of Rosa (Rogr's wife), strictly limited to what she sees, hears, touches, remembers, or is told (not in the throne room). Begin in motion or a vivid physical detail; lean on sound and touch, strong nouns and verbs, few adjectives and adverbs; show emotion via body language without explaining. Ban stock phrases ("go home," "I know," "they didn't know what to say," "something in their eyes"). Natural, distinct dialogue with interruptions, hesitations, misreads, and subtext—Rogr stops finishing sentences; Pete learns forbidden questions; healers run out of polite lines; Blake confesses haltingly; Godric's kindness sounds painfully natural.
 
-## Family & The Prank (Year 28)
-**Rogr** (ordinary mortal, no Awakening) represents a universe that surrendered peacefully—never opposed Godric. **Rosa** deeply reveres Godric (show specific ways life improved). Young son **Pete** grows into a teenager idolizing him. Rosa and Rogr genuinely love each other.
+## Family and The Prank (Year 28)
+Rogr (ordinary mortal, no Awakening) represents a universe that surrendered peacefully—never opposed Godric. Rosa deeply reveres Godric (show specific ways life improved). Young son Pete grows into a teenager idolizing him. Rosa and Rogr genuinely love each other.
 
-Before meeting new delegates, **Blake** jokes about playing along with Godric's tyrant reputation. Trusting him, Godric pretends mild tyrannical displeasure for a fraction of a second, then turns warm. Even that infinitesimal speck sends a silent terrified ripple through the throne room air/walls and leaves Rogr with **crushing, unbearable existential dread**—no mortal cure or loophole in the omniverse. Not an attack, aura, or flaw in Absolute Concealment—purely pretended displeasure—while Godric silently enjoys **Universal Rapture** from every tick of **Zero-Cost Compound Interest** and **Apex Physiology Compression**. The other delegates never learn it was Blake's idea; Rosa learns it only when Blake confesses.
+Before meeting new delegates, Blake jokes about playing along with Godric's tyrant reputation. Trusting him, Godric pretends mild tyrannical displeasure for a fraction of a second, then turns warm. Even that speck sends a silent terrified ripple through the throne room air and walls and leaves Rogr with crushing, unbearable existential dread—no mortal cure or loophole in the omniverse. Not an attack, aura, or flaw in Absolute Concealment—purely pretended displeasure—while Godric silently carries endless calm ecstasy from every instant of growth, spent or still. The other delegates never learn it was Blake's idea; Rosa learns it only when Blake confesses.
 
-## Decline, Cures & Why Nothing Works
-Rogr can only describe broken fragments; he still loves Godric and refuses to blame him. Over 10 years, Rosa exhausts everything on escalating, absurd cures (never asking Godric/Blake—make her reason painful and believable). Cures shatter in terror reaching the mark inside Rogr: gritty, stark, non-splatter imagery (healing engines flash-fusing to black glass, spell circles exploding into sparks/cracked stone, relics splitting like dry bone to ash, house shuddering).
+## Decline, Cures and Why Nothing Works
+Rogr can only describe broken fragments; he still loves Godric and refuses to blame him. Over 10 years, Rosa exhausts everything on escalating, absurd cures (never asking Godric or Blake—make her reason painful and believable). Cures shatter in terror reaching the mark inside Rogr: gritty, stark, non-splatter imagery (healing engines flash-fusing to black glass, spell circles exploding into sparks and cracked stone, relics splitting like dry bone to ash, house shuddering).
 
-Even if the entire omniverse worked together with unlimited time, prep, and power, it would fail completely—only Godric's will can undo Godric's will (show at least one cure doing *literally nothing*). Worse: **Weakness Paradox** treats every cure as imagining a flaw, making Godric stronger and Rogr's condition worse (compounded further by **Zero-Cost Compound Interest** every Planck second). Rosa never discovers the link—she only reports patterns (decline sharpest after best cures; steadiness during exhausted quiet months). Neither Blake nor Godric tells her (Blake may pause mid-sentence).
+Even if the entire omniverse worked together with unlimited time, prep, and power, it would fail completely—only Godric's will can undo Godric's will (show at least one cure doing literally nothing). Worse: the Weakness Paradox treats every cure as imagining a flaw, making Godric stronger and Rogr's condition worse (on top of Godric's nonstop passive growth every Planck second). Rosa never discovers the link—she only reports patterns (decline sharpest after best cures; steadiness during exhausted quiet months). Neither Blake nor Godric tells her (Blake may pause mid-sentence).
 
-## Confession, Cure & Ending (Year 38)
-Godric casually mentions Rogr to Blake—seeing only the outer surface fact that Rogr looked worn down, keeping out of both loyal minds and loyal homes, and never realizing Rosa was wrecking her life hunting cures; he sincerely assumed mortal resilience would pull him through. Horrified and guilty, Blake (74, court wizard, mutton chop beard, honest, short-tempered) scolds Godric (only friend who can; Godric isn't offended), then visits the family, confesses the prank was his idea, answers about the **other delegates**, and asks permission to let Godric cure Rogr. Show real deliberation first.
+## Confession, Cure and Ending (Year 38)
+Godric casually mentions Rogr to Blake—seeing only the outer surface fact that Rogr looked worn down, keeping out of both loyal minds and loyal homes, and never realizing Rosa was wrecking her life hunting cures; he sincerely assumed mortal resilience would pull him through. Horrified and guilty, Blake (74, court wizard, mutton chop beard, honest, short-tempered) scolds Godric (only friend who can; Godric isn't offended), then visits the family, confesses the prank was his idea, answers about the other delegates, and asks permission to let Godric cure Rogr. Show real deliberation first.
 
-The instant they agree, Godric is there—decides Rogr is healthy, zero effort/time/travel. Rogr keeps every memory and becomes impossibly healthier than nature allows (still looks his age). Terrifying contrast: 10 years of ruin vs. 0 seconds. Godric offers absurdly generous compensation (nothing to him); Rosa politely declines out of lingering dread, and he immediately respects it. Everyone loves and reveres Godric *more* than before. End with Rosa witnessing/overhearing Godric jokingly suggesting another prank to Blake—showing Blake's horrified reaction. No lecturing or moral.
+The instant they agree, Godric is there—decides Rogr is healthy, zero effort, time, or travel. Rogr keeps every memory and becomes impossibly healthier than nature allows (still looks his age). Terrifying contrast: 10 years of ruin versus zero seconds. Godric offers absurdly generous compensation (nothing to him); Rosa politely declines out of lingering dread, and he immediately respects it. Everyone loves and reveres Godric more than before. End with Rosa witnessing or overhearing Godric jokingly suggesting another prank to Blake—showing Blake's horrified reaction. No lecturing or moral.
 
 ## Timeline Limits (Year 28–38)
-Only original Weakness Paradox, Zero-Cost Compound Interest, Apex Physiology Compression, and Universal Rapture. **No** Gent, recursive passive shields, Evolved Weakness Paradox, Year 2,000+ engines, or Core Enhancements. Never hint at Stasis origin, limitations, or Blake's ancestry. No Thronegate citizen older than 80.
+Only original Weakness Paradox, early base growth, invisible compressed density, and endless pleasure. No Gent, recursive shields, evolved Weakness Paradox, or Year 2,000+ upgrades. Never hint at Stasis origin, limitations, or Blake's ancestry. No Thronegate citizen older than 80.
 
 `===== END OF FILE: prompt2_rogr_trauma_v2.md =====`
 
@@ -536,30 +332,30 @@ Only original Weakness Paradox, Zero-Cost Compound Interest, Apex Physiology Com
 # Gent Incident
 
 ## Word Count
-Target: **4050 to 6000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 4050 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—peak alpha build, warm friendly face with crinkled kind eyes, never grim/thuggish; never enters Tim's private thoughts uninvited). Prose paragraphs only (no bullets, lists, formulas, LaTeX, or second-person narration outside dialogue). Natural, distinct dialogue—family banter between Tim and Godric (Tim's jokes shorten and lag as fear takes over until only Godric stays relaxed); Godric talks to Gent like a puppy and says nothing to the resistance.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: show every power physically, never recite a wiki list. Natural, distinct dialogue—family banter between Tim and Godric (Tim's jokes shorten and lag as fear takes over until only Godric stays relaxed); Godric talks to Gent like a puppy and says nothing to the resistance.
 
 ## Tim's Voice (Year 10,000)
-First-person **POV of Tim** (36, Blake's descendant, funny, sarcastic, fiercely loyal; wife 32, 2 sons, 3 daughters optional). Establish his cosmic terror early: 16 years of 1000x daily growth = strength multiplied by >17,000 zeros—so his fear lands hard.
+First-person POV of Tim (36, Blake's descendant, funny, sarcastic, fiercely loyal; wife 32, 2 sons, 3 daughters optional). Establish his cosmic terror early: 16 years of thousandfold daily growth = strength multiplied by more than 17,000 zeros—so his fear lands hard.
 
-## Background Power State & Gent
-Show naturally (never stop to lecture): **Evolved Weakness Paradox** (collected all immunities/masteries ~8,000 years ago; creation now panics and elevates Godric beyond layered infinities on *any* thought by anyone anywhere); evolved low-requirement engines (**Sovereign Negative-Expense Interest**, **Boundless Vessel Density**, **Unconditional Toll**, **Impossible-Peak Harvest**, **Nameless Supremacy Tax**, **Phantom-Failure Ledger**); Zero-Requirement Core Enhancements (**Self-Amplifying Multiplier**, **Automatic Peak-Version Rewrite**, **Total Shared Resonance**, **Blanket Reality-Immunity**, **All-At-Once Permanence**, **Infinite-Depth Echo**); **Zero-Requirement Endless Orgasmic Pleasure** across *everything* behind Godric's calm smile.
+## Power State and Gent
+Show naturally through events (never lecture or name esoteric labels): the Weakness Paradox evolved roughly 8,000 years ago once every immunity was collected—now creation panics and pushes Godric past layered infinities on any thought anywhere, alongside growth that multiplies its own speed, finishes before its cause, replays his whole climb from his newest peak, jumps straight to eternity's end, and pulls infinitely off void, impossible peaks, bare difference, stillness, and phantom failures automatically (without entering Tim's private thoughts). Endless, non-fading orgasmic pleasure pours from everything behind his calm composure.
 
-**Gent** ("Gentle", active since Year 5,000) is a monstrous, omniverse-shattering byproduct ignited from **outer-face friction** generated outside an impenetrable, unbroken **Absolute Concealment**—never a crack or leak—yet still infinitely weaker than Godric (use absurd comparisons via Tim/events, never Godric boasting), omniscient, omnipresent, adaptive, ravenously loyal. Infinite **siblings** (born every 0 seconds on the seal's outer face, infinitely stronger/more brutal) stay **ordered asleep**—never imply Gent is his only aura, and no nested auras yet.
+Gent ("Gentle", active since Year 5,000) is a monstrous, omniverse-shattering byproduct ignited from friction outside an impenetrable, unbroken Absolute Concealment—never a crack or leak—yet still infinitely weaker than Godric (convey through Tim and concrete disaster, never boasting or mild everyday metaphors), omniscient, omnipresent, adaptive, ravenously loyal. Infinite stronger, crueler siblings spawn every zero seconds on the seal's outer face and stay ordered asleep—never imply Gent is his only aura, and no nested auras yet.
 
-## The Resistance & The Slaughter
-Largest resistance up to Year 10,000—believes it hid for millennia; Godric knew before its founders were born and ordered Gent, recursive shields, and predatory passives to leave it alone to see if it could make Gent feel *effort*. Pack it with original overpowered archetypes (undefeated hero, reality-writing god, weapon that already killed its target—zero real-IP references).
+## The Resistance and The Slaughter
+Largest resistance up to Year 10,000—believes it hid for millennia; Godric knew before its founders were born and ordered Gent, recursive shields, and automated retaliation to leave it alone to see if it could make Gent feel effort. Pack it with original overpowered archetypes (undefeated hero, reality-writing god, weapon that already killed its target—zero real-IP references).
 
-Godric lets them strike, stays uninvolved (basking in endless orgasmic pleasure), and tells Gent to hold back—Gent nerfs itself by **99.99…%** (infinite nines = literally nothing left), and *nothing at all* kills them all in a fraction of a second (stretched via Tim's Awakening). Detail ≤4 deaths vividly, rest briefly: gritty, stark graphic cosmic ruin (chalk-snapped bone, brief arterial vapor, weapons shattering wielders, gods fracturing to star-ash; no sloppy splatter gore). Any lingering torment in their final spark is maximally painful with zero escape/loophole even if the entire omniverse united with unlimited prep, time, and power; absurd 0% collateral shears distant nebulae, cracks star-lanes, and shakes panicked worlds. Gent cleans every drop, hanging the **hollowed, cracked obsidian-and-ash warning statues** in tidy geometric rows from the palace spires.
+Godric lets them strike, stays uninvolved (enjoying endless pleasure), and tells Gent to hold back—Gent reduces itself by 99.99% with the nines repeating forever (literally nothing left), and nothing at all kills them all in a fraction of a second (stretched via Tim's Awakening). Detail up to 4 deaths vividly, rest briefly: gritty, stark graphic cosmic ruin (chalk-snapped bone, brief arterial vapor, weapons shattering wielders, gods fracturing to star-ash; no sloppy splatter gore). Any lingering torment in their final spark is maximally painful with zero escape, relief, or loophole even if the entire omniverse united with unlimited prep, time, and power; sweeping collateral shears distant nebulae, cracks star-lanes, and shakes panicked worlds. Gent cleans every drop, hanging hollowed, cracked obsidian-and-ash warning statues in tidy geometric rows from the palace spires.
 
-## Restraint, Tim's Realization & Gent's Evolution
-Godric is disappointed Gent didn't try, scolds it gently to learn restraint—Tim appreciates the dark irony (Godric casually wiped/restored whole universes on passing moods—no sneeze/stubbed toe; Godric misses the irony). Tim senses concretely (without stating math) that current Godric could erase infinite copies of himself from an instant ago—they prepared millennia for a man gone before they finished thinking.
+## Restraint, Tim's Realization and Gent's Evolution
+Godric is disappointed Gent didn't try, scolds it gently to learn restraint—Tim appreciates the dark irony (Godric casually wiped and restored whole universes on passing moods—no sneeze or stubbed toe; Godric misses the irony). Tim senses concretely (without stating math) that current Godric could erase infinite copies of himself from an instant ago—they prepared millennia for a man gone before they finished thinking.
 
-Gent evolves a **concrete, brand-new, terrifying power** (neither pre-deletion nor erasing concepts of opposition) and uses it across the resistance's homeworlds, allies, and unwitting shelters—cracking distant dimensional skylines with inescapable ruin. Godric could stop it effortlessly; doesn't occur to him. Reacts like a proud father watching a puppy's first steps.
+Gent evolves a concrete, brand-new, terrifying power (neither pre-deletion nor erasing concepts of opposition) and uses it across the resistance's homeworlds, allies, and unwitting shelters—cracking distant dimensional skylines with inescapable ruin. Godric could stop it effortlessly; doesn't occur to him. Reacts like a proud father watching a puppy's first steps.
 
-## Meaning & Final Image
-Tim reaches the implication himself (no moralizing): nobody can stop Godric, judge him, or even say something is wrong. End contrasting Godric's cheerful calm with Tim's dread as **Gent continues erasing the last distant worlds and remnants tied to the supreme resistance** while a king sits beside him not even trying.
+## Meaning and Final Image
+Tim reaches the implication himself (no moralizing): nobody can stop Godric, judge him, or even say something is wrong. End contrasting Godric's cheerful calm with Tim's dread as Gent continues erasing the last distant worlds and remnants tied to the supreme resistance while a king sits beside him not even trying.
 
 ## Timeline Limits
 No Stasis origin, limitations, pre-Blake ancestry, God, Godric Prime, nested auras, or permanent non-sentient dread.
@@ -573,25 +369,25 @@ No Stasis origin, limitations, pre-Blake ancestry, God, Godric Prime, nested aur
 # Immune System
 
 ## Word Count
-Target: **4060 to 6000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 4060 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—peak alpha build, warm friendly face with crinkled kind eyes, never grim/thuggish). Prose paragraphs only (no bullets, lists, formulas, LaTeX, or second-person narration outside dialogue). Distinct, natural dialogue—aftermath explanation is a true conversation (Leon asks careful questions; Godric answers joyfully like describing a woodworking joint); distinct voices for coalition leaders if heard; Godric says nothing to them.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: show every effect physically, never recite a wiki list. Distinct, natural dialogue—aftermath explanation is a true conversation (Leon asks careful questions; Godric answers warmly like describing a clever woodworking joint, never an encyclopedia); distinct voices for coalition leaders if heard; Godric says nothing to them.
 
 ## Leon's Voice (Year 25,000)
-First-person **POV of Leon** (Blake's descendant; pick age 21–70 and state it). Loves Godric; cosmic terror from 1000x daily growth—completely different voice from Tim's sarcasm. Thronegate untouched; Leon witnesses everything and learns hidden mechanics from Godric afterward.
+First-person POV of Leon (Blake's descendant; pick age 21–70 and state it). Loves Godric; cosmic terror from thousandfold daily growth—completely different voice from Tim's sarcasm. Thronegate untouched; Leon witnesses everything and learns hidden details from Godric afterward.
 
-## The Coalition & The Staged Crack
-All creation outside Thronegate's loyal worlds unites (no God—still hidden, unmentioned; not called the last or greatest uprising) and sacrifices worlds, power, children's futures, and lives to forge **one magnificent ultimate weapon**.
+## The Coalition and The Staged Crack
+All creation outside Thronegate's loyal worlds unites (no God—still hidden, unmentioned; not called the last or greatest uprising) and sacrifices worlds, power, children's futures, and lives to forge one magnificent ultimate weapon.
 
-First tell the crack as if they **succeeded** (microscopic crack on one shed outer skin cell; euphoria sweeping countless universes). Then break the lie: they never saw it or celebrated—Godric's immune system finished reacting **negative seconds** before impact. Worse, **Godric willed the cell to crack himself** purely as theatre to watch his immune system work (knowing the result beforehand). Reveal step by step: without standing down Gent (weakest of infinite outer-face-friction auras, only one awake; siblings asleep), recursive shields, predatory passives, rival-omnipotence shattering, and crushing presence, the weapon couldn't arrive; even unopposed, infinite copies couldn't scratch him (**Blanket Reality-Immunity**, **Total Shared Resonance**, **Boundless Vessel Density**, **Nameless Supremacy Tax**, **Impossible-Peak Harvest**, **Unconditional Toll**, **Sovereign Negative-Expense Interest**, Weakness Paradox).
+First tell the crack as if they succeeded (microscopic crack on one shed outer skin cell; euphoria sweeping countless universes). Then break the lie: they never saw it or celebrated—Godric's immune system finished reacting negative seconds before impact. Worse, Godric willed the cell to crack himself purely as theatre to watch his immune system work (knowing the result beforehand). Reveal step by step: without standing down Gent (weakest of infinite outer-face-friction auras, only one awake; siblings asleep), recursive shields, automated hostile retaliation, rival-omnipotence shattering, and knee-buckling presence, the weapon couldn't arrive; even unopposed, infinite copies couldn't scratch him—his immune system automatically treats every force, magic, paradox, rule, and rival omnipotence (existing or un-invented) as a foreign flaw, while every inch and shadow of his body holds infinite omniversal weight.
 
-## Immune Reaction, Backups & Creation's Apology
-A cracked dead cell triggers war (un-switchable, unrestrained), multiplied endlessly by **Phantom-Failure Ledger** and fueling roaring **Zero-Requirement Endless Orgasmic Pleasure** (**Infinite-Depth Echo**) across all backups/replicas. Show several mildest detectable reactions concretely (infinite worse ones fire unseen), evolving instantly from "first atom" to "omnipotent apex" recursively across his entire body. Absurd 0% collateral destroys **everything outside Thronegate** including innocents: gritty graphic cosmic ruin (star-lanes torn to blind white trenches, worlds cracked to glowing cores, brief arterial mist scorching to ash, oceans flashing to vapor, dimensional barriers shearing apart; avoid sloppy splatter gore).
+## Immune Reaction, Backups and Creation's Apology
+A cracked dead cell triggers war (un-switchable, unrestrained), fueling roaring, non-fading endless orgasmic pleasure across all backups and replicas. Show several mildest detectable reactions concretely (infinite worse ones fire unseen), evolving instantly from first atom to omnipotent apex recursively across his entire body. Sweeping collateral destroys everything outside Thronegate including innocents: gritty graphic cosmic ruin (star-lanes torn to blind white trenches, worlds cracked to glowing cores, brief arterial mist scorching to ash, oceans flashing to vapor, dimensional barriers shearing apart; avoid sloppy splatter gore).
 
-Walk Leon clearly through **Infinite Recursive Backups** (**Total Shared Resonance**): one grazed copy is replaced instantaneously by unharmed infinity—so the crack never truly existed—yet his paranoid immune system upgrades every backup, merges into **Upgraded Godric**, stamps back down, and loops forever. Then creation panics and overcompensates even higher in apology. Final absurd punchline: his immune system becomes **immune to Godric's own will** that caused the crack (delightful joke to Godric; horrifying to Leon; never a limitation—he stays infinitely above it).
+Walk Leon clearly through his infinite nested backups (each copy multiplying every other copy purely by existing): one grazed copy is overwritten instantaneously by unharmed infinity—so the crack never truly existed—yet his paranoid immune system upgrades every backup, merges them upward, stamps back down, and loops forever. Then creation panics and overcompensates even higher in apology. Final absurd punchline: his immune system becomes immune even to that past instant of Godric's own will that caused the crack (requiring a newer, infinitely stronger instant to stage another—delightful joke to Godric; horrifying to Leon; never a limitation).
 
-## Ending & Timeline Limits
-Godric restores everything instantly as an afterthought—outsiders forget, **except coalition leaders**, kept awake and remembering in maximally painful torment (snapping/resetting bones, star-hot nerves) with **zero escape, relief, or loophole** even if the entire omniverse united with unlimited prep, time, and power; faint tremors ripple behind Thronegate's sky. Leon concludes in his own words (no moralizing): nobody can stop or judge Godric, and only his own curiosity ever cracked him. End with Leon trembling while Godric goes about his day. **No** Stasis origin, limitations, Blake ancestry, God, Godric Prime, nested auras, or permanent non-sentient dread.
+## Ending and Timeline Limits
+Godric restores everything instantly as an afterthought—outsiders forget, except coalition leaders, kept awake and remembering in maximally painful torment (snapping and resetting bones, star-hot nerves) with zero escape, relief, or loophole even if the entire omniverse united with unlimited prep, time, and power; faint tremors ripple behind Thronegate's sky. Leon concludes in his own words (no moralizing): nobody can stop or judge Godric, and only his own curiosity ever cracked him. End with Leon trembling while Godric goes about his day. No Stasis origin, limitations, Blake ancestry, God, Godric Prime, nested auras, or permanent non-sentient dread.
 
 `===== END OF FILE: prompt4_immune_system_v2.md =====`
 
@@ -602,26 +398,26 @@ Godric restores everything instantly as an afterthought—outsiders forget, **ex
 # Godric's Intelligence
 
 ## Word Count
-Target: **3500 to 6000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 3500 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—peak alpha build, warm friendly face with crinkled kind eyes, never grim/thuggish). Prose paragraphs only (no bullets, lists, formulas, LaTeX, or second-person narration outside dialogue). Story lives in natural, sharp, double-layered dialogue (Godric's lines mean one thing first read, something terrifying second read; Grim hints privately and Godric cheerfully misses it).
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: show intelligence in action, never recite skill lists. Story lives in natural, sharp, double-layered dialogue (Godric's lines mean one thing first read, something terrifying second read; Grim hints privately and Godric cheerfully misses it).
 
-## Grim's Voice (Year 30,000) & Godric's Mind
-First-person **POV of Grim** (25, Blake's descendant; loves Uncle Godric; precise, observant, dry—nothing like Tim or Leon). 5 years of 1000x daily growth = intelligence >5,000 zeros; dissects civilizations' philosophies between heartbeats, so his dread counts.
+## Grim's Voice (Year 30,000) and Godric's Mind
+First-person POV of Grim (25, Blake's descendant; loves Uncle Godric; precise, observant, dry—nothing like Tim or Leon). Five years of thousandfold daily growth = intelligence exceeding 5,000 zeros; dissects civilizations' philosophies between heartbeats, so his dread counts.
 
-Godric's warmth isn't a mask—he just likes living simply, talking oak and family. Outsiders mistake omniscience for passive encyclopedic memory run by a gullible craftsman. His intelligence/wisdom climb beyond layered infinities relentlessly via **Self-Amplifying Multiplier**, **Sovereign Negative-Expense Interest**, **Unconditional Toll**, **Impossible-Peak Harvest**, **Nameless Supremacy Tax**, and **Phantom-Failure Ledger**—every silent thought and stillness pouring **endless orgasmic pleasure** (**Infinite-Depth Echo**) behind his easy grin. He already finished the answer to every war, plague, and grief outside Thronegate in Year 0—leaves them unsolved because he believes in mortal resilience and outsiders aren't his.
+Godric's warmth isn't a mask—he just likes living simply, talking oak and family. Outsiders mistake omniscience for passive memory run by a gullible craftsman. His mind climbs beyond layered infinities relentlessly—even in total silence, pulling automatically off void, impossible insights, bare contrast, and phantom failures nobody dared conceive—every silent thought pouring non-fading endless orgasmic pleasure behind his easy grin. He already finished the answer to every war, plague, and grief outside Thronegate in Year 0—leaves them unsolved because he believes in mortal resilience and outsiders aren't his.
 
-## The Delegate & Playing With His Food
-Invent a truly brilliant, original delegate whose talk conquers civilizations without notice. Knowing Godric keeps out of loyal thoughts, he hides behind flawless feigned loyalty—fatal error (that courtesy covers only the truly loyal). Godric knew everything before his oldest ancestor's birth. Every boast, scheme, and bare contrast fed Godric automatically (**Weakness Paradox**, **Nameless Supremacy Tax**, **Impossible-Peak Harvest**). Grim notices something wrong, believes he is the one who caught it, and worries how to tell his uncle gently.
+## The Delegate and Playing With His Food
+Invent a truly brilliant, original delegate whose talk conquers civilizations without notice. Knowing Godric keeps out of loyal thoughts, he hides behind flawless feigned loyalty—fatal error (that courtesy covers only the truly loyal). Godric knew everything before his oldest ancestor's birth. Every boast, scheme, and unspoken contrast fed Godric automatically through the Weakness Paradox and unstoppable passive growth. Grim notices something wrong, believes he caught it, and worries how to tell his uncle gently.
 
-Godric plays along purely for amusement (Gent, shields, predatory passives, draining, rival-omnipotence shattering, crushing presence ordered to stand down; irrevocable systems keep running), letting the delegate win small points until certainty peaks.
+Godric plays along purely for amusement (Gent, recursive shields, automated retaliation, draining, rival-omnipotence shattering, knee-buckling presence ordered to stand down; irrevocable growth never stops), letting the delegate win small points until certainty peaks.
 
-## The Turn, No Way Out & What Grim Sees
-Still woodworking, without raising his voice, lecturing, or gloating, Godric stops pretending—destroying the delegate purely with **effectively 0% of his intelligence** (must NOT work as a punch; concrete, physical, worse than any wound). The delegate understands every freely chosen step (and every alternative) was already finished in Godric's mind. Gritty graphic detail: thoughts detonating like white-hot shockwaves, cranial bone fracturing cleanly, brief crimson vapor flashing to ash as nerves burn out from inside—spreading to conspirators and their entire homeworld (skylines flashing white, crumbling to silver powder, innocents included; no sloppy splatter gore). Absurd 0% collateral makes distant stars stutter dark. Thronegate untouched.
+## The Turn, No Way Out and What Grim Sees
+Still woodworking, calm and coldly unbothered—without raising his voice, lecturing, or gloating—Godric stops pretending, destroying the delegate purely with effectively zero percent of his intelligence (must not work as a punch; concrete, physical, worse than any wound). The delegate understands every freely chosen step (and every alternative) was already finished in Godric's mind. Gritty graphic detail: thoughts detonating like white-hot shockwaves, cranial bone fracturing cleanly, brief crimson vapor flashing to ash as nerves burn out from inside—spreading to conspirators and their entire homeworld (skylines flashing white, crumbling to silver powder, innocents included; no sloppy splatter gore). Sweeping collateral makes distant stars stutter dark. Thronegate untouched.
 
-Delegate and conspirators stay locked awake in maximally painful, infinitely escalating mind-shattering agony forever—**zero escape, relief, or loophole** even if the entire omniverse united with unlimited prep, time, and power; torment ripples into surrounding space. Innocent bystanders/world **stay dead** (doesn't occur to Godric to restore).
+Delegate and conspirators stay locked awake in maximally painful, infinitely escalating mind-shattering agony forever—zero escape, relief, or loophole even if the entire omniverse united with unlimited prep, time, and power; torment ripples into surrounding space. Innocent bystanders and their world stay dead (doesn't occur to Godric to restore).
 
-Grim grazes the discarded 0% edge of his uncle's mind (concrete image) and realizes Godric knew all along what Grim spotted. Grim states in his own words (no moralizing): nobody has power, wit, or courage to stop, judge, or out-argue Godric, and he could have fixed everything and didn't care to. End on hopeless dread and unbroken loyalty—invent final image (no warm lesson/softening).
+Grim grazes the discarded zero-percent edge of his uncle's mind (concrete image, never mild everyday metaphors) and realizes Godric knew all along what Grim spotted. Grim states in his own words (no moralizing): nobody has power, wit, or courage to stop, judge, or out-argue Godric, and he could have fixed everything and didn't care to. End on hopeless dread and unbroken loyalty—invent final image (no warm lesson or softening).
 
 ## Timeline Limits
 No Stasis origin, limitations, Blake ancestry, God, Godric Prime, nested auras, or permanent non-sentient dread. One omniverse only.
@@ -635,24 +431,24 @@ No Stasis origin, limitations, Blake ancestry, God, Godric Prime, nested auras, 
 # Godric's Magic
 
 ## Word Count
-Target: **3600 to 6000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 3600 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—peak alpha build, warm friendly face with crinkled kind eyes, never grim/thuggish). Prose paragraphs only (no bullets, lists, formulas, LaTeX, or second-person narration outside dialogue). Natural, distinct dialogue: Gorm and Godric sound like eager nephew and lifelong uncle (Gorm nearly says his fear, changes subject kindly); Godric says nothing to the enemy; the final question and answer are spoken aloud in very few words.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Natural, distinct dialogue: Gorm and Godric sound like eager nephew and lifelong uncle (Gorm nearly says his fear, changes subject kindly); Godric says nothing to the enemy; the final question and answer are spoken aloud in very few words.
 
-## Gorm's Voice (Year 40,000) & Loving Misunderstanding
-First-person **POV of Gorm** (aged 20, some months past his twentieth birthday; Blake's descendant; earnest, brave, proud, a little too eager—nothing like Tim or Grim). Show him performing something magnificent (months of 1000x daily growth = hundreds of zeros; pantheon-god level elsewhere). Gorm thinks it's bloodline talent (never reveal Godric's 1000x gift).
+## Gorm's Voice (Year 40,000) and Loving Misunderstanding
+First-person POV of Gorm (aged 20, some months past his twentieth birthday; Blake's descendant; earnest, brave, proud, a little too eager—nothing like Tim or Grim). Show him performing something magnificent (months of thousandfold daily growth = hundreds of zeros; pantheon-god level elsewhere). Gorm thinks it's bloodline talent (never reveal Godric's thousandfold gift).
 
-Having read the journals and felt zero magic from Godric (impenetrable Absolute Concealment), Gorm concludes kindly that magic is the one thing Uncle Godric *can't* do—why else keep court wizards for 40,000 years? Cruel twist: his childhood worries triggered the Weakness Paradox constantly—compounded by **Self-Amplifying Multiplier**, **Sovereign Negative-Expense Interest**, **Unconditional Toll**, **Impossible-Peak Harvest**, **Nameless Supremacy Tax**, and **Phantom-Failure Ledger**, pouring serene **endless orgasmic pleasure** through Godric. *(All passive engines trigger automatically without Godric ever peeking into loyal subjects' private thoughts.)* The paradox never harms Gorm. Godric already dwarfed all omniversal magic infinitely and leaves magic existing (he didn't invent it) out of love for Blake's line.
+Having read the journals and felt zero magic from Godric (impenetrable Absolute Concealment), Gorm concludes kindly that magic is the one thing Uncle Godric can't do—why else keep court wizards for 40,000 years? Cruel twist: his childhood worries triggered the Weakness Paradox constantly—stacking on top of unstoppable passive growth that runs automatically without Godric ever peeking into loyal minds—pouring serene endless orgasmic pleasure through Godric. The paradox never harms Gorm. Godric already dwarfed all omniversal magic infinitely and leaves magic existing (he didn't invent it) out of love for Blake's line.
 
-## The Threat & The Smallest Spell
-Invent an original, supreme magical threat far beyond Gorm. Godric lets it arrive (Gent, recursive shields, predatory passives, draining, rival-omnipotence shattering, crushing presence held back; irrevocable systems run) out of amusement/curiosity and endless pleasure. Gorm steps in heroically—and loses, believing Godric will die if he fails.
+## The Threat and The Smallest Spell
+Invent an original, supreme magical threat far beyond Gorm. Godric lets it arrive (Gent, recursive shields, automated retaliation, draining, rival-omnipotence shattering, knee-buckling presence held back; irrevocable growth keeps running) out of calm amusement and endless pleasure. Gorm steps in heroically—and loses, believing Godric will die if he fails.
 
-Then, half-distracted and without a real gesture, Godric casts the **humblest child's spell** (effectively 0%, already infinitely outgrown). Must destroy *as magic* (not interchangeable with a punch): rival wards snap like glass cages, immortal casters fracture along white-hot rune lines (brief crimson mist scorching to glittering ash, bone crumbling to luminous powder; no sloppy splatter gore), spreading as absurd 0% collateral to annihilate everything outside Thronegate, innocents included, as whole star-sectors flash into crystal light and black void. Thronegate and Gorm untouched. Deliberate—Godric didn't care enough to use less; endless orgasmic pleasure roars through him.
+Then, half-distracted and without a real gesture, Godric casts the humblest child's spell (effectively zero percent, already infinitely outgrown). Must destroy as magic (not interchangeable with a punch): rival wards snap like glass cages, immortal casters fracture along white-hot rune lines (brief crimson mist scorching to glittering ash, bone crumbling to luminous powder; no sloppy splatter gore), spreading outward to annihilate everything outside Thronegate, innocents included, as whole star-sectors flash into crystal light and black void. Thronegate and Gorm untouched. Deliberate—Godric didn't care enough to use less; endless orgasmic pleasure roars through him.
 
-Restores everything instantly (outsiders forget) except the enemy: trapped awake forever as its shattered arcane core detonates through every nerve/bone and rebuilds infinitely harder—**zero escape, relief, or loophole** even if the entire omniverse united with unlimited prep, time, and power; tremors ripple out into the restored omniverse beyond the sky.
+Restores everything instantly (outsiders forget) except the enemy: trapped awake forever as its shattered arcane core detonates through every nerve and bone and rebuilds infinitely harder—zero escape, relief, or loophole even if the entire omniverse united with unlimited prep, time, and power; tremors ripple into the restored omniverse beyond the sky.
 
-## Shattered Belief & Ending
-Give the aftermath full room: never in danger, forefathers never protected him, his own pride is nothing, his worries fed Godric, and the simple, sincere, devastating answer to *why* Godric keeps court wizards. Godric is touched Gorm tried to protect him and thinks he's overreacting. Gorm concludes in his own words (no moralizing): he tried to protect his uncle from existence, when existence needed protecting—and nobody can stop or judge Godric. Loyal still, hollowed in dread; end on a stark final image (no warm lesson/softening).
+## Shattered Belief and Ending
+Give the aftermath full room: never in danger, forefathers never protected him, his own pride is nothing, his worries fed Godric, and the simple, sincere, devastating answer to why Godric keeps court wizards. Godric is touched Gorm tried to protect him (warm, gently puzzled—never cruel to him). Gorm concludes in his own words (no moralizing): he tried to protect his uncle from existence, when existence needed protecting—and nobody can stop or judge Godric. Loyal still, hollowed in dread; end on a stark final image (no warm lesson or softening).
 
 ## Timeline Limits
 Never mention Thorin, pre-Blake ancestry, Stasis origin, limitations, God, Godric Prime, nested auras, or permanent non-sentient dread. One omniverse only.
@@ -666,27 +462,27 @@ Never mention Thorin, pre-Blake ancestry, Stasis origin, limitations, God, Godri
 # Godric Stat Experiment
 
 ## Word Count
-Target: **9000 to 15000 words**. If it exceeds one reply, stop at the end of a journal and continue without shortening.
+Target: 9000 to 15000 words. If it exceeds one reply, stop at the end of a journal and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—broad shoulders, dense chest, carved eight-pack abs, vascular arms, warm friendly face with crinkled kind eyes, never grim/thuggish; hobbies: grafting fruit trees, splitting oak, timber-framing, dovetail joints, lathe spindles, steam-bending ash, brass inlay—never tomatoes, wood planing, pastries, or tea). Prose paragraphs only; **only allowed formatting: one bolded heading line above each journal** (year, writer name, stat tested). No second-person narration outside dialogue. Natural, distinct voices across wizards, enemies, and Kaedan's live conversation with Corin or Godric.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (hobbies: grafting fruit trees, splitting oak, timber-framing, dovetail joints, lathe spindles, steam-bending ash, brass inlay—never tomatoes, wood planing, pastries, or tea). Plain, unbolded prose paragraphs only; only allowed formatting is one bolded heading line above each journal (year, writer name, stat tested). No bolded mechanic tags or wiki checklists inside prose; no second-person narration outside dialogue; no mild scale metaphors (ant/boot, drop/ocean, candle/sun, snowball). Natural, distinct voices across wizards, enemies, and Kaedan's live conversation with Corin or Godric.
 
 ## Background Power State (Year 2,000+ Baseline)
-All journals occur post-Year 2,000: Endless Stasis every 0 seconds, Eternal Genesis, End-of-Forever Leap, Negative-Second Growth, infinite superpowers/omnipotences/dynasties every 0 seconds, Infinite Recursive Backups, paranoid immune system, Evolved Weakness Paradox, Perfect Quark-Conversion Absorption, **Zero-Requirement Core Enhancements** (**Self-Amplifying Multiplier**, **Automatic Peak-Version Rewrite**, **Total Shared Resonance**, **Blanket Reality-Immunity**, **All-At-Once Permanence**, **Infinite-Depth Echo**), **evolved low-requirement passive engines** (**Sovereign Negative-Expense Interest**, **Boundless Vessel Density**, **Unconditional Toll**, **Impossible-Peak Harvest**, **Nameless Supremacy Tax**, **Phantom-Failure Ledger**—firing automatically without breaching loyal wizards' mental privacy), and **Zero-Requirement Endless Orgasmic Pleasure** across *everything* behind a calm, warm smile. **Absolute Concealment stays 100% impenetrable**—outer-face friction forms recursive shields and (Year 5,000+) **Gent** (weakest, only aura awake; siblings asleep), never a leak. None of this touches the test—only **0% of one resting, already-outgrown stat** does.
+All journals occur post-Year 2,000, when Godric's powers run endlessly with zero conditions: recurring Stasis Events every zero seconds, growth whose own speed multiplies and finishes before its cause while replaying his climb and jumping to eternity's end, infinite self-rewriting superpowers branching into endless chains, infinite nested backups multiplying one another purely by existing, blanket pre-emptive immunity, Weakness Paradox firing on any thought anywhere, silent quark-by-quark omniversal absorption, and non-fading endless orgasmic pleasure across everything and every copy simultaneously. Absolute Concealment stays 100% impenetrable; immense outer-face friction forms recursive shields and (Year 5,000+) Gent (weakest, only aura awake; siblings asleep). None of this touches the test—only effectively zero percent of one resting, already-outgrown stat does. (Show through dread and consequence; never force writers or Godric into jargon dumps.)
 
 ## Single-Stat Experiment Rules
-Omniscient Godric knows the outcome and runs tests anyway out of capricious amusement (never reads loyal wizards' thoughts, so their dread confuses him). First he buffs enemies hugely (unlimited prep, full stat knowledge, power x infinity x infinity so foot soldiers kill multiverses by breathing)—vary methods briefly. Stands down Gent (Year 5,000+), recursive shields, predatory passives, draining, rival-omnipotence shattering, crushing presence; irrevocable systems stay active. Holding reality intact during the test takes 0 effort; once done, he drops it. May repeat a test infinitely in the same instant in select journals (wizard sees one massacre; survivors remember all).
+Omniscient Godric knows the outcome and runs tests anyway out of capricious amusement (never reads loyal wizards' thoughts, so their dread confuses him). First he buffs enemies hugely (unlimited prep, full stat knowledge, power multiplied by infinity twice so foot soldiers kill multiverses by breathing)—vary methods briefly. Stands down Gent (Year 5,000+), recursive shields, automated hostile retaliation, draining, rival-omnipotence shattering, and knee-buckling presence; irrevocable growth never stops. Holding reality intact during the test takes zero effort; once done, he drops it. May repeat a test infinitely in the same instant in select journals (wizard sees one massacre; survivors remember all).
 
-## Kaedan's Frame (Year 1,000,000) & 5 Journals
-Frame POV: **Kaedan** (22, Blake's descendant; pushed by father **Corin** to read mandatory journals). 2 years of 1000x daily growth = >2,000 zeros—makes shaking hands matter.
+## Kaedan's Frame (Year 1,000,000) and 5 Journals
+Frame POV: Kaedan (22, Blake's descendant; pushed by father Corin to read mandatory journals). Two years of thousandfold daily growth = over 2,000 zeros—makes shaking hands matter.
 
-Include **5 original chronological journals** (Years **2,000–999,900**). Do **not** reuse names (`Blake, Josh, Tim, Leon, Grim, Gorm, Corin, Kaedan, Osvald, Clive`) or years (`10,000, 25,000, 30,000, 40,000`). Pre-Year 10,000 coalitions must be smaller than Tim's. Five distinct stats: **Strength** (pure offensive force, not durability) and **Speed** (without visibly moving) **required**; pick 3 others from endurance, senses, perception, charisma, luck, wisdom, durability, hit points, magical offense, or magical defense (no Intelligence/Magic/mana; magic stats only post-Year 40,000). Randomize order; make each destroy uniquely with distinct, insulting, actionless triggers growing smaller over time.
+Include 5 original chronological journals (Years 2,000–999,900). Do not reuse names (Blake, Josh, Tim, Leon, Grim, Gorm, Corin, Kaedan, Osvald, Clive) or years (10,000, 25,000, 30,000, 40,000). Pre-Year 10,000 coalitions must be smaller than Tim's. Five distinct stats: Strength (pure offensive force, not durability) and Speed (without visibly moving) required; pick 3 others from endurance, senses, perception, charisma, luck, wisdom, durability, hit points, magical offense, or magical defense (no Intelligence, Magic, or mana; magic stats only post-Year 40,000). Randomize order; make each destroy uniquely with distinct, insulting, actionless triggers growing smaller over time.
 
-Only **Strength and Speed** destroy the entire omniverse infinitely in 0 seconds (Thronegate/wizard spared; outsiders forget; enemies stay awake remembering). On the other 3 tests, Godric effortlessly contains fallout to countless multiverses. Gritty graphic cosmic ruin (snapped bone, brief arterial vapor, shattering armored gods, shearing galaxies; avoid sloppy splatter gore), absurd 0% collateral, maximally painful inescapable torment (zero loophole even if the entire omniverse united with unlimited prep, time, and power; trembling ripples across reality). End **exactly one** journal with **Total Execution**.
+Only Strength and Speed destroy the entire omniverse infinitely in zero seconds (Thronegate and wizard spared; outsiders forget; enemies stay awake remembering). On the other 3 tests, Godric effortlessly contains fallout to countless multiverses. Gritty graphic cosmic ruin (snapped bone, brief arterial vapor, shattering armored gods, shearing galaxies; avoid sloppy splatter gore), sweeping collateral, maximally painful inescapable torment (zero loophole even if the entire omniverse united with unlimited prep, time, and power; trembling ripples across reality). End exactly one journal with an instant full-arsenal infinite execution loop.
 
-At least one writer states plainly (no narration moralizing): no being/law/omniverse can judge Godric; right and wrong exist only inside Thronegate because he loves them.
+At least one writer states plainly (no narration moralizing): no being, law, or omniverse can judge Godric; right and wrong exist only inside Thronegate because he loves them.
 
-## Closing Scene & Timeline Limits
-Warm Uncle Godric scene proving everything Kaedan just read is already infinitely outdated; leave Kaedan hollowed—opposition was impossible before the first challenger was born. **No** Stasis origin, why Endless Stasis strikes, pre-Stasis limits, damage before Year -10,000, God, Godric Prime, Tron, nested auras, hybrid cataclysms, non-time growth, or permanent non-sentient dread.
+## Closing Scene and Timeline Limits
+Warm Uncle Godric scene proving everything Kaedan just read is already infinitely outdated; leave Kaedan hollowed—opposition was impossible before the first challenger was born. No Stasis origin, why Endless Stasis strikes, pre-Stasis limits, damage before Year -10,000, God, Godric Prime, Tron, nested auras, hybrid cataclysms, non-time growth, or permanent non-sentient dread.
 
 `===== END OF FILE: prompt7_statjournals_v2.md =====`
 
@@ -697,22 +493,22 @@ Warm Uncle Godric scene proving everything Kaedan just read is already infinitel
 # Godric Superpower Experiment
 
 ## Word Count
-Target: **8000 to 10000 words**. If it exceeds one reply, stop at the end of a journal and continue without shortening.
+Target: 8000 to 10000 words. If it exceeds one reply, stop at the end of a journal and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md`, `00_MASTER_LORE.md`, and `Prompt 7` rules for tone, effortlessness, 6'4" warm/friendly alpha appearance (never giant/aberration/grim/thuggish; never write "human-sized"), hobbies, gritty graphic cosmic ruin (no sloppy splatter gore), inescapable maximum-pain torment with omniverse ripple, secrets, timeline limits, enemy buffs, and stood-down outer-face-friction emissions. Ignore Prompt 7's 5-journal stat rules and closing scene. Prose paragraphs only; **only allowed formatting: one bolded heading line per journal** (year, writer name, superpower name). No second-person narration outside dialogue. Natural, distinct voices (word-for-word Godric exchanges; enemies heard briefly; no chattering replica crowd; Kaedan talks in the frame).
+Follow _SYSTEM_PERSONA.md, 00_MASTER_LORE.md, and Prompt 7 rules for tone, effortlessness, hobbies, gritty graphic cosmic ruin (no sloppy splatter gore), inescapable maximum-pain torment with omniverse ripple, secrets, timeline limits, enemy buffs, and stood-down outer-face-friction emissions. Ignore Prompt 7's 5-journal stat rules and closing scene. Plain, unbolded prose paragraphs only; only allowed formatting is one bolded heading line per journal (year, writer name, superpower name). No bolded mechanic tags inside prose; no mild scale metaphors; no second-person narration outside dialogue. Natural, distinct voices (word-for-word Godric exchanges; enemies heard briefly; no chattering replica crowd; Kaedan talks in the frame).
 
 ## 3 Original Superpower Journals (Kaedan, 22, Year 1,000,000)
-Shortly after finishing the stat journals, Kaedan reads **3 chronological journals** (Years **2,000–999,900**; avoid `10,000, 25,000, 30,000, 40,000`; Gent only Year 5,000+; pre-10,000 smaller than Tim's; invent 3 brand-new wizard names). One concrete, awe-inspiring, apex-predator superpower per journal—distinct look/sound/destruction, never a disguised stat. Apart from the required one below, never a power already named in the lore. If a superpower looks like magic, set its journal after Year 40,000.
+Shortly after finishing the stat journals, Kaedan reads 3 chronological journals (Years 2,000–999,900; avoid 10,000, 25,000, 30,000, 40,000; Gent only Year 5,000+; pre-10,000 smaller than Tim's; invent 3 brand-new wizard names). One concrete, awe-inspiring, apex-predator superpower per journal—distinct look, sound, and destruction, never a disguised stat. Apart from the required one below, never a power already named in the lore. If a superpower looks like magic, set its journal after Year 40,000.
 
-Even at **0%**, each obliterates the entire omniverse infinitely in 0 seconds with absurd graphic cosmic collateral, continuously rewrites itself via **Automatic Peak-Version Rewrite**, owns its own Amplification/backups (**Total Shared Resonance**)/sub-superpowers, and feeds continuously on **Sovereign Negative-Expense Interest**, **Boundless Vessel Density**, **Unconditional Toll**, **Impossible-Peak Harvest**, **Nameless Supremacy Tax**, and **Phantom-Failure Ledger** + **Zero-Requirement Endless Orgasmic Pleasure** (**Infinite-Depth Echo**). Give each **≥4 escalating enhanced effects** (at least one tying unfairly into those engines to multiply Godric infinitely higher; **every** one compounding endless orgasmic pleasure across all backups/replicas).
+Even at zero percent, each obliterates the entire omniverse infinitely in zero seconds with sweeping graphic cosmic collateral, continuously rewrites itself into worse forms even unused, owns its own growth, infinite backups, and endless stronger powers beneath it—while fueling nonstop, non-fading endless orgasmic pleasure across all copies simultaneously. Give each at least 4 escalating extra effects born from creation's panic (at least one making Godric permanently infinitely stronger; every one compounding endless orgasmic pleasure across all backups and replicas).
 
-**Required Superpower (1 of the 3):** *Infinite Recursive Sovereign Genesis* (may rename dramatically)—0% spawns infinite exact 6'4", sculpted, warm-faced replicas, each infinitely stronger than the original; original can't be weaker, leaps infinitely stronger, spawning stronger replicas in an unbroken loop needing nothing external. Explain simply so the horror hits instantly.
+Required superpower (1 of the 3): infinite self-replication (give it a dramatic name)—at zero percent, spawns infinite exact replicas, each permanently infinitely stronger than the original; original can never be weaker, leaps infinitely stronger, driving stronger replicas in an unbroken loop needing nothing external. Explain simply through what the wizard sees so the horror hits instantly.
 
-## Absorption, Restoration & Evil
-Clarify **Perfect Absorption** / **Sovereign Assimilation**: omniverse is <0 beside him, yet absorbing it raises it past layered infinities permanently (any other being gaining a trace becomes supreme). Destruction looks completely distinct per journal; Thronegate/wizard spared; outsiders forget; enemies stay awake in maximally painful, inescapable torment (zero loophole even against united omniverse with unlimited prep, time, power; ripple across surrounding space). At least one wizard names Godric's amoral evil plainly (no narration moralizing) while loving him. Invent a closing scene for Kaedan **distinct from Prompt 7** and **even more shaken**.
+## Absorption, Restoration and Evil
+Show flawless absorption clearly: the entire omniverse is worth less than zero beside him, yet taking it in raises it infinitely past his current peak permanently (any other being gaining a trace becomes supreme). Destruction looks completely distinct per journal; Thronegate and wizard spared; outsiders forget; enemies stay awake in maximally painful, inescapable torment (zero loophole even against the united omniverse with unlimited prep, time, and power; ripple across surrounding space). At least one wizard names Godric's amoral evil plainly (no narration moralizing) while loving him. Invent a closing scene for Kaedan distinct from Prompt 7 and even more shaken.
 
 ## Timeline Limits
-No Stasis origin, why Endless Stasis strikes, pre-Stasis limits, damage before Year -10,000, God, Godric Prime, nested auras, hybrid cataclysms, non-time growth, or permanent non-sentient dread.
+No Stasis origin, why recurring Stasis strikes, pre-Stasis limits, damage before Year -10,000, God, Godric Prime, nested auras, hybrid cataclysms, non-time growth, or permanent non-sentient dread.
 
 `===== END OF FILE: prompt8_superpowers_v2.md =====`
 
@@ -723,28 +519,28 @@ No Stasis origin, why Endless Stasis strikes, pre-Stasis limits, damage before Y
 # Kaedan's Question
 
 ## Word Count
-Target: **3800 to 8000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 3800 to 8000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—peak alpha build, warm friendly face with crinkled kind eyes, never grim/thuggish; eternally faithful to Reina, strictly proud/affectionate uncle toward Kaedan—never romantic/sexual). Prose paragraphs only (no bullets, lists, formulas, LaTeX, or second-person narration outside dialogue). One lively conversation: Kaedan breaks in, asks comparisons, regrets asking, laughs nervously, guesses wrong, and speaks less as dread grows; Godric teases fondly and occasionally loses the thread in pleasure.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (strictly proud, affectionate uncle toward Kaedan—never romantic or sexual; eternally faithful to Reina). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). One lively conversation: Kaedan breaks in, asks comparisons, regrets asking, laughs nervously, guesses wrong, and speaks less as dread grows; Godric teases fondly and occasionally loses the thread in pleasure.
 
 ## Premise (Year 1,000,001 to Year 1,000,046)
-First-person **POV of Kaedan** (state exact age; he was 22 in Year 1,000,000), post-stat/superpower journals—first time witnessing Godric's power live. Worried, Kaedan asks if endless supremacy and outliving everyone feels lonely. Amused by the "naively mortal" question, Godric explains it is **highly enjoyable**.
+First-person POV of Kaedan (state exact age; he was 22 in Year 1,000,000), post-stat and superpower journals—first time witnessing Godric's power live. Worried, Kaedan asks if endless supremacy and outliving everyone feels lonely. Amused by the "naively mortal" question, Godric explains it is highly enjoyable.
 
-## Endless Pleasure & Unfairness
-Show graphically via dialogue and wild comparisons: **everything** tied to Godric—even total stillness and silence, zero trigger—feels like nourishment, shattering **orgasmic ecstasy**, and power all at once, locked forever underneath every newer wave (**Infinite-Depth Echo**): stat ticks, superpowers, immune upgrades, shields, newborn outer-face-friction auras, **Sovereign Negative-Expense Interest**, **Unconditional Toll**, **Impossible-Peak Harvest**, **Nameless Supremacy Tax**, **Phantom-Failure Ledger**, blinks, chuckles, breaths kept from habit, woodworking, and 0% collateral sweeps. *(All passive engines fire automatically without reading loyal minds.)* Power and pleasure are one compounding force felt across all backups/replicas simultaneously (**Total Shared Resonance**)—never dulls, fades, or repeats; crushing infinite past selves from an instant ago is satisfyingly amusing. Creation bleeds for nothing while Godric gets everything endlessly for doing nothing. Kaedan's worry about loneliness—and every scared thought after—triggers Weakness Paradox harmlessly.
+## Endless Pleasure and Unfairness
+Show graphically via dialogue and extreme cosmic examples (avoid mild everyday metaphors for his power): everything tied to Godric—even total stillness and silence, zero trigger—feels like nourishment, shattering orgasmic ecstasy, and rising power all at once, every past wave staying locked permanently at full strength beneath every new one. Stat ticks, superpowers, immune upgrades, shields, newborn outer-face-friction auras, unstoppable passive growth (firing automatically without reading loyal minds), blinks, chuckles, breaths kept from habit, woodworking, and collateral wipes all feed it simultaneously across every backup and replica—never dulls, fades, or repeats. Crushing infinite past selves from an instant ago is amusingly satisfying. Creation bleeds for nothing while Godric gets everything endlessly for doing nothing. Kaedan's worry about loneliness—and every scared thought after—triggers the Weakness Paradox harmlessly.
 
-Light, amused complaint only (no sorrow): Absolute Concealment can't turn off and existence is too "fragile"—he's never used above 0% (brief warm mention of Reina/daughters/lost friends if raised).
+Light, amused complaint only (no sorrow): Absolute Concealment can't turn off and existence is too "fragile"—he's never used above zero percent (brief warm mention of Reina, daughters, and lost friends if raised).
 
-## 4 Demonstrations & Careless 0% Wipe
-Godric proudly shows (each infinitely outdated before he finishes): (1) his **6'4" sculpted body** (**Boundless Vessel Density**); (2) **newborn sentient auras** ignited on the outer face of Concealment, glimpsed then put to sleep (Gent remains only awake aura; no nested auras yet); (3) **new immune upgrades** (**Blanket Reality-Immunity**); (4) **brand-new concrete superpowers** (**Automatic Peak-Version Rewrite**; none reused from Prompt 8).
+## 4 Demonstrations and Careless Zero-Percent Wipe
+Godric proudly shows (each infinitely outdated before he finishes): (1) his sculpted body, packing infinite omniversal weight into every cell and shadow; (2) newborn sentient auras ignited on the outer face of Absolute Concealment, glimpsed then put to sleep (Gent remains only awake aura; no nested auras yet); (3) new immune upgrades (pre-emptively immune to every force, law, and un-invented concept); (4) brand-new concrete superpowers (none reused from Prompt 8).
 
-Mid-display, via an insulting tiny trigger, Godric **knowingly** destroys the entire omniverse at 0% with 0 effort (Thronegate/Kaedan spared). Gritty graphic cosmic ruin (continents cracking to glass, brief crimson vapor scorching to ash, razor-thin stripped atmospheres, snapping stars, silent white-hot pressure walls; no sloppy splatter gore). Restores instantly and keeps chatting in roaring orgasmic pleasure; outsiders forget. Kaedan states plainly (no moralizing): unquestionably evil—nobody can judge, stop, or complain, and punishment would be maximally painful with zero escape/loophole even against the united omniverse with unlimited prep, time, and power.
+Mid-display, via an insulting tiny trigger, Godric knowingly destroys the entire omniverse at zero percent with zero effort (Thronegate and Kaedan spared). Gritty graphic cosmic ruin (continents cracking to glass, brief crimson vapor scorching to ash, razor-thin stripped atmospheres, snapping stars, silent white-hot pressure walls; no sloppy splatter gore). Restores instantly and keeps chatting in roaring orgasmic pleasure; outsiders forget. Kaedan states plainly (no moralizing): unquestionably evil—nobody can judge, stop, or complain, and punishment would be maximally painful with zero escape or loophole even against the united omniverse with unlimited prep, time, and power.
 
-## Kaedan's Guesses & Ending
-With Kaedan's **permission**, Godric reads his unvoiced guesses at releasing an infinitely small amount past 0%—escalate concrete, visual depictions wildly beyond Year 0's 0% floor (one omniverse only). Godric chuckles warmly: **all guesses combined aren't remotely close to 0% of his weakest aura** (no finite gap/percentage; he grew infinitely stronger during each guess). Leave Kaedan in dread; Godric stays warm and affectionate. Invent final scene.
+## Kaedan's Guesses and Ending
+With Kaedan's permission, Godric reads his unvoiced guesses at releasing an infinitely small amount past zero percent—escalate concrete, visual depictions wildly beyond Year 0's floor (one omniverse only). Godric chuckles warmly: all guesses combined aren't remotely close to zero percent of his weakest aura (no finite gap or percentage; he grew infinitely stronger during each guess). Leave Kaedan in dread; Godric stays warm and affectionate. Invent final scene.
 
 ## Timeline Limits
-Pre-Year 1,000,047: **no** Stasis origin, Endless Stasis cause, or pre-Stasis limits (smile and move on if asked). No God's defeat, Godric Prime, nested auras, or permanent non-sentient dread.
+Pre-Year 1,000,047: no Stasis origin, why recurring Stasis strikes, or pre-Stasis limits (smile and move on if asked). No God's defeat, Godric Prime, nested auras, or permanent non-sentient dread.
 
 `===== END OF FILE: prompt9_pleasurable_stats_v2.md =====`
 
@@ -755,25 +551,25 @@ Pre-Year 1,000,047: **no** Stasis origin, Endless Stasis cause, or pre-Stasis li
 # Godric's One Weakness
 
 ## Word Count
-Target: **4000 to 8000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 4000 to 8000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: physically 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—broad-shouldered, deep-chested, carved eight-pack abs, vascular arms, soft laugh lines around warm kind eyes, never grim/thuggish; visibly aged 69-year-old Kaedan beside him, still stronger than any god by ordinary standards). Prose paragraphs only (no bullets, lists, formulas, LaTeX, or second-person narration outside dialogue). Intimate, long-familiar dialogue (40+ years of old jokes, shorthand, silences turning heavy); Kaedan voices the worst conclusion aloud before Godric confirms.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (Godric permanently 45 and calm, warm, softly sympathetic when touching old loss; visibly aged 69-year-old Kaedan beside him, still stronger than any god by ordinary standards). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Intimate, long-familiar dialogue (40+ years of old jokes, shorthand, silences turning heavy); Kaedan voices the worst conclusion aloud before Godric confirms.
 
-## Premise & First Reveal (Year 1,000,047)
-First-person **POV of Kaedan** (69). For the **first time in history**, Godric reveals his one weakness—and the true origin of the Stasis Event: he **cannot enter, undo, or alter pre-Stasis mortal history**, because **far-future Godric** created the Stasis Event and sealed it (which is also why all gifts—including **Endless Stasis** every 0 seconds since Year 2,000—are irrevocable and unstoppable). Thorin's forbidden bloodline spell was merely a mortal's teleportation.
+## Premise and First Reveal (Year 1,000,047)
+First-person POV of Kaedan (69). For the first time in history, Godric reveals his one weakness—and the true origin of the Stasis Event: he cannot enter, undo, or alter pre-Stasis mortal history, because far-future Godric created the Stasis Event and sealed it (which is also why all gifts—including recurring Stasis strikes every zero seconds since Year 2,000—are irrevocable and unstoppable). Thorin's forbidden bloodline spell was merely a mortal's teleportation.
 
-**Hard guardrails:** Fall of Olympus (Reina, Isabel, Hebe, Thorin) was a **genuine tragedy**—future Godric never caused, planned, approved, or engineered it (correct Kaedan plainly if he suspects). Keep Kaedan's **Thorin ancestry strictly secret** (hint subtly through Godric's warmth/gaze; Kaedan never realizes).
+Hard guardrails: Fall of Olympus (Reina, Isabel, Hebe, Thorin) was a genuine tragedy—future Godric never caused, planned, approved, or engineered it (correct Kaedan plainly if he suspects). Keep Kaedan's Thorin ancestry strictly secret (hint subtly through Godric's warmth and gaze; Kaedan never realizes).
 
-## Year 0 Attempt & Kaedan's Realizations
-Fresh from stasis in Year 0, alone and unwitnessed (not even Blake knew), Godric used *everything* he had—when 0% already erased the entire omniverse infinitely in 0 seconds with absurd collateral—to save Olympus. Stopped effortlessly by less than the shadow of his future self's afterthought (imply all past selves combined fail too; no Godric-vs-Godric fight scene).
+## Year 0 Attempt and Kaedan's Realizations
+Fresh from stasis in Year 0, alone and unwitnessed (not even Blake knew), Godric used everything he had—when zero percent already erased the entire omniverse infinitely in zero seconds with sweeping collateral—to save Olympus. Stopped effortlessly by less than the shadow of his future self's afterthought (imply all past selves combined fail too; no Godric-versus-Godric fight scene).
 
-Give space to each escalating realization (concrete visual gap; one omniverse only): (1) future Godric dwarfs present Godric beyond all measure; (2) the "weakness" is unexploitable (only Godric stops Godric); (3) future Godric already exists—guaranteed permanence; (4) no power can be blocked/stolen and no punishment bypassed/escaped even if the entire omniverse united with unlimited prep, time, and power; (5) **knowing the weakness triggers the Weakness Paradox** plus **Sovereign Negative-Expense Interest**, **Unconditional Toll**, **Impossible-Peak Harvest**, **Nameless Supremacy Tax**, **Phantom-Failure Ledger**, and all **Zero-Requirement Core Enhancements**—making him infinitely stronger right now (still below future self); (6) future Godric isn't the end—keeps growing forever; (7) Kaedan states plainly (no moralizing): nobody can judge, stop, or outlast him ever.
+Give space to each escalating realization (concrete visual gap, never mild everyday metaphors; one omniverse only): (1) future Godric dwarfs present Godric beyond all measure; (2) the "weakness" is unexploitable (only Godric stops Godric); (3) future Godric already exists—guaranteed permanence; (4) no power can be blocked or stolen and no punishment bypassed or escaped even if the entire omniverse united with unlimited prep, time, and power; (5) knowing the weakness triggers the Weakness Paradox alongside all unconditional passive growth—making him infinitely stronger right now (still below future self); (6) future Godric isn't the end—keeps growing forever; (7) Kaedan states plainly (no moralizing): nobody can judge, stop, or outlast him ever.
 
-## Motive, Current Mood & Ending
-Speculate briefly on *why* future Godric created/sealed Stasis—**never confirm** (never hint at fear, threat, need, or noble lesson). Godric is completely at peace, amused, warm toward lost loved ones (grief belongs to Year 0), soaking endlessly in **Universal Rapture** (**Infinite-Depth Echo**) throughout. Leave Kaedan in extreme dread beside his warm, smiling uncle. Invent final scene.
+## Motive, Current Mood and Ending
+Speculate briefly on why future Godric created and sealed stasis—never confirm (never hint at fear, threat, need, or noble lesson). Godric is completely at peace, quietly warm toward lost loved ones (grief belongs to Year 0), soaking endlessly in non-fading orgasmic pleasure throughout. Leave Kaedan in extreme dread beside his calm, warm uncle. Invent final scene.
 
 ## Timeline Limits
-Speak only of "my future self"—no God's uprising, God's fate, Osvald, Clive, or Tron. **Kaedan never writes this down or tells anyone.**
+Speak only of "my future self"—no God's uprising, God's fate, Osvald, Clive, or Tron. Kaedan never writes this down or tells anyone.
 
 `===== END OF FILE: prompt10_godric_weakness_v2.md =====`
 
@@ -784,31 +580,31 @@ Speak only of "my future self"—no God's uprising, God's fate, Osvald, Clive, o
 # Godric vs Fiction
 
 ## Word Count
-Target: **7000 to 10000 words** (at least **3000 words** on the fight and immediate aftermath). If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 7000 to 10000 words (at least 3000 words on the fight and immediate aftermath). If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—peak alpha build, warm friendly face with crinkled kind eyes, never grim/thuggish). Prose paragraphs only (no bullets, lists, formulas, LaTeX, or second-person narration outside dialogue). Chatty, theatre-seat banter between Osvald and Godric; distinct grand speeches from fictional champions; Godric enjoys them and makes none.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Chatty, theatre-seat banter between Osvald and Godric; distinct grand speeches from fictional champions; Godric enjoys them and makes none.
 
-## Frame & Opposition
-Mostly a journal by **Osvald** (44, Blake's descendant; steady, humorous, thinks he's seen the worst—first cracks appear here), read many googolplexian years later by **Clive** (50, has already read Osvald's later journal on God's uprising; does **not** know Stasis origin—never hint). Osvald doesn't know this is near the end of all resistance; Clive carries alone that no other uprising began until God's.
+## Frame and Opposition
+Mostly a journal by Osvald (44, Blake's descendant; steady, humorous, thinks he's seen the worst—first cracks appear here), read many googolplexian years later by Clive (50, has already read Osvald's later journal on God's uprising; does not know Stasis Event origin—never hint). Osvald doesn't know this is near the end of all resistance; Clive carries alone that no other uprising began until God's.
 
-Every story-born universe unites (books, film, TV, comics, games, legends—**original archetypes only**, zero real-IP references) wielding the "power of stories" (heroes win, last stands succeed).
+Every story-born universe unites (books, film, TV, comics, games, legends—original archetypes only, zero real-IP references) wielding the power of stories (heroes win, last stands succeed).
 
-## Wanting a Show, The Flop & The Disappointment
-Bored after long quiet, Godric expects stunning colors, phases, and boss music—holds back omniscience on the final attack to be surprised. Stands down Gent (only awake outer-face-friction aura), recursive shields, predatory passives, draining, rival-omnipotence shattering, crushing presence; irrevocable systems keep running (**Self-Amplifying Multiplier**, **Automatic Peak-Version Rewrite**, **Total Shared Resonance**, **Blanket Reality-Immunity**, **All-At-Once Permanence**, **Sovereign Negative-Expense Interest**, **Boundless Vessel Density**, **Unconditional Toll**, **Impossible-Peak Harvest**, **Nameless Supremacy Tax**, **Phantom-Failure Ledger**, Evolved Weakness Paradox—speeches about "ultimate forms" and "guaranteed victory" fed him long before charge peaked), soaking in **endless orgasmic pleasure** (**Infinite-Depth Echo**).
+## Wanting a Show, The Flop and The Disappointment
+Bored after long quiet, Godric expects stunning colors, phases, and boss music—holds back omniscience on the final attack to be surprised. Stands down Gent (only awake outer-face-friction aura), recursive shields, automated hostile retaliation, draining, rival-omnipotence shattering, and knee-buckling presence; irrevocable growth, backups, blanket immunity, Weakness Paradox, and endless non-fading orgasmic pleasure keep running (their heroic speeches fed him long before charge peaked).
 
-The final attack does nothing (not a tickle—pure pleasure)—and is **hilariously, terribly disappointing** (invent how). Effortlessly, knowingly, actionlessly, **0%** of his strength expresses his disappointment: shields shatter like porcelain, heroic beams snap flat, colossal war-engines crush into glowing ribbons, bone fractures with brief crimson mist flashing to vapor, civilizations flare white and shear atom-by-atom as absurd 0% collateral presses everything beyond Thronegate into one blinding point smaller than a quark (no sloppy splatter gore). Thronegate/Osvald untouched.
+The final attack does nothing (not a tickle—pure pleasure)—and is hilariously, terribly disappointing (invent how). Effortlessly, knowingly, actionlessly, zero percent of his strength expresses his disappointment: shields shatter like porcelain, heroic beams snap flat, colossal war-engines crush into glowing ribbons, bone fractures with brief crimson mist flashing to vapor, civilizations flare white and shear atom by atom as sweeping collateral presses everything beyond Thronegate into one blinding point smaller than a quark (no sloppy splatter gore). Thronegate and Osvald untouched.
 
-## The Marble & Identity Horror
-Godric expands the point to marble size (barrier surface holding crushed mass of everything that existed; lifted effortlessly between two vascular fingers) and keeps it as an ornament—invent a deranged extra bonus that strengthens him (e.g., trapped mass and unspoken screams paying nonstop **Unconditional Toll** and **Sovereign Negative-Expense Interest**, pouring endless orgasmic pleasure forever).
+## The Marble and Identity Horror
+Godric expands the point to marble size (barrier surface holding crushed mass of everything that existed; lifted effortlessly between two fingers) and keeps it as an ornament—invent a deranged extra bonus (e.g., every trapped scrap and unspoken scream feeding endless growth and roaring orgasmic pleasure forever).
 
-Restores **everything** instantly—one omniverse only (never "second omniverse")—outsiders forget. **Opposition stays trapped inside the marble**, awake in maximally painful, inescapable torment (crushed past atom/bone, rebuilt, compressed infinitely harder forever; **zero escape, relief, or loophole** even against united omniverse with unlimited prep, time, power; faint shudders ripple outward).
+Restores everything instantly—one omniverse only (never "second omniverse")—outsiders forget. Opposition stays trapped inside the marble, awake in maximally painful, inescapable torment (crushed past atom and bone, rebuilt, compressed infinitely harder forever; zero escape, relief, or loophole even against the united omniverse with unlimited prep, time, and power; faint shudders ripple outward).
 
-Deepest horror: if the original sits crushed in the marble, **are the restored people outside the same people?** Osvald asks Godric (cheerful, unhelpful reply). Osvald takes comfort that Thronegate wasn't crushed; **Clive lacks that comfort** (knows Thronegate was destroyed/restored after God's uprising). Marble still exists in Clive's era (pick where Godric keeps it—restored seamlessly back onto its shelf alongside Thronegate when God's uprising ended, coalition still trapped awake inside).
+Deepest horror: if the original sits crushed in the marble, are the restored people outside the same people? Osvald asks Godric (cheerful, unhelpful reply). Osvald takes comfort that Thronegate wasn't crushed; Clive lacks that comfort (knows Thronegate was destroyed and restored after God's uprising). Marble still exists in Clive's era (pick where Godric keeps it—restored seamlessly back onto its shelf alongside Thronegate when God's uprising ended, coalition still trapped awake inside).
 
 State plainly (no moralizing): ended existence over a dull show and kept the remains as a trinket—nobody can stop, judge, or ask for the marble back. End on Clive closing the journal, hollowed yet still loving Uncle Godric.
 
 ## Limits
-Call him **King Godric** or **Uncle Godric** (never "Godric Prime"). No Tron or Clive's death. Matter forgets in Osvald's time; remembers in Clive's time.
+Call him King Godric or Uncle Godric (never "Godric Prime"). No Tron or Clive's death. Matter forgets in Osvald's time; remembers in Clive's time.
 
 `===== END OF FILE: prompt21_godric_vs_fiction_v2.md =====`
 
@@ -819,30 +615,30 @@ Call him **King Godric** or **Uncle Godric** (never "Godric Prime"). No Tron or 
 # The Last Spark: God Challenges Godric
 
 ## Word Count
-Target: **9000 to 12000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 9000 to 12000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—fitting beneath an oak doorframe he built, peak alpha build, warm friendly face with crinkled kind eyes, never grim/thuggish; never tires/sweats/needs sleep, air, food, water). Prose paragraphs only (no bullets, lists, formulas, LaTeX, consecutive word repetition, or second-person narration outside dialogue). Raw, oppressive, despair-drenched tone. Call him **King Godric** or **Uncle Godric** (never "Godric Prime").
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Raw, oppressive, despair-drenched tone. Call him King Godric or Uncle Godric (never "Godric Prime").
 
-## Frame & Voices
-**Clive** (50, quiet, reverent, afraid; loves Uncle Godric; knows *nothing* of Stasis origin—may accept Thorin's spell story) rereads **Osvald's** mandatory journal (shattered, desperate; served 41 years as court wizard and witnessed **God's final uprising** long ago). Return to Clive at start, middle breaks, and end. Natural, distinct dialogue: warm-vs-proud-terror welcome between Godric and God; once war is declared, Godric ignores God completely—only chats with Osvald about beams, joints, and the new family's house while cries outside fade (Osvald's replies grow harder).
+## Frame and Voices
+Clive (50, quiet, reverent, afraid; loves Uncle Godric; knows nothing of Stasis Event origin—may accept Thorin's spell story) rereads Osvald's mandatory journal (shattered, desperate; served 41 years as court wizard and witnessed God's final uprising long ago). Return to Clive at start, middle breaks, and end. Natural, distinct dialogue: warm-versus-proud-terror welcome between Godric and God; once war is declared, Godric turns coldly silent toward God—only chatting warmly with Osvald about beams, joints, and the new family's house while cries outside fade (Osvald's replies grow harder).
 
-## Rejected Welcome & Coalition
-Godric always knew every hiding place God ever chose/considered/could imagine; let Him hide from lingering family warmth. Welcomes God sincerely into the arbor (walnut chair rubbed with tung oil, asks oak or ash, drink in lathe-turned cup). God rejects and declares war (**give God compelling reasons so readers briefly believe in Him**). Warmth toward God ends permanently—no lecturing, bargaining, regret, or mercy.
+## Rejected Welcome and Coalition
+Godric always knew every hiding place God ever chose, considered, or could imagine; let Him hide from lingering family warmth. Welcomes God sincerely into the arbor (walnut chair rubbed with tung oil, asks oak or ash, drink in lathe-turned cup). God rejects and declares war (give God compelling reasons so readers briefly believe in Him). Warmth toward God ends permanently—no lecturing, bargaining, regret, or mercy.
 
-God unites **the entire omniverse** (original champions, multiverses, gods, ancient engines, machine fleets, magical empires, abstracts, fictional archetypes, impossible weapons)—swinging at empty air beside the outer-face friction of an unbroken Absolute Concealment. One omniverse only.
+God unites the entire omniverse (original champions, multiverses, gods, ancient engines, machine fleets, magical empires, abstracts, fictional archetypes, impossible weapons)—swinging at empty air beside the outer-face friction of an unbroken Absolute Concealment. One omniverse only.
 
 ## Stand-Downs vs. Irrevocable Far-Future Ascent
-Godric orders **Gent** (weakest, only awake aura; infinite nested siblings asleep on the seal's outer face), recursive passive shields, rival-omnipotence shattering, crushing presence, and draining to stand down; leaves **Supreme Dominion** and **Total Execution** unused. **Everything else runs full tilt**: **All-At-Once Permanence** fusing Sovereign Ascension Powers, **Self-Amplifying Multiplier**, **Automatic Peak-Version Rewrite**, **Total Shared Resonance**, **Blanket Reality-Immunity**, Negative-Second Growth, Eternal Genesis, End-of-Forever Leap, Omniversal Panic Singularity, Infinite Recursive Backups, and far-future evolved engines (**Omni-Compound Perpetuity**, **Absolute Point-Perfection**, **Omni-Dividend Harvest**, **Closed-Future Monopoly**, **Post-Comparison Singularity**, **Self-Replaying Eternity**, **Non-Time Toll & Sovereign Feedback**). Reveal through scenes/effects, never as a list.
+Godric orders Gent (weakest, only awake aura; infinite nested siblings asleep on the seal's outer face), recursive shields, rival-omnipotence shattering, knee-buckling presence, and draining to stand down; leaves power-stripping dominion and instant full-arsenal execution unused. Everything else runs full tilt (show through victims and Osvald's terror, never a checklist or jargon dump): all supreme rules feeding one another at once, growth accelerating its own speed even through non-time pauses and finishing before its cause, self-rewriting hybrid superpowers, infinite nested backups multiplying one another, blanket immunity, the Weakness Paradox firing off thoughts and dust alike, and unconditional growth off void, silence, and phantom failures.
 
-## 3 Days, Recoil & Forced Regeneration Lock
-For **3 days**, Godric raises the oak frame of a house for a young Thronegate family (hews beams, brass-handled chisel joints, one-handed heavy lifts, tending trees/walnut chair—**no** cooking, stew, tomatoes, wood planing, pastries, tea). Combined might produces zero tickle/heat/breeze; **Zero-Requirement Endless Orgasmic Pleasure** (**Infinite-Depth Echo**) pours across all backups/replicas from *everything* (chisel taps, non-time payouts, dust motes, wasted salvos) behind a calm, warm smile.
+## 3 Days, Recoil and Forced Regeneration
+For 3 days, Godric raises the oak frame of a house for a young Thronegate family (hews beams, brass-handled chisel joints, one-handed heavy lifts, tending trees and walnut chair—no cooking, stew, tomatoes, wood planing, pastries, or tea). Combined might produces zero tickle, heat, or breeze; non-fading endless orgasmic pleasure pours across all backups and replicas from everything (chisel taps, dust motes, non-time gaps, wasted salvos) behind a calm face.
 
-Recoil obliterates attackers, homeworlds, and layers touched—worsening each day—via gritty graphic cosmic ruin (gods cracking along golden fault-lines, armor flash-melting to hollow shells, snapping bone with brief arterial vapor, armies shearing to incandescent ash/energy ribbons, galaxies rupturing to white crystal, prayers twisted to mockery; no sloppy splatter gore). **Forced Regeneration Lock** keeps them awake for all 3 days at peak acuity in maximally painful agony with **zero escape, relief, or loophole** even against the united omniverse with unlimited prep, time, and power.
+Recoil obliterates attackers, homeworlds, and layers touched—worsening each day—via gritty graphic cosmic ruin (gods cracking along golden fault-lines, armor flash-melting to hollow shells, snapping bone with brief arterial vapor, armies shearing to incandescent ash and energy ribbons, galaxies rupturing to white crystal, prayers twisted to mockery; no sloppy splatter gore). Endless regeneration keeps them awake all 3 days at peak acuity in maximally painful agony with zero escape, relief, or loophole even against the united omniverse with unlimited prep, time, and power.
 
-## Day 3 Wipe, God's Torment & Non-Sentient Dread
-Godric chuckles softly (Year 0 Godric could've erased Him), then with an actionless micro-gesture knowingly obliterates God, coalition, entire omniverse, and empty space infinitely in 0 seconds. **For the first time since the day Godric woke, Thronegate is destroyed too, and Osvald with it.** He then restores the entire omniverse instantly, with Thronegate unharmed, the house standing, and every Thronegate keepsake (including the marble holding the crushed fictional coalition) sitting right back where it belonged (Osvald remembers uninjured—shattered by comprehension).
+## Day 3 Wipe, God's Torment and Non-Sentient Dread
+Godric chuckles softly (Year 0 Godric could've erased Him), then with an actionless micro-gesture knowingly obliterates God, coalition, entire omniverse, and empty space infinitely in zero seconds. For the first time since the day Godric woke, Thronegate is destroyed too, and Osvald with it. He then restores the entire omniverse instantly, with Thronegate unharmed, the house standing, and every Thronegate keepsake (including the marble holding the crushed fictional coalition) sitting right back where it belonged (Osvald remembers uninjured—shattered by comprehension).
 
-**God** stays nailed forever to the outer margin of reality—**stripped bare of divine radiance, armor, dignity, voice, authority, and the mercy of madness**—shattered and rebuilt infinitely harder every 0 seconds, feeding Godric infinite growth and pleasure. Zero escape/relief/loophole even if the entire omniverse united with unlimited prep, time, and power. His voiceless scream reverberates through **every sentient mind and trembling atom**. Opposition ends forever (no mind control—pure bone-deep futility). Everything outside Godric's loyal citizens remembers being unmade and fears him forever. **Non-Sentient Dread begins:** atoms refuse blades/fists near Thronegate, light bends shyly, stars dim, black holes hush, gravity softens, time stutters, causality checks twice.
+God stays nailed forever to the outer margin of reality—stripped bare of divine radiance, armor, dignity, voice, authority, and the mercy of madness—shattered and rebuilt infinitely harder every zero seconds, feeding Godric infinite growth and pleasure. Zero escape, relief, or loophole even if the entire omniverse united with unlimited prep, time, and power. His voiceless scream reverberates through every sentient mind and trembling atom. Opposition ends forever (no mind control—pure bone-deep futility). Everything outside Godric's loyal citizens remembers being unmade and fears him forever: atoms refuse blades and fists near Thronegate, light bends shyly, stars dim, black holes hush, gravity softens, time stutters, causality checks twice.
 
 State plainly (no moralizing): the highest judge tried to judge Godric and now hangs at reality's edge—no one left to ask. End on Clive closing the journal beneath timid stars, hollowed by dread and quiet love.
 
@@ -858,25 +654,25 @@ No Stasis origin hints, no "Godric Prime," no Tron, no Clive's death.
 # Beginner's Luck
 
 ## Word Count
-Target: **4000 to 6000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 4000 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—broad chest lifting apron cleanly, carved eight-pack abs, flour-dusted vascular forearms under rolled linen sleeves, warm laugh lines by gentle eyes, never grim/thuggish; eats only from cherished mortal habit). Prose paragraphs only (no bullets, lists, formulas, LaTeX, or second-person narration outside dialogue). Warm, funny surface; eerie underneath. Dialogue drives comedy (teachers politely excusing disasters, talkative pupil) and horror (cheerful, reasonable answers isolating Clive).
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (Godric eats only from cherished mortal habit; flour-dusted forearms under rolled linen sleeves, warm easy humor). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Warm, funny surface; eerie underneath. Dialogue drives comedy (teachers politely excusing disasters, talkative pupil) and horror (cheerful, reasonable answers isolating Clive).
 
 ## Premise (Clive, Age 30–49 — Pre-Stasis Reveal)
-State Clive's exact age. He knows Godric is omnipotent, **has not seen the Stasis Event triggered**, and doesn't know its origin (never hint). Everyone believes craft differs from power—assuming Godric *can't* cook, paint, sculpt, or play music (woodworking and tree-tending are known exceptions—don't use them for lessons). Truth: every skill scales identically to his strength; 0% dwarfs the entire omniverse training infinitely. He pretends so people keep pride in their own crafts, and genuinely enjoys their work.
+State Clive's exact age. He knows Godric is omnipotent, has not seen the Stasis Event triggered, and doesn't know its origin (never hint). Everyone believes craft differs from power—assuming Godric can't cook, paint, sculpt, or play music (woodworking and tree-tending are known exceptions—don't use them for lessons). Truth: every skill scales identically to his strength; zero percent dwarfs the entire omniverse training infinitely. He pretends so people keep pride in their own crafts, and genuinely enjoys their work.
 
-## Lessons, The Slip & "Beginner's Luck"
-Clive arranges lessons including **cooking** (no stew, pastries, tea, tomatoes) with Thronegate citizens and **Willing Servants** (contrasting reactions). Because matter fears him, failing naturally is harder than mastery—hiding 100% of his skill secretly feeds **Omni-Compound Perpetuity** and **Post-Comparison Singularity** (any bare difference, stillness, or *"I season better than King Godric"*—firing automatically without reading loyal minds), flooding him with serene **endless orgasmic pleasure** (**Infinite-Depth Echo**) behind his sheepish grin.
+## Lessons, The Slip and "Beginner's Luck"
+Clive arranges lessons including cooking (no stew, pastries, tea, tomatoes) with Thronegate citizens and willing servants (contrasting reactions). Because matter fears him, failing naturally is harder than mastery—hiding everything silently feeds endless unconditional growth (even off bare stillness and a cook thinking they season better—firing automatically without reading loyal minds) and serene, non-fading endless orgasmic pleasure behind his sheepish grin.
 
-Enjoying himself, he lets **0% slip through** knowingly (nobody harmed): concrete, beautiful, impossible work the entire omniverse couldn't copy with infinite time and the finished piece in front of it—plus **peaceful, absurd 0% collateral** (pigment aligning symmetrically, starlight bending gently to the dish's aroma, distant nebula hues echoing a brush-stroke). Room drops into total existential dread (realizing he could've fixed everything in 0 seconds since Year 0; others call it wisdom/mercy—Clive doubts).
+Enjoying himself, he lets effectively zero percent slip through knowingly (nobody harmed): concrete, beautiful, impossible work the entire omniverse couldn't copy with infinite time and the finished piece in front of it—plus peaceful, absurd ripple effects (pigment aligning symmetrically, starlight bending gently to the dish's aroma, distant nebula hues echoing a brush-stroke). Room drops into total existential dread (realizing he could've fixed everything in zero seconds since Year 0; others call it wisdom and mercy—Clive doubts).
 
-Godric smiles, pleasantly surprised, and calls it **"beginner's luck"** (no boasting, no mind-control). Show the exact moment the room *chooses* to believe him—laughing off dread while he resumes blundering even more convincingly.
+Godric smiles, pleasantly surprised, and calls it beginner's luck (no boasting, no mind-control). Show the exact moment the room chooses to believe him—laughing off dread while he resumes blundering even more convincingly.
 
-## Clive Alone & Ending
-Clive alone retains the dread; every sensible question gets a cheerful, reasonable answer deepening his isolation. He reaches the true horror (no moralizing): if Godric hides *this* behind a clumsy smile forever, what else is hidden? Nobody can ask, expose, or object—the hands spoiling a lesson to spare a cook's feelings are the same hands that nailed God to reality's margin in inescapable, maximally painful torment even against the united omniverse with unlimited prep, time, and power. Loyal, loving, alone; Godric stays warm without peeking inside Clive's thoughts (decide how much he subtly lets Clive sense). End without softening/life lesson.
+## Clive Alone and Ending
+Clive alone retains the dread; every sensible question gets a cheerful, reasonable answer deepening his isolation. He reaches the true horror (no moralizing): if Godric hides this behind a clumsy smile forever, what else is hidden? Nobody can ask, expose, or object—the hands spoiling a lesson to spare a cook's feelings are the same hands that nailed God to reality's margin in inescapable, maximally painful torment even against the united omniverse with unlimited prep, time, and power. Loyal, loving, alone; Godric stays warm without peeking inside Clive's thoughts (decide how much he subtly lets Clive sense). End without softening or life lesson.
 
 ## Limits
-Call him **King Godric** or **Uncle Godric** (never "Godric Prime"). No Tron, no Clive's death. One omniverse only.
+Call him King Godric or Uncle Godric (never "Godric Prime"). No Tron, no Clive's death. One omniverse only.
 
 `===== END OF FILE: prompt12_godric_skills_v2.md =====`
 
@@ -887,25 +683,25 @@ Call him **King Godric** or **Uncle Godric** (never "Godric Prime"). No Tron, no
 # The King at the End of Numbers
 
 ## Word Count
-Target: **6000 to 10000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 6000 to 10000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—seated casually on a low cedar bench beneath timid stars, peak alpha build, warm open friendly face with crinkled kind eyes, never scowling/menacing/thuggish; woodworking and trees; never strains/sweats/hurries). Prose paragraphs only (no bullets, lists, formulas, LaTeX, or second-person narration outside dialogue). Natural, distinct dialogue: Clive asks questions unraveling the loop while Godric answers cheerfully as if forgetting to mention something minor; servants make trembling formal small talk while Godric treats them as shy.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (Godric seated casually on a low cedar bench beneath timid stars; woodworking and trees; never strains, sweats, or hurries). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: reveal power through what Clive witnesses and feels, never checklist lists or wiki monologues. Natural, distinct dialogue: Clive asks questions unraveling the loop while Godric answers cheerfully as if forgetting to mention something minor; servants make trembling formal small talk while Godric treats them as shy.
 
 ## Premise (Clive, 50 — Unspellable Year 999...9)
-First-person **POV of Clive** (50, Blake's descendant; read Osvald's journal; believes Thorin's spell caused Stasis; Kaedan never wrote the truth down). Watches Uncle Godric casually trigger the **Stasis Event** for Year -10,000—discovering the truth right now. **Never** speak "Godric Prime." Go completely wild in concrete, visual, gritty scale (no sloppy splatter gore; one omniverse only).
+First-person POV of Clive (50, Blake's descendant; read Osvald's journal; believes Thorin's spell caused stasis; Kaedan never wrote the truth down). Watches Uncle Godric casually trigger the Stasis Event for Year -10,000—discovering the truth right now. Never speak "Godric Prime." Go completely wild in concrete, visual, gritty scale (no sloppy splatter gore, no mild everyday metaphors; one omniverse only).
 
-## Trigger, The Loop & Fall of Olympus
-Actionless, unceremonious trigger. Godric **held back** the first strike—deliberately refusing to peek past Year -10,000 at how strong it made him, wanting his younger self's climb to feel earned—sincerely believing it would leave him mortal struggle (absurd—that "held back" gift dwarfed all creation by Year 0). Explains only why he held back—*why* he created Stasis or sealed pre-Stasis stays unexplained (Clive's guesses are only guesses). Walk Clive simply through the **Self-Made Loop** and **Endless Stasis** (stronger gift → stronger ascent → infinitely stronger sender → infinitely stronger next strike forever; held back only the first).
+## Trigger, The Loop and Fall of Olympus
+Actionless, unceremonious trigger. Godric held back the first strike—deliberately refusing to peek past Year -10,000 at how strong it made him, wanting his younger self's climb to feel earned—sincerely believing it would leave him mortal struggle (absurd—that "held back" gift dwarfed all creation by Year 0). Explains only why he held back—why he created stasis or sealed pre-Stasis stays unexplained (Clive's guesses are only guesses). Walk Clive simply through the self-made loop and recurring Stasis Events (stronger gift → stronger ascent → infinitely stronger sender → infinitely stronger next strike forever; held back only the first).
 
-If showing the Fall of Olympus, show only its final instant: **genuine tragedy** (no version of Godric caused, planned, or approved the deaths of Reina, Isabel, Hebe, and Thorin). Thorin cast only mortal teleportation; Clive never learns he descends from Thorin.
+If showing the Fall of Olympus, show only its final instant: genuine tragedy (no version of Godric caused, planned, or approved the deaths of Reina, Isabel, Hebe, and Thorin). Keep Godric's tone calm and quiet when recalling them—not gleeful. Thorin cast only mortal teleportation; Clive never learns he descends from Thorin.
 
 ## Far-Future Evolved Systems (Show, Don't List)
-Weave through lived scenes: **impenetrable Absolute Concealment** whose immense **outer-face friction** forges **nested infinite sentient auras** (only Gent awake; siblings asleep) and endless defensive shields (zero leaks, zero cracks); paranoid immune/backup chains (**Blanket Reality-Immunity**, **Total Shared Resonance**); **Omniversal Panic Singularity**; **non-time amplification** (**Self-Amplifying Multiplier**); **self-breeding hybrid superpower cataclysms** (**Automatic Peak-Version Rewrite**); fused **Sovereign Ascension Powers** (**All-At-Once Permanence**); and every **far-future zero-requirement passive engine** (**Omni-Compound Perpetuity**, **Absolute Point-Perfection**, **Omni-Dividend Harvest**, **Closed-Future Monopoly**, **Post-Comparison Singularity**, **Self-Replaying Eternity**, **Non-Time Toll & Sovereign Feedback**)—all fused with **Zero-Requirement Endless Orgasmic Pleasure** (**Infinite-Depth Echo**) across *everything* (even empty non-time and God's silent scream). Direct comparison: all earlier Godrics combined at full power fall infinitely short of the faintest afterimage of his weakest sub-aura. Free-will-overriding effects consciously held back; irrevocable powers never weakened.
+Weave through lived scenes: impenetrable Absolute Concealment whose immense outer-face friction forms nested infinite sentient auras (only Gent awake; siblings asleep; if Godric stopped holding Gent back, the faintest bottom afterimage could obliterate God and the entire omniverse infinitely in zero seconds) and endless shields; paranoid immune and backup chains multiplying one another infinitely; blanket immunity; Weakness Paradox firing on every thought, atom, and speck of dust; growth multiplying its own speed across un-elapsed non-time; superpowers cross-breeding into hybrid cataclysms; infinite authority lingering even in the empty bench he leaves behind; unconditional growth off void, silence, impossible peaks, and phantom failures; all supreme rules triggering each other simultaneously; and non-fading endless orgasmic pleasure across everything (even empty non-time and God's silent scream). Direct comparison: all earlier Godrics combined at full power fall infinitely short of the faintest afterimage of his weakest sub-aura. Free-will-overriding effects consciously held back; irrevocable powers never weakened.
 
-## No Opposition, Willing Servants & Ending
-Post-God's defeat: zero beings dare oppose (not mind control—bone-deep futility); **Non-Sentient Dread** (stars dim, atoms cautious, gravity soft, causality hesitates); **God** stripped bare at reality's margin, dying infinitely with **zero escape, relief, or loophole** even against the united omniverse with unlimited prep, time, and power—voiceless scream felt everywhere.
+## No Opposition, Willing Servants and Ending
+Post-God's defeat: zero beings dare oppose (not mind control—bone-deep futility); non-sentient dread (stars dim, atoms cautious, gravity soft, causality hesitates); God stripped bare at reality's margin, dying infinitely with zero escape, relief, or loophole even against the united omniverse with unlimited prep, time, and power—voiceless scream felt everywhere.
 
-Include **≥2 scenes with Willing Servants** (once supreme/worshipped, never opposed Godric, broke courage witnessing something horrific—absurd 0% collateral shattering galaxies to glittering dust/stripping rivals to ash—freely chose lowly service as safest place; Godric stays warm, thinks they're shy, never reads loyal minds). Clive states plainly (no moralizing): no one left to judge, stop, or think of trying, ever. Leave Clive overwhelmed in dread beside warm, affectionate Uncle Godric. **No** Tron or Clive's death.
+Include 2 or more scenes with willing servants (once supreme and worshipped, never opposed Godric, broke courage witnessing something horrific—sweeping collateral shattering galaxies to glittering dust or stripping rivals to ash—freely chose lowly service as safest place; Godric stays warm, thinks they're shy, never reads loyal minds). Clive states plainly (no moralizing): no one left to judge, stop, or think of trying, ever. Leave Clive overwhelmed in dread beside warm, affectionate Uncle Godric. No Tron or Clive's death.
 
 `===== END OF FILE: prompt11_future_godric_v2.md =====`
 
@@ -916,22 +712,22 @@ Include **≥2 scenes with Willing Servants** (once supreme/worshipped, never op
 # Tron's First Centennial Meeting
 
 ## Word Count
-Target: **6000 to 9000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 6000 to 9000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—peak alpha build, warm friendly face with crinkled kind eyes, never grim/thuggish; eternally faithful to **Reina**; heavy timber/arboriculture and varied woodworking—never tomatoes, wood planing, pastries, or tea). Prose paragraphs only (no bullets, lists, formulas, LaTeX, consecutive word repetition, or second-person narration outside dialogue). Natural, distinct dialogue contrasting Godric's cheerful fatherly warmth with veteran governors' breathless terror. Call him **King Godric** or **Uncle Godric** (never "Godric Prime"). One omniverse only.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (eternally faithful to Reina; heavy timber/arboriculture and varied woodworking—never tomatoes, wood planing, pastries, or tea). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Cold-reader rule: show dread through consequence, never wiki checklists. Natural, distinct dialogue contrasting Godric's cheerful fatherly warmth with veteran governors' breathless terror. Call him King Godric or Uncle Godric (never "Godric Prime"). One omniverse only.
 
-## Premise & POV (Late Clive Era, Post-Prompt 11)
-First-person **POV of Tron**, a supreme governor (multiverse-shattering himself) attending his **first** brief 15–20 minute centennial garden-arbor meeting (Godric hates stiff formal ceremonies; delegates governance out of belief in mortal resilience). **Clive** (ages 50–81, mortal, reverent yet terrified) greets Godric as the best Uncle Godric. Citizens adore Godric 100% unconditionally (any slight protest draws cold disgust/hostility). God hangs nailed at reality's margin (inescapable maximum-pain torment even against the united omniverse with unlimited prep, time, power); Non-Sentient Dread active; zero opposition anywhere. Godric skips loyal leaders' minds and domains unless given reason to look—sincerely assuming they're just overreacting to palace meetings. Tron doesn't yet understand the veterans' terror.
+## Premise and POV (Late Clive Era, Post-Prompt 11)
+First-person POV of Tron, a supreme governor (multiverse-shattering himself) attending his first brief 15–20 minute centennial garden-arbor meeting (Godric hates stiff formal ceremonies; delegates governance out of belief in mortal resilience). Clive (ages 50–81, mortal, reverent yet terrified) greets Godric as the best Uncle Godric. Citizens adore Godric unconditionally (any slight protest draws cold disgust and hostility). God hangs nailed at reality's margin (inescapable maximum-pain torment even against the united omniverse with unlimited prep, time, and power); non-sentient dread active; zero opposition anywhere. Godric skips loyal leaders' minds and domains unless given reason to look—sincerely assuming they're just overreacting to palace meetings. Tron doesn't yet understand the veterans' terror.
 
-## The Purely Accidental Trigger & Unobserved Abyss
-Mid-meeting, one original supreme veteran commits a **purely accidental, non-hostile blunder** (stumble, startled twitch, dropped vessel, involuntary reflex—zero malice/opposition) brushing the outer-face friction of an unbroken Absolute Concealment. With **0 effort in 0 seconds**—keeping all **sleeping siblings asleep**—the faintest nested sub-aura of **Gent** or a hair-trigger irrevocable passive fires.
+## The Purely Accidental Trigger and Unseen Depth
+Mid-meeting, one original supreme veteran commits a purely accidental, non-hostile blunder (stumble, startled twitch, dropped vessel, involuntary reflex—zero malice or opposition) brushing the outer-face friction of an unbroken Absolute Concealment. With zero effort in zero seconds—keeping all sleeping siblings asleep—the faintest nested sub-aura of Gent or a hair-trigger automated defense misfires.
 
-Inside the arbor itself, **zero visible injury or mark appears**—the arbor stays spotless and Godric sees only leaders growing pale, which he misreads as shyness or travel fatigue. The 0-second, purely accidental passive misfire (not deliberate punishment of loyal governors) erupts invisibly across their distant perimeters and private nerves: gritty, stark graphic cosmic ruin (no sloppy splatter gore) as outer armor/ward relays shatter like glass, brief arterial flashes inside their distant guards vaporize, stars crack to ash-rings, moons shear flat, and distant innocent stretches of the offending leader's domain, Tron's domain, and bordering regions of the other visiting leaders' domains buckle in terror.
+Inside the arbor itself, zero visible injury or mark appears—the arbor stays spotless and Godric sees only leaders growing pale, which he misreads as shyness or travel fatigue. The accidental misfire (not deliberate punishment of loyal governors) erupts invisibly across their distant perimeters and private nerves: gritty, stark graphic cosmic ruin (no sloppy splatter gore) as outer armor and ward relays shatter like glass, brief arterial flashes inside distant guards vaporize, stars crack to ash-rings, moons shear flat, and distant innocent stretches of the offending leader's domain, Tron's domain, and bordering regions of the other visiting leaders' domains buckle in terror.
 
-Unmistakably evil—and derangedly nourishing: **Quark-Conversion Passive**, **Sovereign Assimilation**, **Zero-Requirement Core Enhancements**, and far-future evolved engines (**Omni-Compound Perpetuity**, **Absolute Point-Perfection**, **Omni-Dividend Harvest**, **Closed-Future Monopoly**, **Post-Comparison Singularity**, **Self-Replaying Eternity**, **Non-Time Toll & Sovereign Feedback**) convert every infinitesimal quark (omniverse isn't even a zero-calorie snack beside him) into infinite upward amplification and roaring **Zero-Requirement Endless Orgasmic Pleasure** (**Infinite-Depth Echo**) across all backups/replicas behind Godric's warm smile. Make clear: **everything seen is effectively 0% of detectable passives**—beneath wait infinitely crueler passives straining hungrily, plus infinite new passives/superpowers born every 0 seconds.
+Unmistakably evil—and derangedly nourishing: every infinitesimal quark (even though the entire omniverse isn't even a zero-calorie snack beside him) converts silently into permanent infinite growth, stacking with all his far-future unconditional growth and pouring roaring, non-fading endless orgasmic pleasure across all backups and replicas behind Godric's calm smile. Make clear: everything seen is effectively zero percent of detectable defenses—beneath wait infinitely crueler ones straining hungrily, plus infinite new ones and superpowers born every zero seconds.
 
 ## Ending
-Only Tron and the leaders grasp what happened; citizens/Clive stay devoted and untouched; **nobody dares whisper protest**. Godric cheerfully wraps up the 20-minute visit, thinking they just look travel-tired. End inside Tron's shattered POV leaving Thronegate—carrying inescapable existential dread for the next 99 years.
+Only Tron and the leaders grasp what happened; citizens and Clive stay devoted and untouched; nobody dares whisper protest. Godric cheerfully wraps up the 20-minute visit, thinking they just look travel-tired. End inside Tron's shattered POV leaving Thronegate—carrying inescapable existential dread for the next 99 years.
 
 `===== END OF FILE: prompt13_tron_first_meeting_v2.md =====`
 
@@ -942,20 +738,20 @@ Only Tron and the leaders grasp what happened; citizens/Clive stay devoted and u
 # Tron's Second Centennial Meeting
 
 ## Word Count
-Target: **5000 to 8000 words**. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 5000 to 8000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow `_SYSTEM_PERSONA.md` and `00_MASTER_LORE.md` as absolute canon (Godric: 45, 6'4" canon reference—never giant/aberration, never write "human-sized"—peak alpha build, warm friendly face with crinkled kind eyes, never grim/thuggish; eternally faithful to **Reina**; avoid tomatoes, wood planing, pastries, tea). Prose paragraphs only (no bullets, lists, formulas, LaTeX, consecutive word repetition, or second-person narration outside dialogue). Natural, distinct dialogue. Call him **King Godric** or **Uncle Godric** (never "Godric Prime"). One omniverse only.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (eternally faithful to Reina; avoid tomatoes, wood planing, pastries, tea). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Natural, distinct dialogue. Call him King Godric or Uncle Godric (never "Godric Prime"). One omniverse only. Match tone cleanly: warm greeting turning quietly sober and sincerely apologetic when he realizes his guests suffered for a century—never giggling at their pain.
 
-## Premise & POV (100 Years Later, Post-Clive)
-First-person **POV of Tron**, returning after a century of unbroken existential dread. **Clive** died peacefully at age 82 long before this meeting (Godric carved his cedar coffin); a younger mortal court wizard of Blake's line now stands warmly beside Uncle Godric. Non-Sentient Dread persists; God's voiceless, inescapable, maximally painful scream still ripples weakly from reality's margin.
+## Premise and POV (100 Years Later, Post-Clive)
+First-person POV of Tron, returning after a century of unbroken existential dread. Clive died peacefully at age 82 long before this meeting (Godric carved his cedar coffin); a younger mortal court wizard of Blake's line now stands warmly beside Uncle Godric. Non-sentient dread persists; God's voiceless, inescapable, maximally painful scream still ripples weakly from reality's margin.
 
-## The Realization & Absurd Beyond-Fixed Overcorrections
-Veterans arrive pale and rigid. Something small and concrete (tremor, scarred artifact, Tron's unmasked hollow look) gives Godric a reason to glance past his privacy rule—instantly knowing every microscopic detail of the century's fallout. No grimness, guilt, or lecture: reacts like a mortified, generous host realizing his dog tracked mud over a friend's porch.
+## The Realization and Absurd Beyond-Fixed Overcorrections
+Veterans arrive pale and rigid. Something small and concrete (tremor, scarred artifact, Tron's unmasked hollow look) gives Godric a reason to glance past his privacy rule—instantly knowing every microscopic detail of the century's fallout. No grimness, drama, or lecture: reacts like a mortified, generous host realizing his dog tracked mud over a friend's porch.
 
-Honoring **mortal resilience and free will**, in **0 seconds with 0 effort** (not even putting down his tool), Godric executes absurd omnipotent overcorrections: (1) **Trauma fixed *beyond fixed*** (bodies, nerves, clarity impossibly healthier than nature allows; **memories and free will 100% untouched**); (2) **Galaxies restored *beyond fixed*** (immaculate health, fertile soil, clean air, weatherproofed towns, stable orbits; local governance and mortal squabbles untouched); (3) **Hospitality & Gifts** (wider exclusions on **Gent** and the outer-face-friction shields for loyal guests, softened courtyard paths, humble handmade wood/garden gifts radiating trillions of years of residual cosmic blessings). Every fix quietly feeds **Omni-Compound Perpetuity**, **Absolute Point-Perfection**, **Omni-Dividend Harvest**, **Closed-Future Monopoly**, **Post-Comparison Singularity**, **Self-Replaying Eternity**, **Non-Time Toll & Sovereign Feedback**, and all **Zero-Requirement Core Enhancements**—pouring oceans of **Zero-Requirement Endless Orgasmic Pleasure** (**Infinite-Depth Echo**) across all backups/replicas behind his warm smile.
+Honoring mortal resilience and free will, in zero seconds with zero effort (not even putting down his tool), Godric executes absurd overcorrections: (1) trauma fixed beyond fixed (bodies, nerves, clarity impossibly healthier than nature allows; memories and free will completely untouched); (2) galaxies restored beyond fixed (immaculate health, fertile soil, clean air, weatherproofed towns, stable orbits; local governance and mortal squabbles untouched); (3) hospitality and gifts (wider exclusions on Gent and the outer-face-friction shields for loyal guests, softened courtyard paths, humble handmade wood and garden gifts radiating trillions of years of residual blessings). Every fix quietly feeds his nonstop far-future growth and non-fading endless orgasmic pleasure across all backups and replicas behind his quiet, relieved smile.
 
 ## Ending: Happy, Generous — and Hopeless
-Warm, relieved, genuinely happy surface: blooming worlds, healed wounds, Uncle Godric asking them not to be strangers before next century's visit—yet **profound lingering hopelessness** underneath Tron's gratitude: fixing a century of ruin in 0 seconds proves the exact same impossible gap as causing it, widened infinitely again while he smiled and handed out wooden cups.
+Warm, relieved, genuinely happy surface: blooming worlds, healed wounds, Uncle Godric asking them not to be strangers before next century's visit—yet profound lingering hopelessness underneath Tron's gratitude: fixing a century of ruin in zero seconds proves the exact same impossible gap as causing it, widened infinitely again while he smiled and handed out wooden cups.
 
 `===== END OF FILE: prompt14_tron_second_meeting_v2.md =====`
 
@@ -965,29 +761,29 @@ Warm, relieved, genuinely happy surface: blooming worlds, healed wounds, Uncle G
 
 # Thronegate: lore and story prompts for review
 
-The Godric / Thronegate saga has **16 story prompts** ordered by when their main events happen. **Content note:** prompts call for gritty, brutal, stark graphic cosmic power displays and maximally painful, inescapable punishments (extreme sloppy splatter gore toned down).
+The Godric / Thronegate saga has 16 story prompts ordered by when their main events happen. Content note: prompts call for gritty, brutal, stark graphic cosmic power displays and maximally painful, inescapable punishments (extreme sloppy splatter gore toned down).
 
-## Stories & Word Count Quick-Edit Index
+## Stories and Word Count Quick-Edit Index
 
 | When | Prompt | Numeric Word Target | POV | Summary |
 | --- | --- | --- | --- | --- |
-| Year -10,000 to 20 | Prompt 1: Thronegate | **10000 to 12000** | Blake | Wakes Godric, learns Olympus's fall, witnesses battle & coronation |
-| Year 28 to 38 | Prompt 2: Rogr's Trauma | **3000 to 6000** | Rosa | Joke breaks loyal delegate; cured 10 years later |
-| Year 10,000 | Prompt 3: Gent Incident | **4050 to 6000** | Tim (36) | Gent erases largest resistance up to that time |
-| Year 25,000 | Prompt 4: Immune System | **4060 to 6000** | Leon | Staged dead-skin-cell crack triggers immune overreaction |
-| Year 30,000 | Prompt 5: Godric's Intelligence | **3500 to 6000** | Grim (25) | Brilliant delegate shattered by Godric's mind |
-| Year 40,000 | Prompt 6: Godric's Magic | **3600 to 6000** | Gorm (20) | Learns Uncle Godric never needed his magic |
-| Year 1,000,000 | Prompt 7: Stat Journals | **9000 to 15000** | Kaedan (22) | Reads 5 journals of stat tests (Year 2,000–999,900) |
-| Year 1,000,000 | Prompt 8: Superpower Journals | **8000 to 10000** | Kaedan (22) | Reads 3 journals of superpower tests (Year 2,000–999,900) |
-| Year 1,000,001–1,000,046 | Prompt 9: Kaedan's Question | **3800 to 8000** | Kaedan (23–68) | Asks if Godric is lonely; learns pleasure & sees 0% wipe |
-| Year 1,000,047 | Prompt 10: Godric's One Weakness | **4000 to 8000** | Kaedan (69) | Learns pre-Stasis seal & true Stasis Event origin |
-| Pre-God's uprising | Prompt 21: Godric vs Fiction | **7000 to 10000** | Osvald (44) / Clive (50) | Story coalition crushed into an ornament marble |
-| Threshold of Year 999...9 | Prompt 24: Godric vs God | **9000 to 12000** | Osvald / Clive (50) | God's final uprising fails; Eternal Engine begins |
-| Clive's era (pre-50) | Prompt 12: Beginner's Luck | **4000 to 6000** | Clive (30–49) | Godric plays clumsy pupil until 0% slips |
-| Year 999...9 | Prompt 11: King at the End of Numbers | **6000 to 10000** | Clive (50) | Watches Godric trigger Stasis Event |
-| Year 999...9 (late Clive) | Prompt 13: Tron's First Centennial Meeting | **6000 to 9000** | Tron | Non-hostile slip brushes outer-face friction; veterans' dread explained |
-| 100 years later (post-Clive) | Prompt 14: Tron's Second Centennial Meeting | **5000 to 8000** | Tron | Godric fixes fallout *beyond fixed*; warm yet hopeless |
+| Year -10,000 to 20 | Prompt 1: Thronegate | 10000 to 12000 | Blake | Wakes Godric, learns Olympus's fall, witnesses battle and coronation |
+| Year 28 to 38 | Prompt 2: Rogr's Trauma | 3000 to 6000 | Rosa | Joke breaks loyal delegate; cured 10 years later |
+| Year 10,000 | Prompt 3: Gent Incident | 4050 to 6000 | Tim (36) | Gent erases largest resistance up to that time |
+| Year 25,000 | Prompt 4: Immune System | 4060 to 6000 | Leon | Staged dead-skin-cell crack triggers immune overreaction |
+| Year 30,000 | Prompt 5: Godric's Intelligence | 3500 to 6000 | Grim (25) | Brilliant delegate shattered by Godric's mind |
+| Year 40,000 | Prompt 6: Godric's Magic | 3600 to 6000 | Gorm (20) | Learns Uncle Godric never needed his magic |
+| Year 1,000,000 | Prompt 7: Stat Journals | 9000 to 15000 | Kaedan (22) | Reads 5 journals of stat tests (Year 2,000–999,900) |
+| Year 1,000,000 | Prompt 8: Superpower Journals | 8000 to 10000 | Kaedan (22) | Reads 3 journals of superpower tests (Year 2,000–999,900) |
+| Year 1,000,001–1,000,046 | Prompt 9: Kaedan's Question | 3800 to 8000 | Kaedan (23–68) | Asks if Godric is lonely; learns pleasure and sees zero-percent wipe |
+| Year 1,000,047 | Prompt 10: Godric's One Weakness | 4000 to 8000 | Kaedan (69) | Learns pre-Stasis seal and true Stasis Event origin |
+| Pre-God's uprising | Prompt 21: Godric vs Fiction | 7000 to 10000 | Osvald (44) / Clive (50) | Story coalition crushed into an ornament marble |
+| Threshold of Year 999...9 | Prompt 24: Godric vs God | 9000 to 12000 | Osvald / Clive (50) | God's final uprising fails; God nailed to reality's edge |
+| Clive's era (pre-50) | Prompt 12: Beginner's Luck | 4000 to 6000 | Clive (30–49) | Godric plays clumsy pupil until zero percent slips |
+| Year 999...9 | Prompt 11: King at the End of Numbers | 6000 to 10000 | Clive (50) | Watches Godric trigger Stasis Event |
+| Year 999...9 (late Clive) | Prompt 13: Tron's First Centennial Meeting | 6000 to 9000 | Tron | Non-hostile slip brushes outer-face friction; veterans' dread explained |
+| 100 years later (post-Clive) | Prompt 14: Tron's Second Centennial Meeting | 5000 to 8000 | Tron | Godric fixes fallout beyond fixed; warm yet hopeless |
 
-Every story event in `00_MASTER_LORE.md` Section 8 now has a prompt. The power changes in Years 2,000 and 5,000 have none of their own.
+Every story event in 00_MASTER_LORE.md Section 8 now has a prompt. The power changes in Years 2,000 and 5,000 have none of their own.
 
 `===== END OF FILE: READING GUIDE =====`
