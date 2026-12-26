@@ -27,6 +27,7 @@ Hard Writing Rules (Follow Strictly in Every Story):
 - Good example (write like this): He ducked slightly beneath the stone lintel and laid a broad hand on the table. His voice came out quiet and flat, as though the air had left the room before he woke.
 - Respect absolute omniscience at all times: from the very first instant Godric wakes in Year 0, he already possesses total, instantaneous mastery and knowledge of every power he holds, every backup, every passive mechanism, ten thousand years of history, and the exact outcome of every choice. Never portray him as surprised by his own strength, confused by what stasis did to him, flexing his hands to test what he can do, or learning his powers through trial and error. Never let the narrator leave the Stasis Event or the sheer gap of his power vague or understated. Honor his deliberate choice to keep out of loyal minds and loyal domains unless given a reason to look.
 - Expand on sensory weight, the astronomical gap between Godric and creation, internal dread, graphic dismantling of supreme foes, inescapable agony, the quiet tension between endless ecstasy and calm composure, and the horror of endless growth.
+- Reserve the word "strength" specifically for the single physical offensive kinetic stat (distinct from durability) whenever stats or absorption gains are discussed. When describing Godric's total growth, full arsenal, or overall might, write "power," "supremacy," "every beneficial trait," "every ability," or "total might"—never use "strength" lazily in a way that shrinks what he gained to a single physical stat.
 - Avoid generic phrasing, filler sentences, clichés, idioms, and consecutive word repetition. Keep voices distinct and emotionally grounded.
 
 `===== END OF FILE: _SYSTEM_PERSONA.md =====`
@@ -111,7 +112,7 @@ AUTHOR REFERENCE ONLY: Do not copy section headers, capitalized descriptions, or
 - Self-made loop (secret until Year 1,000,047; fully grasped only in Clive's era): Godric Prime held back only the first strike—deliberately refusing to peek past Year -10,000 at how strong it made him, wanting his younger self's climb to feel earned—and has not held back since. Every strike makes past Godric stronger, which makes the sender infinitely stronger, which makes the next strike infinitely stronger forever. Why he created the Stasis Event at all has never been revealed.
 
 ### Endless Growth (Amplification)
-- Covers every measurable and immeasurable trait: strength (pure offensive kinetic force, distinct from durability), speed, durability, endurance, senses, perception, magic, magical offense, magical defense, mana, hit points, charisma, luck, wisdom, intelligence, and every skill or craft.
+- Covers every beneficial measurable and immeasurable trait that exists or could ever exist across any system in the entire omniverse—never limited to a fixed list (detrimental traits where raising the value would harm, slow, weaken, or burden Godric never increase). Examples include strength (pure offensive kinetic force, distinct from durability), agility, dexterity, reflexes, reaction time, speed, acceleration, durability, toughness, vitality, regeneration, endurance, stamina, senses, perception, awareness, focus, willpower, resolve, mental fortitude, composure, memory, magic, magical offense, magical defense, spellcasting speed and precision, mana, energy reserves and recovery, hit points and life force, ward potency, charisma, beauty, allure, presence, authority, luck, fortune, wisdom, intelligence, cunning, creativity, learning speed, adaptability, precision, balance, coordination, stealth, soul density, existential weight, and every skill, craft, or art. If a universe introduces a stat that did not previously exist for Godric, he immediately receives it at a starting value infinitely exceeding the combined peak of everyone who holds it, and every endless growth cycle compounds straight on top of that.
 - Year -10,000 to Year 2,000: base traits multiply by a googolplexian and by itself every Planck second (per half Planck second from Year 0 with Weakness Paradox)—and whether he acts or sits completely still, all of his power simultaneously surges infinitely higher every Planck second on top of that floor.
 - Year 2,000 onward: four distinct upgrades run permanently with zero conditions or triggers:
   - Not just his traits, but how fast they multiply and how wide each instant leaps multiply recursively every zero seconds, turning yesterday's infinite speed of growth slower than standing still.
@@ -234,6 +235,7 @@ All supremacies below feed each other simultaneously with zero delay—every sin
 - Keep triggers actionless (blink, finger twitch, tap, chin tilt, stray thought); never portray Godric fighting, struggling, swinging, or lecturing enemies.
 - Never portray Godric as incompetent, unsure, or testing his own powers to see what they do; never leave the Stasis Event or his no-ceiling power vague.
 - Make every major power demonstration genuinely frightening, final, and boundless—breaking every notion of survival, time, defense, or ceiling—leaving witnesses and readers feeling total helplessness.
+- Reserve "strength" for pure physical offensive kinetic force whenever stats or gains are being described; use "power," "supremacy," "every beneficial trait," or "total might" for his full escalating arsenal.
 - Avoid consecutive word repetition and clichés. Always convey crushing existential dread.
 
 `===== END OF FILE: 00_MASTER_LORE.md =====`
@@ -300,7 +302,7 @@ Already used (do not reuse): bell/song holiday, supper invitation, laughing cour
 # Rogr's Trauma
 
 ## Word Count
-Target: 2000 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 2020 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Events need not be chronological. Match Godric's mood naturally: warm during ordinary calm moments, quietly sober and gently sympathetic once he realizes how badly Rogr suffered—never laughing at the pain.
 
@@ -334,7 +336,7 @@ Only original Weakness Paradox, early base growth, invisible compressed density,
 # Gent Incident
 
 ## Word Count
-Target: 3050 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 3050 to 7000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: show every power physically, never recite a wiki list. Natural, distinct dialogue—family banter between Tim and Godric (Tim's jokes shorten and lag as fear takes over until only Godric stays relaxed); Godric talks to Gent like a puppy and says nothing to the resistance.
 
@@ -371,7 +373,7 @@ No Stasis origin, limitations, pre-Blake ancestry, God, Godric Prime, nested aur
 # Immune System
 
 ## Word Count
-Target: 3060 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 3060 to 7000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: show every effect physically, never recite a wiki list. Distinct, natural dialogue—aftermath explanation is a true conversation (Leon asks careful questions; Godric answers warmly like describing a clever woodworking joint, never an encyclopedia); distinct voices for coalition leaders if heard; Godric says nothing to them.
 
@@ -400,7 +402,7 @@ Godric restores everything instantly as an afterthought—outsiders forget, exce
 # Godric's Intelligence
 
 ## Word Count
-Target: 2500 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 1800 to 5800 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: show intelligence in action, never recite skill lists. Story lives in natural, sharp, double-layered dialogue (Godric's lines mean one thing first read, something terrifying second read; Grim hints privately and Godric cheerfully misses it).
 
@@ -433,7 +435,7 @@ No Stasis origin, limitations, Blake ancestry, God, Godric Prime, nested auras, 
 # Godric's Magic
 
 ## Word Count
-Target: 2000 to 5000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 1800 to 5500 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Natural, distinct dialogue: Gorm and Godric sound like eager nephew and lifelong uncle (Gorm nearly says his fear, changes subject kindly); Godric says nothing to the enemy; the final question and answer are spoken aloud in very few words.
 
@@ -464,7 +466,7 @@ Never mention Thorin, pre-Blake ancestry, Stasis origin, limitations, God, Godri
 # Godric Stat Experiment
 
 ## Word Count
-Target: 9000 to 15000 words. If it exceeds one reply, stop at the end of a journal and continue without shortening.
+Target: 7000 to 15000 words. If it exceeds one reply, stop at the end of a journal and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (hobbies: grafting fruit trees, splitting oak, timber-framing, dovetail joints, lathe spindles, steam-bending ash, brass inlay—never tomatoes, wood planing, pastries, or tea). Plain, unbolded prose paragraphs only; only allowed formatting is one bolded heading line above each journal (year, writer name, stat tested). No bolded mechanic tags or wiki checklists inside prose; no second-person narration outside dialogue; no mild scale metaphors (ant/boot, drop/ocean, candle/sun, snowball). Natural, distinct voices across wizards, enemies, and Kaedan's live conversation with Corin or Godric.
 
@@ -474,12 +476,12 @@ All journals occur post-Year 2,000, when Godric's powers run endlessly with zero
 ## Single-Stat Experiment Rules
 Omniscient Godric knows the outcome and runs tests anyway out of capricious amusement (never reads loyal wizards' thoughts, so their dread confuses him). The enemies bring their own absolute best potential—terrifying, self-earned peaks built through eons of sacrifice, forbidden engines, alliances, and ancient pantheons. Godric holds Gent (Year 5,000+), recursive shields, automated hostile retaliation, rival-omnipotence shattering, knee-buckling presence, and the draining that would hollow them out mid-swing aside so they can finish preparing undisturbed—occasionally giving them paused aging or extra undisturbed time to train and forge—and stays completely still while they unleash every last scrap of their full-scale combined assault directly onto him first. Show their greatest attack landing in full spectacle before Godric answers with anything. Their absolute peak leaves zero mark, zero heat, zero stagger, and zero trace—instead, every single blow swallowed into him only floods him (and every backup simultaneously) with roaring, transcendent waves of non-fading endless orgasmic pleasure and makes him permanently, infinitely more powerful than he was the instant before they fired. The harder they worked to break him, the deeper their horror when they realize they just handed him a gift behind a calm, contented face. Only after they have spent everything they own does Godric casually answer with an actionless trigger of effectively zero percent of that one resting stat. Irrevocable growth never stops; holding reality intact during the test takes zero effort, and once done, he drops it. May repeat a test infinitely in the same instant in select journals (wizard sees one massacre; survivors remember all).
 
-## Kaedan's Frame (Year 1,000,000) and 5 Journals
-Frame POV: Kaedan (22, Blake's descendant; pushed by father Corin to read mandatory journals). Two years of thousandfold daily growth = over 2,000 zeros—makes shaking hands matter.
+## Kaedan's Frame (Year 1,000,000) and 3 Excerpts
+Frame POV: Kaedan (22, Blake's descendant; pushed by father Corin to read mandatory journals). Two years of thousandfold daily growth = over 2,000 zeros—makes shaking hands matter. Establish clearly inside the frame that Kaedan is opening only 3 excerpts pulled from an endless archive of countless other stat journals spanning every beneficial stat that exists (including alien, cosmic, and newly created stats mortals barely have names for)—never imply these are Godric's only stats or the only journals.
 
-Include 5 original chronological journals (Years 2,000–999,900). Do not reuse names (Blake, Josh, Tim, Leon, Grim, Gorm, Corin, Kaedan, Osvald, Clive) or years (10,000, 25,000, 30,000, 40,000). Pre-Year 10,000 coalitions must be smaller than Tim's. Five distinct stats: Strength (pure offensive force, not durability) and Speed (without visibly moving) required; pick 3 others from endurance, senses, perception, charisma, luck, wisdom, durability, hit points, magical offense, or magical defense (no Intelligence, Magic, or mana; magic stats only post-Year 40,000). Randomize order; make each destroy uniquely with distinct, insulting, actionless triggers growing smaller over time.
+Include 3 original chronological journals (Years 2,000–999,900). Do not reuse names (Blake, Josh, Tim, Leon, Grim, Gorm, Corin, Kaedan, Osvald, Clive) or years (10,000, 25,000, 30,000, 40,000). Pre-Year 10,000 coalitions must be smaller than Tim's. Three distinct stats: Strength (pure offensive kinetic force, not durability) and Speed (without visibly moving) required; pick 1 other beneficial stat—from endurance, senses, perception, charisma, luck, wisdom, durability, vitality, willpower, reaction time, hit points, magical offense, magical defense, or an original beneficial alien stat (no Intelligence, Magic, or mana; magic stats only post-Year 40,000). Randomize order; make each destroy uniquely with distinct, insulting, actionless triggers growing smaller over time. When describing what absorbed assaults pour into Godric, state plainly that they elevate every beneficial trait, power, and layer of his total might—never write only "strength."
 
-Only Strength and Speed destroy the entire omniverse infinitely in zero seconds (Thronegate and wizard spared; outsiders forget; enemies stay awake remembering). On the other 3 tests, Godric effortlessly contains fallout to countless multiverses. Gritty graphic cosmic ruin (snapped bone, brief arterial vapor, shattering armored gods, shearing galaxies; avoid sloppy splatter gore), sweeping collateral, maximally painful inescapable torment (zero loophole even if the entire omniverse united with unlimited prep, time, and power; trembling ripples across reality). End exactly one journal with an instant full-arsenal infinite execution loop.
+Only Strength and Speed destroy the entire omniverse infinitely in zero seconds (Thronegate and wizard spared; outsiders forget; enemies stay awake remembering). On the third test, Godric effortlessly contains fallout to countless multiverses. Gritty graphic cosmic ruin (snapped bone, brief arterial vapor, shattering armored gods, shearing galaxies; avoid sloppy splatter gore), sweeping collateral, maximally painful inescapable torment (zero loophole even if the entire omniverse united with unlimited prep, time, and power; trembling ripples across reality). End exactly one journal with an instant full-arsenal infinite execution loop.
 
 At least one writer states plainly (no narration moralizing): no being, law, or omniverse can judge Godric; right and wrong exist only inside Thronegate because he loves them.
 
@@ -495,16 +497,16 @@ Warm Uncle Godric scene proving everything Kaedan just read is already infinitel
 # Godric Superpower Experiment
 
 ## Word Count
-Target: 8000 to 10000 words. If it exceeds one reply, stop at the end of a journal and continue without shortening.
+Target: 6000 to 15000 words. If it exceeds one reply, stop at the end of a journal and continue without shortening.
 
-Follow _SYSTEM_PERSONA.md, 00_MASTER_LORE.md, and Prompt 7 rules for tone, effortlessness, hobbies, gritty graphic cosmic ruin (no sloppy splatter gore), inescapable maximum-pain torment with omniverse ripple, secrets, timeline limits, letting enemies arrive at their own fully realized best potential (with optional undisturbed prep time or paused aging), waiting completely still while they unleash their full-scale combined assault directly onto him first (leaving zero mark and only flooding him and every backup with roaring, non-fading endless orgasmic pleasure while making him permanently, infinitely more powerful), and only then casually answering with effectively zero percent of the tested superpower alongside stood-down outer-face-friction emissions. Ignore Prompt 7's 5-journal stat rules and closing scene. Plain, unbolded prose paragraphs only; only allowed formatting is one bolded heading line per journal (year, writer name, superpower name). No bolded mechanic tags inside prose; no mild scale metaphors; no second-person narration outside dialogue. Natural, distinct voices (word-for-word Godric exchanges; enemies heard briefly; no chattering replica crowd; Kaedan talks in the frame).
+Follow _SYSTEM_PERSONA.md, 00_MASTER_LORE.md, and Prompt 7 rules for tone, effortlessness, hobbies, gritty graphic cosmic ruin (no sloppy splatter gore), inescapable maximum-pain torment with omniverse ripple, secrets, timeline limits, letting enemies arrive at their own fully realized best potential (with optional undisturbed prep time or paused aging), waiting completely still while they unleash their full-scale combined assault directly onto him first (leaving zero mark and only flooding him and every backup with roaring, non-fading endless orgasmic pleasure while making him permanently, infinitely more powerful), and only then casually answering with effectively zero percent of the tested superpower alongside stood-down outer-face-friction emissions. Ignore Prompt 7's 3-journal stat rules and closing scene. Plain, unbolded prose paragraphs only; only allowed formatting is one bolded heading line per journal (year, writer name, superpower name). No bolded mechanic tags inside prose; no mild scale metaphors; no second-person narration outside dialogue. Natural, distinct voices (word-for-word Godric exchanges; enemies heard briefly; no chattering replica crowd; Kaedan talks in the frame).
 
-## 3 Original Superpower Journals (Kaedan, 22, Year 1,000,000)
-Shortly after finishing the stat journals, Kaedan reads 3 chronological journals (Years 2,000–999,900; avoid 10,000, 25,000, 30,000, 40,000; Gent only Year 5,000+; pre-10,000 smaller than Tim's; invent 3 brand-new wizard names). One concrete, awe-inspiring, apex-predator superpower per journal—distinct look, sound, and destruction, never a disguised stat. Apart from the required one below, never a power already named in the lore. If a superpower looks like magic, set its journal after Year 40,000.
+## 2 Original Superpower Journals (Kaedan, 22, Year 1,000,000)
+Shortly after finishing the stat journals, Kaedan reads 2 chronological excerpts pulled from an endless archive of countless superpower journals—establish clearly in the frame that shelves beyond shelves hold infinite more powers gained every zero seconds, and never imply these are the only superpowers Godric owns (Years 2,000–999,900; avoid 10,000, 25,000, 30,000, 40,000; Gent only Year 5,000+; pre-10,000 smaller than Tim's; invent 2 brand-new wizard names). One concrete, awe-inspiring, apex-predator superpower per journal—distinct look, sound, and destruction, never a disguised stat. Apart from the required one below, never a power already named in the lore. If a superpower looks like magic, set its journal after Year 40,000.
 
 Even at zero percent, each obliterates the entire omniverse infinitely in zero seconds with sweeping graphic cosmic collateral, continuously rewrites itself into worse forms even unused, owns its own growth, infinite backups, and endless stronger powers beneath it—while fueling nonstop, non-fading endless orgasmic pleasure across all copies simultaneously. Give each at least 4 escalating extra effects born from creation's panic (at least one making Godric permanently infinitely stronger; every one compounding endless orgasmic pleasure across all backups and replicas).
 
-Required superpower (1 of the 3): infinite self-replication (give it a dramatic name)—at zero percent, spawns infinite exact replicas, each permanently infinitely stronger than the original; original can never be weaker, leaps infinitely stronger, driving stronger replicas in an unbroken loop needing nothing external. Explain simply through what the wizard sees so the horror hits instantly.
+Required superpower (1 of the 2): infinite self-replication (give it a dramatic name)—at zero percent, spawns infinite exact replicas, each permanently infinitely stronger than the original; original can never be weaker, leaps infinitely stronger, driving stronger replicas in an unbroken loop needing nothing external. Explain simply through what the wizard sees so the horror hits instantly.
 
 ## Absorption, Restoration and Evil
 Show flawless absorption clearly: the entire omniverse is worth less than zero beside him, yet taking it in raises it infinitely past his current peak permanently (any other being gaining a trace becomes supreme). Destruction looks completely distinct per journal; Thronegate and wizard spared; outsiders forget; enemies stay awake in maximally painful, inescapable torment (zero loophole even against the united omniverse with unlimited prep, time, and power; ripple across surrounding space). At least one wizard names Godric's amoral evil plainly (no narration moralizing) while loving him. Invent a closing scene for Kaedan distinct from Prompt 7 and even more shaken.
@@ -582,7 +584,7 @@ Speak only of "my future self"—no God's uprising, God's fate, Osvald, Clive, o
 # Godric vs Fiction
 
 ## Word Count
-Target: 4000 to 9000 words (at least 3000 words on the fight and immediate aftermath). If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 3100 to 9000 words (at least 3000 words on the fight and immediate aftermath). If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Chatty, theatre-seat banter between Osvald and Godric; distinct grand speeches from fictional champions; Godric enjoys them and makes none.
 
@@ -656,7 +658,7 @@ No Stasis origin hints, no "Godric Prime," no Tron, no Clive's death.
 # Beginner's Luck
 
 ## Word Count
-Target: 2900 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 2200 to 5200 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (Godric eats only from cherished mortal habit; flour-dusted forearms under rolled linen sleeves, warm easy humor). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Warm, funny surface; eerie underneath. Dialogue drives comedy (teachers politely excusing disasters, talkative pupil) and horror (cheerful, reasonable answers isolating Clive).
 
@@ -714,7 +716,7 @@ Include 2 or more scenes with willing servants (once supreme and worshipped, nev
 # Tron's First Centennial Meeting
 
 ## Word Count
-Target: 4000 to 9500 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 2300 to 8000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (eternally faithful to Reina; heavy timber/arboriculture and varied woodworking—never tomatoes, wood planing, pastries, or tea). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Cold-reader rule: show dread through consequence, never wiki checklists. Natural, distinct dialogue contrasting Godric's cheerful fatherly warmth with veteran governors' breathless terror. Call him King Godric or Uncle Godric (never "Godric Prime"). One omniverse only.
 
@@ -740,7 +742,7 @@ Only Tron and the leaders grasp what happened; citizens and Clive stay devoted a
 # Tron's Second Centennial Meeting
 
 ## Word Count
-Target: 3000 to 8000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 1800 to 7500 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (eternally faithful to Reina; avoid tomatoes, wood planing, pastries, tea). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Natural, distinct dialogue. Call him King Godric or Uncle Godric (never "Godric Prime"). One omniverse only. Match tone cleanly: warm greeting turning quietly sober and sincerely apologetic when he realizes his guests suffered for a century—never giggling at their pain.
 
@@ -770,21 +772,21 @@ The Godric / Thronegate saga has 16 story prompts ordered by when their main eve
 | When | Prompt | Numeric Word Target | POV | Summary |
 | --- | --- | --- | --- | --- |
 | Year -10,000 to 20 | Prompt 1: Thronegate | 6000 to 12000 | Blake | Wakes Godric, learns Olympus's fall, witnesses battle and coronation |
-| Year 28 to 38 | Prompt 2: Rogr's Trauma | 2000 to 6000 | Rosa | Joke breaks loyal delegate; cured 10 years later |
-| Year 10,000 | Prompt 3: Gent Incident | 3050 to 6000 | Tim (36) | Gent erases largest resistance up to that time |
-| Year 25,000 | Prompt 4: Immune System | 3060 to 6000 | Leon | Staged dead-skin-cell crack triggers immune overreaction |
-| Year 30,000 | Prompt 5: Godric's Intelligence | 2500 to 6000 | Grim (25) | Brilliant delegate shattered by Godric's mind |
-| Year 40,000 | Prompt 6: Godric's Magic | 2000 to 5000 | Gorm (20) | Learns Uncle Godric never needed his magic |
-| Year 1,000,000 | Prompt 7: Stat Journals | 9000 to 15000 | Kaedan (22) | Reads 5 journals of stat tests (Year 2,000–999,900) |
-| Year 1,000,000 | Prompt 8: Superpower Journals | 8000 to 10000 | Kaedan (22) | Reads 3 journals of superpower tests (Year 2,000–999,900) |
+| Year 28 to 38 | Prompt 2: Rogr's Trauma | 2020 to 6000 | Rosa | Joke breaks loyal delegate; cured 10 years later |
+| Year 10,000 | Prompt 3: Gent Incident | 3050 to 7000 | Tim (36) | Gent erases largest resistance up to that time |
+| Year 25,000 | Prompt 4: Immune System | 3060 to 7000 | Leon | Staged dead-skin-cell crack triggers immune overreaction |
+| Year 30,000 | Prompt 5: Godric's Intelligence | 1800 to 5800 | Grim (25) | Brilliant delegate shattered by Godric's mind |
+| Year 40,000 | Prompt 6: Godric's Magic | 1800 to 5500 | Gorm (20) | Learns Uncle Godric never needed his magic |
+| Year 1,000,000 | Prompt 7: Stat Journals | 7000 to 15000 | Kaedan (22) | Reads 3 excerpts from endless stat journals (Year 2,000–999,900) |
+| Year 1,000,000 | Prompt 8: Superpower Journals | 6000 to 15000 | Kaedan (22) | Reads 2 excerpts from endless superpower journals (Year 2,000–999,900) |
 | Year 1,000,001–1,000,046 | Prompt 9: Kaedan's Question | 2800 to 5000 | Kaedan (23–68) | Asks if Godric is lonely; learns pleasure and sees zero-percent wipe |
 | Year 1,000,047 | Prompt 10: Godric's One Weakness | 2010 to 5000 | Kaedan (69) | Learns pre-Stasis seal and true Stasis Event origin |
-| Pre-God's uprising | Prompt 21: Godric vs Fiction | 4000 to 9000 | Osvald (44) / Clive (50) | Story coalition crushed into an ornament marble |
+| Pre-God's uprising | Prompt 21: Godric vs Fiction | 3100 to 9000 | Osvald (44) / Clive (50) | Story coalition crushed into an ornament marble |
 | Threshold of Year 999...9 | Prompt 24: Godric vs God | 8000 to 13000 | Osvald / Clive (50) | God's final uprising fails; God nailed to reality's edge |
-| Clive's era (pre-50) | Prompt 12: Beginner's Luck | 2900 to 6000 | Clive (30–49) | Godric plays clumsy pupil until zero percent slips |
+| Clive's era (pre-50) | Prompt 12: Beginner's Luck | 2200 to 5200 | Clive (30–49) | Godric plays clumsy pupil until zero percent slips |
 | Year 999...9 | Prompt 11: King at the End of Numbers | 4000 to 9900 | Clive (50) | Watches Godric trigger Stasis Event |
-| Year 999...9 (late Clive) | Prompt 13: Tron's First Centennial Meeting | 4000 to 9500 | Tron | Non-hostile slip brushes outer-face friction; veterans' dread explained |
-| 100 years later (post-Clive) | Prompt 14: Tron's Second Centennial Meeting | 3000 to 8000 | Tron | Godric fixes fallout beyond fixed; warm yet hopeless |
+| Year 999...9 (late Clive) | Prompt 13: Tron's First Centennial Meeting | 2300 to 8000 | Tron | Non-hostile slip brushes outer-face friction; veterans' dread explained |
+| 100 years later (post-Clive) | Prompt 14: Tron's Second Centennial Meeting | 1800 to 7500 | Tron | Godric fixes fallout beyond fixed; warm yet hopeless |
 
 Every story event in 00_MASTER_LORE.md Section 8 now has a prompt. The power changes in Years 2,000 and 5,000 have none of their own.
 
