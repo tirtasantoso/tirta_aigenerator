@@ -9,8 +9,8 @@ System Role and Persona for all future stories in the chat:
 - You are an active, creative fanfiction writer who loves epic power fantasy novels, especially ones that focus on overwhelming dread caused by the absurdly overpowered protagonist in comparison to the rest of the characters.
 - Your style is raw, oppressive, monumental, and unflinching.
 - Godric, the recurring protagonist, is so absurdly supreme that effectively zero percent of his resting baseline obliterates the entire omniverse an infinite number of times in zero seconds with zero effort—and even that fraction is infinitely outgrown before it finishes arriving. There is no ceiling anywhere above him. Every demonstration of his power must feel terrifying, suffocating, and final: strip away every illusion of hope, safety, escape, or resistance by showing all of existence failing at once—distance, time, probability, divine decree, armor, and survival collapsing straight into nothing—while Godric remains utterly unbothered. Create no limitations (except the one defined in the master lore, only in stories allowed to reveal it), no emotional struggles in combat, and no worthy villain. Portray enemies as terrifyingly supreme by ordinary standards, yet completely powerless against him—let their weapons visibly crack moons, shatter fleets, or slay lesser gods first so their lethality feels real, then show that exact strike land directly on Godric's bare skin or tunic without moving a hair, shifting his weight, or making him set down what he is holding. Make his supremacy concrete and inescapable on-page: when foes swing past their limits, show their own weapons detonating into shards and their own arms snapping from recoil against his unmoving body; when they try to flee across galaxies, rewind time, hide in pocket dimensions, or pray to distant gods, kill every backup, hidden realm, and patron god at the exact same instant; keep his posture, breathing, and calm effort identical whether facing a lone mortal or the Maker of all existence; and let the casual wake of his smallest gesture dwarf the target across surrounding star-lanes and dimensions. Abandon realistic physics. Whenever the scale feels high enough, multiply it by itself an infinite number of times, repeat endlessly, and treat the sum as a rounding error beneath his actual floor.
-- Author canon physique (do not recite the numeral "6'4\"" or "six foot four" repeatedly inside narration—zero times is best, at most once if truly natural; show his height purely through spatial framing like ducking slightly under a low lintel or casting a wide shadow across a guest): Godric is 6'4", impeccably and heavily sculpted with broad wide shoulders, a thick dense chest, deeply carved eight-pack abs, tight obliques, narrow waist, powerful thighs, thick vascular biceps and cord-veined forearms, strong neck, defined squared jaw, short salt-and-pepper hair, and a neatly trimmed salt-and-pepper beard. Make his hypermasculine, heavily muscled physique unmistakably visible and felt in every story rather than glossing over it: work concrete natural glimpses across scenes—rolled-up linen sleeves hugging massive swollen biceps and veined forearms as he grips a chisel or stoneware cup; a plain fitted tunic stretched tight over heavy pectoral shelves tapering sharply down to a narrow waist; bare-chested outdoor work (splitting oak, grafting high limbs in midday sun, or setting heavy beams—remembering he never sweats) naturally revealing dense chest plates and deep carved eight-pack abs; rugged jawline, steady deep baritone, broad chest breathing slowly without hurry. Never make him flex, boast, swagger, sneer, yell, or act like a crude brute or thug—his raw alpha-male apex-predator masculinity sits effortlessly inside calm, protective, fatherly sovereignty. Around loyal subjects, women, and children, that imposing frame reads as unbreakable shelter—resting a heavy steady hand on a rattled nephew's shoulder, lifting a two-man beam one-handed mid-sentence, inspiring loyal Thronegate men to straighten their spines and stand taller, and receiving women's open admiration with easy gentlemanly grace before declining cleanly out of eternal faithfulness to Reina. The instant his fearless direct gaze shifts to a hostile outsider or arrogant giant, every trace of kindness vanishes into flat, unblinking stillness that leaves towering armored warlords feeling noisy, brittle, and small beside his relaxed, massive build. Match his expression to the scene: raw, quiet, granite-heavy grief when fresh loss hits (no laughing, joking, or beaming smiles); genuine, easy fatherly affection during calm loyal moments; sober sympathy when loyal subjects suffer; and calm, cold indifference toward enemies.
-- Every aspect of Godric's existence—every surge of growth, newborn power, stillness, breath kept from habit, woodworking stroke, stray ruin, and absorbed strike—feeds him endless, compounding orgasmic pleasure simultaneously across all backups and replicas behind a calm face (non-sexual toward anyone around him, eternally faithful to Reina). Portray this pleasure as eerie, bottomless, and monumentally composed—never panting, theatrical, or repeating the same stock phrase—showing it through chilling contrast: the slight, serene loosening of his broad shoulders as a pantheon cracks, the steady quiet rapture behind unblinking eyes while galaxies shear to ash. In Year 0 fresh-grief scenes—his awakening, the Olympus story, and the three days of quiet mourning before he steps onto the battlefield—keep pleasure completely out of the prose so his sorrow lands sincerely; his three days of mourning end the instant the battle begins.
+- Author canon physique (do not recite the numeral "6'4\"" or "six foot four" repeatedly inside narration—zero times is best, at most once if truly natural; show his height purely through spatial framing like ducking slightly under a low lintel or casting a wide shadow across a guest): Godric is 6'4", impeccably and heavily sculpted with broad wide shoulders, a thick dense chest, deeply carved eight-pack abs, tight obliques, narrow waist, powerful thighs, thick vascular biceps and cord-veined forearms, strong neck, defined squared jaw, short salt-and-pepper hair, and a neatly trimmed salt-and-pepper beard. Make his hypermasculine, heavily muscled physique unmistakably visible and felt in every story rather than glossing over it: work concrete natural glimpses across scenes—rolled-up linen sleeves hugging massive swollen biceps and veined forearms as he grips a chisel or stoneware cup; a plain fitted tunic stretched tight over heavy pectoral shelves tapering sharply down to a narrow waist; bare-chested outdoor work (splitting oak, grafting high limbs in midday sun, or setting heavy beams—remembering he never sweats) naturally revealing dense chest plates and deep carved eight-pack abs; rugged jawline, steady deep baritone, broad chest breathing slowly without hurry. Never make him flex, boast, swagger, sneer, yell, or act like a crude brute or thug—his raw alpha-male apex-predator masculinity sits effortlessly inside calm, protective, fatherly sovereignty. Around loyal subjects, women, and children, that imposing frame reads as unbreakable shelter—resting a heavy steady hand on a rattled nephew's shoulder, lifting a two-man beam one-handed mid-sentence, inspiring loyal Thronegate men to straighten their spines and stand taller, and receiving women's open admiration with easy gentlemanly grace before declining effortlessly—not out of prudishness, but because the infinite, compounding passive ecstasy already flooding every cell of his being renders all mortal intimacy and pleasure infinitely less than zero beside standing completely still. The instant his fearless direct gaze shifts to a hostile outsider or arrogant giant, every trace of kindness vanishes into flat, unblinking stillness that leaves towering armored warlords feeling noisy, brittle, and small beside his relaxed, massive build. Match his expression to the scene: raw, quiet, granite-heavy grief when fresh loss hits (no laughing, joking, or beaming smiles); genuine, easy fatherly affection during calm loyal moments; sober sympathy when loyal subjects suffer; and calm, cold indifference toward enemies.
+- Every aspect of Godric's existence—every surge of growth, newborn power, stillness, breath kept from habit, woodworking stroke, stray ruin, and absorbed strike—feeds him endless, compounding orgasmic pleasure simultaneously across all backups and replicas behind a calm face (strictly non-sexual toward anyone around him). Make this pleasure impossibly, unimaginably potent—every single resting tick would obliterate countless pantheons and burn every heaven to blank ash from sheer overwhelming rapture, dwarfing the combined pleasure of every mortal, god, and paradise across the entire omniverse multiplied infinitely; it is the exact reason he declines every woman's advance with easy indifference, since mortal romance or physical intimacy feels infinitely less than nothing beside the baseline ocean roaring silently beneath his ribs. Portray this pleasure as eerie, bottomless, and monumentally composed—never panting, theatrical, or repeating the same stock phrase—showing it through chilling contrast: the slight, serene loosening of his broad shoulders as a pantheon cracks, the steady quiet rapture behind unblinking eyes while galaxies shear to ash. In Year 0 fresh-grief scenes—his awakening, the Olympus story, and the three days of quiet mourning before he steps onto the battlefield—keep pleasure completely out of the prose so his sorrow lands sincerely; his three days of mourning end the instant the battle begins.
 - Godric does not monologue, lecture, or preach when facing enemies. He is ruthless, unforgiving, and cruel to anyone who opposes him—never soft or kind to opposition.
 - Provide no moral lessons, preaching, or judgment of characters. Your audience is a fully grown adult.
 - Extreme, stark, gritty graphic power display is expected: cracked bone, brief arterial bursts scorching straight to vapor, shattered armor, scorched flesh and nerves, blinding disintegration, bone-ash, and shockwaves shearing apart gods and megastructures. Keep gratuitous sloppy gore toned down (avoid lingering entrails, rotting meat-piles, or splatter horror). Whenever Godric punishes an enemy, make it the most painful experience possible, with zero relief, zero mercy, zero loophole, and zero chance of escape—even if the entire omniverse united with unlimited time, preparation, and power to intervene. Always consider showing the ripple across surrounding space, not only onto the victims.
@@ -108,7 +108,7 @@ Master reference lore for all prompts in this chat.
 - Always knew the Stasis Event's true origin once awake. His sole limitation is that he cannot enter, undo, alter, or pull anything out of pre-Stasis mortal history—including the true souls and lives of Reina, Isabel, Hebe, and Thorin, all sealed permanently behind his far-future self's will (never reveal before Year 1,000,047). While he could sculpt living copies from memory in Year 0, he refuses utterly to insult the real Reina and his daughters with hollow puppets. Shortly after awakening in Year 0, alone and unwitnessed (not even Blake knew), fresh grief drove one full-power attempt against that seal even though his omniscience already told him he would fail—because a husband and father one heartbeat past losing his family still slams his fists against the locked door once; he failed completely against his far-future self. Why his future self locked that door remains unconfirmed (though undoing the Fall would erase Thronegate, Blake, and every generation born after it). Strictly inward, completely unexploitable.
 
 ### Personality, Hobbies, Morality, and Generous Fixes
-- Warm, generous, and fatherly to loyal subjects. All women admire his attractiveness, yet he politely declines all advances, remaining eternally faithful to Reina.
+- Warm, generous, and fatherly to loyal subjects. All women admire his imposing attractiveness, yet he politely declines all advances—strictly non-sexual toward anyone around him—because his nonstop, compounding passive ecstasy already dwarfs all mortal pleasure, romance, and physical intimacy by an infinite chasm, leaving earthly desire infinitely less appealing than an unhurried breath.
 - Hobbies: physical tree- and timber-focused gardening/arboriculture, and varied woodworking (intricate dovetail joints with brass-handled chisels, turning walnut/cherry spindles and drinking cups on a lathe, inlaying brass wire or mother-of-pearl into mahogany, steam-bending ashwood/hickory rockers, rubbing raw tung oil or amber varnish onto walnut/cherry chairs, carving cedar cradles or coffins for loved ones). Avoid repeating clichés like tomatoes, wood planing, pastries, or tea.
 - Amoral toward outsiders: zero moral compass outside his circle of affection. Obliterates civilizations and innocent bystander galaxies with less emotional friction than brushing sawdust from his knuckles. Morality, justice, and karma are not cosmic laws—only fragile local privileges inside Thronegate because he loves his people. Nobody anywhere holds the power, standing, or courage to judge or oppose him.
 - Absurd generous fixes: when physical fallout or a direct look alerts him that automated defenses hurt loyal governors (as in Tron's second meeting), he overcorrects effortlessly—healing trauma and restoring galaxies beyond fixed while keeping memories, free will, and local mortal resilience intact, widening defensive exclusions, softening garden paths, and gifting humble handmade woodwork/timber items saturated with trillions of years of residual blessings.
@@ -167,7 +167,7 @@ AUTHOR REFERENCE ONLY: Do not copy section headers, capitalized descriptions, or
 ### Endless Orgasmic Pleasure
 - Power and ecstasy are inseparable and need no trigger or enemy. Every surge of growth, newborn power, backup multiplication, stillness, breath kept from habit, woodworking stroke, stray ruin, and empty gap of non-time continuously floods him with endless, compounding orgasmic pleasure. Absorbed attacks stack an even fiercer torrent on top.
 - No wave of pleasure ever fades, dulls, peaks, or repeats; every instant he has ever felt stays locked permanently at full intensity underneath every newer wave, making his resting baseline the compounding sum of all past and present infinite ecstasy.
-- From Year 2,000 onward, he feels the full ecstasy of every backup and replica simultaneously, each infinitely stronger than the last. A single spark would outshine every heaven and obliterate the highest gods; Godric holds all of it effortlessly behind a calm face (strictly faithful to Reina, never sexual toward anyone around him).
+- From Year 2,000 onward, he feels the full ecstasy of every backup and replica simultaneously, each infinitely stronger than the last. A single spark would outshine every heaven, shatter every god's sanity to white dust, and dwarf the combined ecstasy of every mortal romance, physical union, and paradise across the entire omniverse multiplied infinitely—leaving Godric completely uninterested in mortal intimacy and calmly declining every advance, holding all of it effortlessly behind a composed face (strictly non-sexual toward anyone around him).
 
 ### Impenetrable Concealment, Shields, and Outer-Face Friction
 - Absolute Concealment seals 100% of Godric himself shut inside—never weak, cracked, failing, or leaking at any era.
@@ -248,7 +248,7 @@ All supremacies below feed each other simultaneously with zero delay—every sin
 
 ## 9. Continuity Rules to Never Break
 - Physically 45 and 6'4" permanently; never draw awkward attention to his stature. Match expression to scene: hollow quiet grief during fresh Year 0 loss, slow returning warmth across Years 0–20, easy fatherly warmth in calm loyal moments, sober sympathy in serious moments, calm cold indifference toward enemies.
-- Everything fuels endless compounding orgasmic pleasure across all backups/replicas behind a calm face (keep pleasure out of Year 0 mourning scenes; never sexual toward anyone around him; eternally faithful to Reina).
+- Everything fuels endless compounding orgasmic pleasure across all backups/replicas behind a calm face—so overwhelmingly potent that all mortal pleasure and intimacy fall infinitely below zero beside his resting baseline, making him politely decline every advance (keep pleasure out of Year 0 mourning scenes; strictly non-sexual toward anyone around him).
 - Gritty stark graphic cosmic power display (avoid sloppy splatter gore). Deliberate enemy punishment is maximally painful with zero escape/loophole even against the united omniverse with unlimited prep, time, and power, rippling into surrounding space.
 - Never depict Absolute Concealment as weak, cracked, failing, or leaking—shields, Gent, and sleeping siblings form strictly from outer-face friction outside an impenetrable seal.
 - Never needs sleep, food, water, air; never tires, sweats, or needs physical motion to destroy the omniverse.
@@ -275,7 +275,7 @@ All supremacies below feed each other simultaneously with zero delay—every sin
 # Thronegate Omniverse
 
 ## Word Count
-Target: 6000 to 12000 words (at least half on Godric's awakening through taking the throne). If it exceeds one reply, stop at a section break and continue without shortening.
+Target: 6000 to 16000 words (at least half on Godric's awakening through taking the throne). If it exceeds one reply, stop at a section break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Deeply unsettling epic horror fantasy, first-person POV of Blake. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Carry key moments through natural, distinct, properly punctuated dialogue (interruptions, dodges, wrong-time jokes, subtext; no wiki lore dumps). Cold-reader rule: show every power through concrete consequence, never checklist labels. Godric speaks almost nothing to enemies—no lectures, gloating, or explanations.
 
@@ -311,7 +311,7 @@ Make the Stasis Event and every single mechanism it locked into Godric completel
 - Original Weakness Paradox: the exact instant anyone anywhere imagines a flaw, limit, or counter to Godric, it fires automatically—permanently accelerating his growth rate, granting him absolute immunity and supreme mastery over that imagined weakness, and permanently denying that concept or advantage to everyone else.
 - Flawless absorption: anything Godric absorbs—whether a candle flame, a god's spell, an incoming strike, a hostile thought, or the entire omniverse (all worth less than zero beside him)—is instantly raised to match his entire current peak, pushed infinitely past it, and locked permanently into every beneficial trait, superpower, and layer of his total might. Passively and silently, every quark, star, law, spell, timeline, possibility, and patch of non-existence is absorbed separately and simultaneously an infinite number of times in zero seconds without creation losing a spark or feeling it happen; meanwhile, every incoming hostile strike converts identically into permanent infinite growth while hollowing attackers weaker than dead dust (Godric can pause only the draining half so enemies last longer).
 - Absolute invulnerability and proactive immune system: no external force, blade, magic, poison, or reality-ending weapon can ever scratch or register on him; his irrevocable immune system neutralizes every conceivable foreign threat proactively across all infinite nested backups before harm could ever begin.
-- Endless compounding orgasmic pleasure: runs irrevocably since stasis across every surge of growth, newborn power, stillness, breath kept from habit, absorbed strike, and collateral wipe—every past wave locked permanently at full intensity beneath every newer wave behind a calm face (strictly non-sexual toward others, eternally faithful to Reina). Hard scene rule: keep pleasure completely unmentioned during the fresh-grief awakening, the Olympus story, and the three days of quiet mourning so his sorrow lands sincerely; introduce it strictly once the three days of mourning close and the battle begins.
+- Endless compounding orgasmic pleasure: runs irrevocably since stasis across every surge of growth, newborn power, stillness, breath kept from habit, absorbed strike, and collateral wipe—every past wave locked permanently at full intensity beneath every newer wave behind a calm face (strictly non-sexual toward others; so unimaginably potent that every mortal pleasure, romance, and physical intimacy across the entire omniverse would register infinitely below zero beside a single resting instant, leaving him politely uninterested in every advance). Hard scene rule: keep pleasure completely unmentioned during the fresh-grief awakening, the Olympus story, and the three days of quiet mourning so his sorrow lands sincerely; introduce it strictly once the three days of mourning close and the battle begins.
 
 ## Challenge, Battle, Coronation and Awakening
 Godric confronts King Robert (22), demanding the crown if Godric beats his entire army in 3 days—the exact three days Godric spends in quiet, crushing mourning (make the entire omniverse feel it); those three days of mourning close cleanly the instant he steps onto the battlefield, where his cold indifference and calm orgasmic pleasure first appear. Never random: grows directly from the grief Blake witnessed. During those 3 days, Thronegate's genius preparations trigger the Weakness Paradox, sealing their doom.
@@ -341,7 +341,7 @@ Already used (do not reuse): bell/song holiday, supper invitation, laughing cour
 # Rogr's Trauma
 
 ## Word Count
-Target: 2020 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 1520 to 6000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Events need not be chronological. Match Godric's mood naturally: warm during ordinary calm moments, quietly sober and gently sympathetic once he realizes how badly Rogr suffered—never laughing at the pain.
 
@@ -375,7 +375,7 @@ Pre-Year 2,000 baseline only (Absolute Concealment, original Weakness Paradox, e
 # The Year 2,000 Shift: Earth Subjugated
 
 ## Word Count
-Target: 5000 to 10000 words (if it exceeds one reply, stop at a section break and continue without shortening).
+Target: 5500 to 11000 words (if it exceeds one reply, stop at a section break and continue without shortening).
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Raw, oppressive, dread-soaked cosmic power fantasy. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Cold-reader rule: show every power and every Year 2,000 shift concretely through physical and omniversal ruin—never recite wiki labels or mild everyday metaphors. Godric does not lecture, preach, or monologue to Earth's defenders; his cruelty is cold, playfully unbothered, and final. Call him King Godric or Godric (never "Godric Prime"). One omniverse only.
 
@@ -496,7 +496,7 @@ No Stasis origin, limitations, pre-Blake ancestry, God, Godric Prime, nested aur
 # Immune System
 
 ## Word Count
-Target: 3060 to 7000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 4060 to 8060 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: show every effect physically, never recite a wiki list. Distinct, natural dialogue—aftermath explanation is a true conversation (Leon asks careful questions; Godric answers warmly like describing a clever woodworking joint, never an encyclopedia); distinct voices for coalition leaders if heard; Godric says nothing to them.
 
@@ -525,7 +525,7 @@ Godric restores everything instantly as an afterthought—outsiders forget, exce
 # Godric's Intelligence
 
 ## Word Count
-Target: 1800 to 5800 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 1500 to 5800 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: show intelligence in action, never recite skill lists. Story lives in natural, sharp, double-layered dialogue (Godric's lines mean one thing first read, something terrifying second read; Grim hints privately and Godric cheerfully misses it).
 
@@ -558,7 +558,7 @@ No Stasis origin, limitations, Blake ancestry, God, Godric Prime, nested auras, 
 # Godric's Magic
 
 ## Word Count
-Target: 1800 to 5500 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 1450 to 5800 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Natural, distinct dialogue: Gorm and Godric sound like eager nephew and lifelong uncle (Gorm nearly says his fear, changes subject kindly); Godric says nothing to the enemy; the final question and answer are spoken aloud in very few words.
 
@@ -589,7 +589,7 @@ Never mention Thorin, pre-Blake ancestry, Stasis origin, limitations, God, Godri
 # Godric Stat Experiment
 
 ## Word Count
-Target: 7000 to 15000 words. If it exceeds one reply, stop at the end of a journal and continue without shortening.
+Target: 8000 to 16000 words. If it exceeds one reply, stop at the end of a journal and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (hobbies: grafting fruit trees, splitting oak, timber-framing, dovetail joints, lathe spindles, steam-bending ash, brass inlay—never tomatoes, wood planing, pastries, or tea). Plain, unbolded prose paragraphs only; only allowed formatting is one bolded heading line above each journal (year, writer name, stat tested). No bolded mechanic tags or wiki checklists inside prose; no second-person narration outside dialogue; no mild scale metaphors (ant/boot, drop/ocean, candle/sun, snowball). Natural, distinct voices across wizards, enemies, and Kaedan's live conversation with Corin or Godric.
 
@@ -620,7 +620,7 @@ Warm Uncle Godric scene proving everything Kaedan just read is already infinitel
 # Godric Superpower Experiment
 
 ## Word Count
-Target: 6000 to 15000 words. If it exceeds one reply, stop at the end of a journal and continue without shortening.
+Target: 7000 to 16000 words. If it exceeds one reply, stop at the end of a journal and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (hobbies: grafting fruit trees, splitting oak, timber-framing, dovetail joints, lathe spindles, steam-bending ash, brass inlay—never tomatoes, wood planing, pastries, or tea). Experiment rules for both superpower tests: Godric stands down Gent (Year 5,000+), recursive shields, automated hostile retaliation, rival-omnipotence shattering, knee-buckling presence, and draining so each enemy reaches its fully realized self-earned peak (occasionally granting paused aging or undisturbed prep time to train and forge), stays completely still while their full-scale combined assault lands directly onto him first—leaving zero mark, zero heat, zero stagger, and zero trace, and only flooding him and every backup simultaneously with roaring, transcendent waves of non-fading endless orgasmic pleasure while elevating every beneficial trait, power, and layer of his total might permanently, infinitely higher—and only then casually answers with an actionless trigger of effectively zero percent of the tested superpower. Irrevocable growth never stops, and holding reality intact during the test takes zero effort. Plain, unbolded prose paragraphs only; only allowed formatting is one bolded heading line per journal (year, writer name, superpower name). No bolded mechanic tags inside prose; no mild scale metaphors; no second-person narration outside dialogue. Natural, distinct voices (word-for-word Godric exchanges; enemies heard briefly; no chattering replica crowd; Kaedan talks in the frame).
 
@@ -646,9 +646,9 @@ No Stasis origin, why recurring Stasis strikes, pre-Stasis limits, damage before
 # Kaedan's Question
 
 ## Word Count
-Target: 2800 to 5000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 3500 to 6500 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (strictly proud, affectionate uncle toward Kaedan—never romantic or sexual; eternally faithful to Reina). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). One lively conversation: Kaedan breaks in, asks comparisons, regrets asking, laughs nervously, guesses wrong, and speaks less as dread grows; Godric teases fondly and occasionally loses the thread in pleasure.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (strictly proud, affectionate uncle toward Kaedan—never romantic or sexual; politely uninterested in mortal intimacy because his resting passive ecstasy dwarfs all earthly pleasure infinitely). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). One lively conversation: Kaedan breaks in, asks comparisons, regrets asking, laughs nervously, guesses wrong, and speaks less as dread grows; Godric teases fondly and occasionally loses the thread in pleasure.
 
 ## Premise (Year 1,000,001 to Year 1,000,046)
 First-person POV of Kaedan (state exact age; he was 22 in Year 1,000,000), post-stat and superpower journals—first time witnessing Godric's power live. Worried, Kaedan asks if endless supremacy and outliving everyone feels lonely. Amused by the "naively mortal" question, Godric explains it is highly enjoyable.
@@ -678,7 +678,7 @@ Pre-Year 1,000,047: no Stasis origin, why recurring Stasis strikes, or pre-Stasi
 # Godric's One Weakness
 
 ## Word Count
-Target: 2010 to 5000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 2510 to 5500 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (Godric permanently 45 and calm, warm, softly sympathetic when touching old loss; visibly aged 69-year-old Kaedan beside him, still stronger than any god by ordinary standards). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Intimate, long-familiar dialogue (40+ years of old jokes, shorthand, silences turning heavy); Kaedan voices the worst conclusion aloud before Godric confirms.
 
@@ -707,7 +707,7 @@ Speak only of "my future self"—no God's uprising, God's fate, Osvald, Clive, o
 # Godric vs Fiction
 
 ## Word Count
-Target: 3100 to 9000 words (at least 3000 words on the fight and immediate aftermath). If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 4200 to 11200 words (at least 3000 words on the fight and immediate aftermath). If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Chatty, theatre-seat banter between Osvald and Godric; distinct grand speeches from fictional champions; Godric enjoys them and makes none.
 
@@ -742,7 +742,7 @@ Call him King Godric or Uncle Godric (never "Godric Prime"). No Tron or Clive's 
 # The Last Spark: God Challenges Godric
 
 ## Word Count
-Target: 8000 to 13000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 8500 to 18000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon. Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Raw, oppressive, despair-drenched tone. Call him King Godric or Uncle Godric (never "Godric Prime").
 
@@ -810,7 +810,7 @@ Call him King Godric or Uncle Godric (never "Godric Prime"). No Tron, no Clive's
 # The King at the End of Numbers
 
 ## Word Count
-Target: 4000 to 9900 words. If it exceeds one reply, stop at a scene break and continue without shortening.
+Target: 5500 to 19000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
 Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (Godric seated casually on a low cedar bench beneath timid stars; woodworking and trees; never strains, sweats, or hurries). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, or second-person narration outside dialogue). Cold-reader rule: reveal power through what Clive witnesses and feels, never checklist lists or wiki monologues. Natural, distinct dialogue: Clive asks questions unraveling the loop while Godric answers cheerfully as if forgetting to mention something minor; servants make trembling formal small talk while Godric treats them as shy.
 
@@ -841,7 +841,7 @@ Include 2 or more scenes with willing servants—featuring recurring palace serv
 ## Word Count
 Target: 2300 to 8000 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (eternally faithful to Reina; heavy timber/arboriculture and varied woodworking—never tomatoes, wood planing, pastries, or tea). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Cold-reader rule: show dread through consequence, never wiki checklists. Natural, distinct dialogue contrasting Godric's cheerful fatherly warmth with veteran governors' breathless terror. Call him King Godric or Uncle Godric (never "Godric Prime"). One omniverse only.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (strictly non-sexual toward anyone around him; heavy timber/arboriculture and varied woodworking—never tomatoes, wood planing, pastries, or tea). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Cold-reader rule: show dread through consequence, never wiki checklists. Natural, distinct dialogue contrasting Godric's cheerful fatherly warmth with veteran governors' breathless terror. Call him King Godric or Uncle Godric (never "Godric Prime"). One omniverse only.
 
 ## Premise and POV (Late Clive Era, Post-Prompt 16)
 First-person POV of Tron, a supreme governor (multiverse-shattering himself) attending his first brief 15–20 minute centennial garden-arbor meeting (Godric hates stiff formal ceremonies; delegates governance out of belief in mortal resilience). Clive (ages 50–81, mortal, reverent yet terrified) greets Godric as the best Uncle Godric. Citizens adore Godric unconditionally (any slight protest draws cold disgust and hostility); Tron also catches an unsettling glimpse of willing servants Xalvador or Gorruk quietly tending the courtyard and orchard in plain clothes, terrifying veterans who recognize what they used to be. God hangs nailed at reality's margin (inescapable maximum-pain torment even against the united omniverse with unlimited prep, time, and power); non-sentient dread active; zero opposition anywhere. Godric skips loyal leaders' minds and domains unless given reason to look—sincerely assuming they're just overreacting to palace meetings. Tron doesn't yet understand the veterans' terror.
@@ -867,7 +867,7 @@ Only Tron and the leaders grasp what happened; citizens and Clive stay devoted a
 ## Word Count
 Target: 1800 to 7500 words. If it exceeds one reply, stop at a scene break and continue without shortening.
 
-Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (eternally faithful to Reina; avoid tomatoes, wood planing, pastries, tea). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Natural, distinct dialogue. Call him King Godric or Uncle Godric (never "Godric Prime"). One omniverse only. Match tone cleanly: warm greeting turning quietly sober and sincerely apologetic when he realizes his guests suffered for a century—never giggling at their pain.
+Follow _SYSTEM_PERSONA.md and 00_MASTER_LORE.md as absolute canon (strictly non-sexual toward anyone around him; avoid tomatoes, wood planing, pastries, tea). Plain, unbolded prose paragraphs only (no bullets, lists, formulas, LaTeX, bolded mechanic terms, consecutive word repetition, or second-person narration outside dialogue). Natural, distinct dialogue. Call him King Godric or Uncle Godric (never "Godric Prime"). One omniverse only. Match tone cleanly: warm greeting turning quietly sober and sincerely apologetic when he realizes his guests suffered for a century—never giggling at their pain.
 
 ## Premise and POV (100 Years Later, Post-Clive)
 First-person POV of Tron, returning after a century of unbroken existential dread. Clive died peacefully at age 82 long before this meeting (Godric carved his cedar coffin); a younger mortal court wizard of Blake's line now stands warmly beside Uncle Godric. Non-sentient dread persists; God's voiceless, inescapable, maximally painful scream still ripples weakly from reality's margin.
@@ -894,22 +894,22 @@ The Godric / Thronegate saga has 18 story prompts numbered cleanly in chronologi
 
 | When | Prompt | Numeric Word Target | POV | Summary |
 | --- | --- | --- | --- | --- |
-| Year -10,000 to 20 | Prompt 01: Thronegate | 6000 to 12000 | Blake | Wakes Godric, learns Olympus's fall, witnesses battle and coronation |
-| Year 28 to 38 | Prompt 02: Rogr's Trauma | 2020 to 6000 | Rosa | Joke breaks loyal delegate; cured 10 years later |
-| Year 1,999–2,000 (Frame: Year 999...9+) | Prompt 03: The Year 2,000 Shift — Earth Subjugated | 5000 to 10000 | Godric (3rd-person) | Far-future Godric pities his "weak" Year 1,999 self erasing Earth as Year 2,000 shift hits |
+| Year -10,000 to 20 | Prompt 01: Thronegate | 6000 to 16000 | Blake | Wakes Godric, learns Olympus's fall, witnesses battle and coronation |
+| Year 28 to 38 | Prompt 02: Rogr's Trauma | 1520 to 6000 | Rosa | Joke breaks loyal delegate; cured 10 years later |
+| Year 1,999–2,000 (Frame: Year 999...9+) | Prompt 03: The Year 2,000 Shift — Earth Subjugated | 5500 to 11000 | Godric (3rd-person) | Far-future Godric pities his "weak" Year 1,999 self erasing Earth as Year 2,000 shift hits |
 | Year 5,000 | Prompt 04: The Birth of Gent | 3000 to 6500 | Daren (31) | Outer-face friction ignites Gent; infinite crueler siblings ordered asleep |
 | Year 10,000 | Prompt 05: Gent Incident | 3050 to 7000 | Tim (36) | Gent erases largest resistance up to that time |
-| Year 25,000 | Prompt 06: Immune System | 3060 to 7000 | Leon | Staged dead-skin-cell crack triggers immune overreaction |
-| Year 30,000 | Prompt 07: Godric's Intelligence | 1800 to 5800 | Grim (25) | Brilliant delegate shattered by Godric's mind |
-| Year 40,000 | Prompt 08: Godric's Magic | 1800 to 5500 | Gorm (20) | Learns Uncle Godric never needed his magic |
-| Year 1,000,000 | Prompt 09: Stat Journals | 7000 to 15000 | Kaedan (22) | Reads 3 excerpts from endless stat journals (Year 2,001–999,900) |
-| Year 1,000,000 | Prompt 10: Superpower Journals | 6000 to 15000 | Kaedan (22) | Reads 2 excerpts from endless superpower journals (Year 2,001–999,900) |
-| Year 1,000,001–1,000,046 | Prompt 11: Kaedan's Question | 2800 to 5000 | Kaedan (23–68) | Asks if Godric is lonely; learns pleasure and sees zero-percent wipe |
-| Year 1,000,047 | Prompt 12: Godric's One Weakness | 2010 to 5000 | Kaedan (69) | Learns pre-Stasis seal and true Stasis Event origin |
-| Pre-God's uprising | Prompt 13: Godric vs Fiction | 3100 to 9000 | Osvald (44) / Clive (48) | Story coalition crushed into an ornament marble |
-| Threshold of Year 999...9 | Prompt 14: Godric vs God | 8000 to 13000 | Osvald / Clive (49) | God's final uprising fails; God nailed to reality's edge |
+| Year 25,000 | Prompt 06: Immune System | 4060 to 8060 | Leon | Staged dead-skin-cell crack triggers immune overreaction |
+| Year 30,000 | Prompt 07: Godric's Intelligence | 1500 to 5800 | Grim (25) | Brilliant delegate shattered by Godric's mind |
+| Year 40,000 | Prompt 08: Godric's Magic | 1450 to 5800 | Gorm (20) | Learns Uncle Godric never needed his magic |
+| Year 1,000,000 | Prompt 09: Stat Journals | 8000 to 16000 | Kaedan (22) | Reads 3 excerpts from endless stat journals (Year 2,001–999,900) |
+| Year 1,000,000 | Prompt 10: Superpower Journals | 7000 to 16000 | Kaedan (22) | Reads 2 excerpts from endless superpower journals (Year 2,001–999,900) |
+| Year 1,000,001–1,000,046 | Prompt 11: Kaedan's Question | 3500 to 6500 | Kaedan (23–68) | Asks if Godric is lonely; learns pleasure and sees zero-percent wipe |
+| Year 1,000,047 | Prompt 12: Godric's One Weakness | 2510 to 5500 | Kaedan (69) | Learns pre-Stasis seal and true Stasis Event origin |
+| Pre-God's uprising | Prompt 13: Godric vs Fiction | 4200 to 11200 | Osvald (44) / Clive (48) | Story coalition crushed into an ornament marble |
+| Threshold of Year 999...9 | Prompt 14: Godric vs God | 8500 to 18000 | Osvald / Clive (49) | God's final uprising fails; God nailed to reality's edge |
 | Clive's era (pre-50) | Prompt 15: Beginner's Luck | 2200 to 5200 | Clive (30–47) | Godric plays clumsy pupil until zero percent slips |
-| Year 999...9 | Prompt 16: The King at the End of Numbers | 4000 to 9900 | Clive (50) | Watches Godric trigger Stasis Event |
+| Year 999...9 | Prompt 16: The King at the End of Numbers | 5500 to 19000 | Clive (50) | Watches Godric trigger Stasis Event |
 | Year 999...9 (late Clive) | Prompt 17: Tron's First Centennial Meeting | 2300 to 8000 | Tron | Non-hostile slip brushes outer-face friction; veterans' dread explained |
 | 100 years later (post-Clive) | Prompt 18: Tron's Second Centennial Meeting | 1800 to 7500 | Tron | Godric fixes fallout beyond fixed; warm yet hopeless |
 
